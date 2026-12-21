@@ -1,10 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 import {
   AbsoluteFill,
   Audio,
   Img,
-  Video,
   Sequence,
+  Video,
   interpolate,
   spring,
   staticFile,
@@ -41,15 +41,16 @@ export interface ShortProps {
     | CenaItem[];
 }
 
-const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }> = ({
-  src,
-  isVideo,
-  index = 0,
-}) => {
+const FundoAnimado: React.FC<{
+  src?: string;
+  isVideo?: boolean;
+  index?: number;
+}> = ({ src, isVideo, index = 0 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
+  const [falhou, setFalhou] = useState(false);
 
-  const scale = interpolate(frame, [0, durationInFrames], [1.03, 1.16], {
+  const scale = interpolate(frame, [0, durationInFrames], [1.03, 1.15], {
     extrapolateRight: "clamp",
   });
   const translateX = interpolate(
@@ -59,14 +60,13 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }
     { extrapolateRight: "clamp" }
   );
 
-  // Paletas cinematográficas caso alguma cena não tenha mídia externa
   const gradientes = [
     "radial-gradient(circle at 30% 25%, #1e3a8a 0%, #090d16 65%, #030508 100%)",
     "radial-gradient(circle at 70% 35%, #312e81 0%, #0b0f19 65%, #030508 100%)",
     "radial-gradient(circle at 50% 20%, #0f766e 0%, #080d14 65%, #030508 100%)",
   ];
 
-  const temUrlValida = Boolean(src && src.startsWith("http"));
+  const temUrlValida = Boolean(src && src.startsWith("http") && !falhou);
 
   if (!temUrlValida) {
     return (
@@ -85,6 +85,7 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }
         <Video
           src={src!}
           muted
+          onError={() => setFalhou(true)}
           style={{
             width: "100%",
             height: "100%",
@@ -96,6 +97,7 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }
       ) : (
         <Img
           src={src!}
+          onError={() => setFalhou(true)}
           style={{
             width: "100%",
             height: "100%",
@@ -118,6 +120,7 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }
 const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const [falhou, setFalhou] = useState(false);
 
   const entrada = spring({
     frame,
@@ -131,7 +134,8 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
     extrapolateRight: "clamp",
   });
 
-  const midiaSrc = item.url && item.url.startsWith("http") ? item.url : null;
+  const midiaSrc =
+    item.url && item.url.startsWith("http") && !falhou ? item.url : null;
   if (!midiaSrc) return null;
 
   const tituloCard = (item.rotulo || item.termo_busca || "").toUpperCase();
@@ -171,6 +175,7 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
       <div style={{ width: "100%", height: 580, overflow: "hidden" }}>
         <Img
           src={midiaSrc}
+          onError={() => setFalhou(true)}
           style={{
             width: "100%",
             height: "100%",
@@ -186,7 +191,6 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
 export const ShortComposition: React.FC<ShortProps> = ({
   quadroEditorial,
   audioFile,
-  musicUrl,
   legendas,
   cenas,
 }) => {
@@ -201,7 +205,6 @@ export const ShortComposition: React.FC<ShortProps> = ({
     ? []
     : cenas?.overlays || [];
 
-  // Mantém a legenda visível mesmo em micro-pausas de respiração (< 0.45s)
   const legendaAtiva = legendas.find(
     (l) => tempoAtualSeg >= l.inicio - 0.05 && tempoAtualSeg <= l.fim + 0.35
   );
@@ -210,20 +213,14 @@ export const ShortComposition: React.FC<ShortProps> = ({
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#060911" }}>
-      {/* Voz principal do Orus */}
       <Audio src={staticFile(audioFile)} volume={1.0} />
 
-      {/* Trilha sonora ambiente de fundo (quando enviada pelo Python) */}
-      {musicUrl && musicUrl.startsWith("http") && (
-        <Audio src={musicUrl} volume={0.14} loop />
-      )}
-
-      {/* Camada 1: Fundo Dinâmico com Troca de Cenas */}
       {bgList.length > 0 ? (
         bgList.map((bg, idx) => {
           const fatia = Math.floor(durationInFrames / bgList.length);
           const from = idx * fatia;
-          const dur = idx === bgList.length - 1 ? durationInFrames - from : fatia;
+          const dur =
+            idx === bgList.length - 1 ? durationInFrames - from : fatia;
           const src = bg.url || bg.caminho;
           const isVideo = Boolean(src && src.toLowerCase().includes(".mp4"));
           return (
@@ -236,7 +233,6 @@ export const ShortComposition: React.FC<ShortProps> = ({
         <FundoAnimado />
       )}
 
-      {/* Camada 2: Badge Editorial no Topo */}
       <div
         style={{
           position: "absolute",
@@ -259,9 +255,11 @@ export const ShortComposition: React.FC<ShortProps> = ({
         {quadroEditorial || "CURIOBOT"}
       </div>
 
-      {/* Camada 3: Cards Explicativos Sincronizados */}
       {overlayList.map((ov, idx) => {
-        const inicioFrame = Math.max(0, Math.floor((ov.inicio_seg ?? idx * 5) * fps));
+        const inicioFrame = Math.max(
+          0,
+          Math.floor((ov.inicio_seg ?? idx * 5) * fps)
+        );
         const fimFrame = Math.min(
           durationInFrames,
           Math.floor((ov.fim_seg ?? (ov.inicio_seg ?? idx * 5) + 4.2) * fps)
@@ -274,7 +272,6 @@ export const ShortComposition: React.FC<ShortProps> = ({
         );
       })}
 
-      {/* Camada 4: Legenda Dinâmica Sincronizada */}
       {legendaAtiva && (
         <div
           style={{
@@ -307,7 +304,6 @@ export const ShortComposition: React.FC<ShortProps> = ({
         </div>
       )}
 
-      {/* Barra de Progresso no Rodapé */}
       <div
         style={{
           position: "absolute",

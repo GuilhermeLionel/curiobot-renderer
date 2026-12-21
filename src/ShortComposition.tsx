@@ -4,7 +4,6 @@ import {
   Audio,
   Img,
   Sequence,
-  Video,
   interpolate,
   spring,
   staticFile,
@@ -31,7 +30,6 @@ export interface CenaItem {
 export interface ShortProps {
   quadroEditorial: string;
   audioFile: string;
-  musicUrl?: string;
   legendas: BlocoLegenda[];
   cenas:
     | {
@@ -43,20 +41,19 @@ export interface ShortProps {
 
 const FundoAnimado: React.FC<{
   src?: string;
-  isVideo?: boolean;
   index?: number;
-}> = ({ src, isVideo, index = 0 }) => {
+}> = ({ src, index = 0 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const [falhou, setFalhou] = useState(false);
 
-  const scale = interpolate(frame, [0, durationInFrames], [1.03, 1.15], {
+  const scale = interpolate(frame, [0, durationInFrames], [1.04, 1.18], {
     extrapolateRight: "clamp",
   });
   const translateX = interpolate(
     frame,
     [0, durationInFrames],
-    index % 2 === 0 ? [-15, 15] : [15, -15],
+    index % 2 === 0 ? [-18, 18] : [18, -18],
     { extrapolateRight: "clamp" }
   );
 
@@ -81,32 +78,17 @@ const FundoAnimado: React.FC<{
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#070a12" }}>
-      {isVideo ? (
-        <Video
-          src={src!}
-          muted
-          onError={() => setFalhou(true)}
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            transform: `scale(${scale}) translateX(${translateX}px)`,
-            filter: "brightness(0.58) contrast(1.1)",
-          }}
-        />
-      ) : (
-        <Img
-          src={src!}
-          onError={() => setFalhou(true)}
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            transform: `scale(${scale}) translateX(${translateX}px)`,
-            filter: "brightness(0.58) contrast(1.1)",
-          }}
-        />
-      )}
+      <Img
+        src={src!}
+        onError={() => setFalhou(true)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          transform: `scale(${scale}) translateX(${translateX}px)`,
+          filter: "brightness(0.55) contrast(1.1)",
+        }}
+      />
       <AbsoluteFill
         style={{
           background:
@@ -222,10 +204,9 @@ export const ShortComposition: React.FC<ShortProps> = ({
           const dur =
             idx === bgList.length - 1 ? durationInFrames - from : fatia;
           const src = bg.url || bg.caminho;
-          const isVideo = Boolean(src && src.toLowerCase().includes(".mp4"));
           return (
             <Sequence key={idx} from={from} durationInFrames={Math.max(1, dur)}>
-              <FundoAnimado src={src} isVideo={isVideo} index={idx} />
+              <FundoAnimado src={src} index={idx} />
             </Sequence>
           );
         })

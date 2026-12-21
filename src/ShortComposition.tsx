@@ -31,6 +31,7 @@ export interface CenaItem {
 export interface ShortProps {
   quadroEditorial: string;
   audioFile: string;
+  musicUrl?: string;
   legendas: BlocoLegenda[];
   cenas:
     | {
@@ -40,23 +41,39 @@ export interface ShortProps {
     | CenaItem[];
 }
 
-const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean }> = ({
+const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }> = ({
   src,
   isVideo,
+  index = 0,
 }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
 
-  const scale = interpolate(frame, [0, durationInFrames], [1.02, 1.14], {
+  const scale = interpolate(frame, [0, durationInFrames], [1.03, 1.16], {
     extrapolateRight: "clamp",
   });
+  const translateX = interpolate(
+    frame,
+    [0, durationInFrames],
+    index % 2 === 0 ? [-15, 15] : [15, -15],
+    { extrapolateRight: "clamp" }
+  );
 
-  if (!src) {
+  // Paletas cinematográficas caso alguma cena não tenha mídia externa
+  const gradientes = [
+    "radial-gradient(circle at 30% 25%, #1e3a8a 0%, #090d16 65%, #030508 100%)",
+    "radial-gradient(circle at 70% 35%, #312e81 0%, #0b0f19 65%, #030508 100%)",
+    "radial-gradient(circle at 50% 20%, #0f766e 0%, #080d14 65%, #030508 100%)",
+  ];
+
+  const temUrlValida = Boolean(src && src.startsWith("http"));
+
+  if (!temUrlValida) {
     return (
       <AbsoluteFill
         style={{
-          background:
-            "radial-gradient(circle at 50% 30%, #162238 0%, #090d16 70%, #04060a 100%)",
+          background: gradientes[index % gradientes.length],
+          transform: `scale(${scale})`,
         }}
       />
     );
@@ -66,32 +83,32 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean }> = ({
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#070a12" }}>
       {isVideo ? (
         <OffthreadVideo
-          src={src}
+          src={src!}
           muted
           style={{
             width: "100%",
             height: "100%",
             objectFit: "cover",
-            transform: `scale(${scale})`,
-            filter: "brightness(0.55) contrast(1.08)",
+            transform: `scale(${scale}) translateX(${translateX}px)`,
+            filter: "brightness(0.58) contrast(1.1)",
           }}
         />
       ) : (
         <Img
-          src={src}
+          src={src!}
           style={{
             width: "100%",
             height: "100%",
             objectFit: "cover",
-            transform: `scale(${scale})`,
-            filter: "brightness(0.55) contrast(1.08)",
+            transform: `scale(${scale}) translateX(${translateX}px)`,
+            filter: "brightness(0.58) contrast(1.1)",
           }}
         />
       )}
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(180deg, rgba(5,8,15,0.65) 0%, rgba(5,8,15,0.15) 45%, rgba(5,8,15,0.85) 100%)",
+            "linear-gradient(180deg, rgba(5,8,15,0.72) 0%, rgba(5,8,15,0.18) 45%, rgba(5,8,15,0.88) 100%)",
         }}
       />
     </AbsoluteFill>
@@ -105,16 +122,16 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
   const entrada = spring({
     frame,
     fps,
-    config: { damping: 14, stiffness: 120 },
+    config: { damping: 14, stiffness: 130 },
   });
 
-  const translateY = interpolate(entrada, [0, 1], [60, 0]);
+  const translateY = interpolate(entrada, [0, 1], [70, 0]);
   const opacity = interpolate(entrada, [0, 1], [0, 1]);
-  const zoomLeve = interpolate(frame, [0, 150], [1, 1.06], {
+  const zoomLeve = interpolate(frame, [0, 150], [1, 1.07], {
     extrapolateRight: "clamp",
   });
 
-  const midiaSrc = item.url || item.caminho;
+  const midiaSrc = item.url && item.url.startsWith("http") ? item.url : null;
   if (!midiaSrc) return null;
 
   const tituloCard = (item.rotulo || item.termo_busca || "").toUpperCase();
@@ -123,16 +140,16 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
     <div
       style={{
         position: "absolute",
-        top: 310,
+        top: 290,
         left: "50%",
         transform: `translate(-50%, ${translateY}px)`,
         opacity,
-        width: 820,
+        width: 840,
         borderRadius: 28,
         overflow: "hidden",
         backgroundColor: "#0f172a",
-        border: "3px solid rgba(255, 255, 255, 0.22)",
-        boxShadow: "0 24px 60px rgba(0, 0, 0, 0.75)",
+        border: "3px solid rgba(250, 204, 21, 0.55)",
+        boxShadow: "0 28px 65px rgba(0, 0, 0, 0.85)",
       }}
     >
       {tituloCard && (
@@ -143,7 +160,7 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
             fontFamily: "sans-serif",
             fontWeight: 900,
             fontSize: 28,
-            padding: "10px 24px",
+            padding: "12px 24px",
             letterSpacing: 1.5,
             textAlign: "center",
           }}
@@ -151,7 +168,7 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
           {tituloCard}
         </div>
       )}
-      <div style={{ width: "100%", height: 560, overflow: "hidden" }}>
+      <div style={{ width: "100%", height: 580, overflow: "hidden" }}>
         <Img
           src={midiaSrc}
           style={{
@@ -169,6 +186,7 @@ const CardOverlay: React.FC<{ item: CenaItem }> = ({ item }) => {
 export const ShortComposition: React.FC<ShortProps> = ({
   quadroEditorial,
   audioFile,
+  musicUrl,
   legendas,
   cenas,
 }) => {
@@ -183,17 +201,24 @@ export const ShortComposition: React.FC<ShortProps> = ({
     ? []
     : cenas?.overlays || [];
 
+  // Mantém a legenda visível mesmo em micro-pausas de respiração (< 0.45s)
   const legendaAtiva = legendas.find(
-    (l) => tempoAtualSeg >= l.inicio && tempoAtualSeg <= l.fim + 0.08
+    (l) => tempoAtualSeg >= l.inicio - 0.05 && tempoAtualSeg <= l.fim + 0.35
   );
 
   const progresso = (frame / Math.max(durationInFrames, 1)) * 100;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#060911" }}>
+      {/* Voz principal do Orus */}
       <Audio src={staticFile(audioFile)} volume={1.0} />
 
-      {/* Camada 1: Fundo Contínuo */}
+      {/* Trilha sonora ambiente de fundo (quando enviada pelo Python) */}
+      {musicUrl && musicUrl.startsWith("http") && (
+        <Audio src={musicUrl} volume={0.14} loop />
+      )}
+
+      {/* Camada 1: Fundo Dinâmico com Troca de Cenas */}
       {bgList.length > 0 ? (
         bgList.map((bg, idx) => {
           const fatia = Math.floor(durationInFrames / bgList.length);
@@ -203,7 +228,7 @@ export const ShortComposition: React.FC<ShortProps> = ({
           const isVideo = Boolean(src && src.toLowerCase().includes(".mp4"));
           return (
             <Sequence key={idx} from={from} durationInFrames={Math.max(1, dur)}>
-              <FundoAnimado src={src} isVideo={isVideo} />
+              <FundoAnimado src={src} isVideo={isVideo} index={idx} />
             </Sequence>
           );
         })
@@ -218,8 +243,8 @@ export const ShortComposition: React.FC<ShortProps> = ({
           top: 110,
           left: "50%",
           transform: "translateX(-50%)",
-          backgroundColor: "rgba(15, 23, 42, 0.85)",
-          border: "2px solid rgba(250, 204, 21, 0.7)",
+          backgroundColor: "rgba(15, 23, 42, 0.88)",
+          border: "2px solid rgba(250, 204, 21, 0.75)",
           borderRadius: 999,
           padding: "12px 34px",
           color: "#facc15",
@@ -228,6 +253,7 @@ export const ShortComposition: React.FC<ShortProps> = ({
           fontSize: 30,
           letterSpacing: 1.5,
           textTransform: "uppercase",
+          boxShadow: "0 10px 25px rgba(0,0,0,0.5)",
         }}
       >
         {quadroEditorial || "CURIOBOT"}
@@ -235,12 +261,12 @@ export const ShortComposition: React.FC<ShortProps> = ({
 
       {/* Camada 3: Cards Explicativos Sincronizados */}
       {overlayList.map((ov, idx) => {
-        const inicioFrame = Math.max(0, Math.floor((ov.inicio_seg ?? idx * 6) * fps));
+        const inicioFrame = Math.max(0, Math.floor((ov.inicio_seg ?? idx * 5) * fps));
         const fimFrame = Math.min(
           durationInFrames,
-          Math.floor((ov.fim_seg ?? (ov.inicio_seg ?? idx * 6) + 4) * fps)
+          Math.floor((ov.fim_seg ?? (ov.inicio_seg ?? idx * 5) + 4.2) * fps)
         );
-        const dur = Math.max(15, fimFrame - inicioFrame);
+        const dur = Math.max(18, fimFrame - inicioFrame);
         return (
           <Sequence key={idx} from={inicioFrame} durationInFrames={dur}>
             <CardOverlay item={ov} />
@@ -253,16 +279,16 @@ export const ShortComposition: React.FC<ShortProps> = ({
         <div
           style={{
             position: "absolute",
-            bottom: 360,
-            left: 60,
-            right: 60,
+            bottom: 350,
+            left: 55,
+            right: 55,
             display: "flex",
             justifyContent: "center",
           }}
         >
           <div
             style={{
-              backgroundColor: "rgba(9, 13, 22, 0.88)",
+              backgroundColor: "rgba(9, 13, 22, 0.90)",
               color: "#ffffff",
               fontFamily: "sans-serif",
               fontWeight: 900,

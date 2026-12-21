@@ -1,524 +1,309 @@
 {
   "quadroEditorial": "O Futuro Já Começou",
   "audioFile": "narration.wav",
+  "musicUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/Kevin_MacLeod_-_Impact_Moderato.ogg/Kevin_MacLeod_-_Impact_Moderato.ogg.mp3",
   "legendas": [
     {
-      "texto": "DUAS REGIÕES",
-      "inicio": 0.44,
-      "fim": 1.25
+      "texto": "E SE VOCÊ",
+      "inicio": 0.0,
+      "fim": 0.31
     },
     {
-      "texto": "DISTINTAS DO",
-      "inicio": 1.54,
-      "fim": 2.23
+      "texto": "PUDESSE CONSTRUIR",
+      "inicio": 1.26,
+      "fim": 2.22
     },
     {
-      "texto": "ESPAÇO-TEMPO,",
-      "inicio": 2.45,
-      "fim": 3.46
+      "texto": "UM MATERIAL SÓLIDO",
+      "inicio": 2.22,
+      "fim": 3.43
     },
     {
-      "texto": "UNIDAS POR",
-      "inicio": 3.73,
-      "fim": 3.91
+      "texto": "COM ESPAÇOS VAZIOS",
+      "inicio": 3.66,
+      "fim": 4.55
     },
     {
-      "texto": "UM TÚNEL",
-      "inicio": 4.54,
-      "fim": 4.96
+      "texto": "PERFEITAMENTE CALCULADOS",
+      "inicio": 4.55,
+      "fim": 5.76
     },
     {
-      "texto": "HIPOTÉTICO",
-      "inicio": 5.62,
-      "fim": 6.36
+      "texto": "EM ESCALA MOLECULAR?",
+      "inicio": 5.93,
+      "fim": 7.38
     },
     {
-      "texto": "CONHECIDO",
-      "inicio": 6.77,
-      "fim": 7.23
+      "texto": "A QUÍMICA RETICULAR",
+      "inicio": 8.53,
+      "fim": 8.88
     },
     {
-      "texto": "COMO O",
-      "inicio": 7.37,
-      "fim": 7.64
+      "texto": "É O ESTUDO",
+      "inicio": 9.93,
+      "fim": 10.37
     },
     {
-      "texto": "BURACO",
-      "inicio": 7.97,
-      "fim": 8.35
+      "texto": "DA LIGAÇÃO",
+      "inicio": 10.67,
+      "fim": 11.24
     },
     {
-      "texto": "DE MINHOCA.",
-      "inicio": 8.68,
-      "fim": 9.27
+      "texto": "DE ENTIDADES QUÍMICAS",
+      "inicio": 11.24,
+      "fim": 12.4
     },
     {
-      "texto": "ESSAS",
-      "inicio": 10.74,
-      "fim": 11.23
+      "texto": "COM UNIDADES DISTINTAS",
+      "inicio": 12.84,
+      "fim": 14.13
+    },
+    {
+      "texto": "ATRAVÉS DE FORTES",
+      "inicio": 14.51,
+      "fim": 14.69
+    },
+    {
+      "texto": "LIGAÇÕES EM ESTRUTURAS",
+      "inicio": 15.66,
+      "fim": 16.49
+    },
+    {
+      "texto": "ESTENDIDAS",
+      "inicio": 16.9,
+      "fim": 17.52
+    },
+    {
+      "texto": "COMO AS REDES",
+      "inicio": 18.16,
+      "fim": 18.42
+    },
+    {
+      "texto": "METALORGÂNICAS",
+      "inicio": 19.24,
+      "fim": 20.31
+    },
+    {
+      "texto": "CONHECIDAS EM INGLÊS",
+      "inicio": 20.49,
+      "fim": 21.44
+    },
+    {
+      "texto": "COMO MOFS",
+      "inicio": 21.69,
+      "fim": 22.26
+    },
+    {
+      "texto": "ESSES POLÍMEROS",
+      "inicio": 23.24,
+      "fim": 23.39
+    },
+    {
+      "texto": "DE COORDENAÇÃO",
+      "inicio": 24.17,
+      "fim": 24.82
+    },
+    {
+      "texto": "ALTAMENTE POROSOS",
+      "inicio": 25.33,
+      "fim": 26.24
+    },
+    {
+      "texto": "SÃO FORMADOS",
+      "inicio": 26.48,
+      "fim": 26.97
+    },
+    {
+      "texto": "POR BLOCOS MOLECULARES",
+      "inicio": 27.54,
+      "fim": 28.53
+    },
+    {
+      "texto": "INTERLIGADOS",
+      "inicio": 28.94,
+      "fim": 29.81
+    },
+    {
+      "texto": "ESSA POROSIDADE",
+      "inicio": 30.71,
+      "fim": 31.43
+    },
+    {
+      "texto": "PODE SER UTILIZADA",
+      "inicio": 31.68,
+      "fim": 32.41
+    },
+    {
+      "texto": "DENTRE OUTRAS",
+      "inicio": 32.71,
+      "fim": 33.16
+    },
+    {
+      "texto": "APLICAÇÕES",
+      "inicio": 33.63,
+      "fim": 34.26
+    },
+    {
+      "texto": "NA DESCONTAMINAÇÃO",
+      "inicio": 34.63,
+      "fim": 35.35
+    },
+    {
+      "texto": "DA ÁGUA",
+      "inicio": 35.54,
+      "fim": 35.81
+    },
+    {
+      "texto": "POR ADISSORÇÃO",
+      "inicio": 36.2,
+      "fim": 36.82
+    },
+    {
+      "texto": "AO TRANSFORMAR",
+      "inicio": 37.8,
+      "fim": 38.39
+    },
+    {
+      "texto": "ESTRUTURAS INVISÍVEIS",
+      "inicio": 38.87,
+      "fim": 39.57
+    },
+    {
+      "texto": "EM FERRAMENTAS PRÁTICAS",
+      "inicio": 40.04,
+      "fim": 41.14
+    },
+    {
+      "texto": "ATRAVÉS DE SEQUÊNCIAS",
+      "inicio": 41.66,
+      "fim": 42.28
+    },
+    {
+      "texto": "DIDÁTICAS",
+      "inicio": 42.65,
+      "fim": 43.13
+    },
+    {
+      "texto": "E ATIVIDADES EXPERIMENTAIS",
+      "inicio": 43.52,
+      "fim": 44.6
+    },
+    {
+      "texto": "A CIÊNCIA ABRE CAMINHO",
+      "inicio": 45.2,
+      "fim": 45.39
+    },
+    {
+      "texto": "PARA RESOLVER",
+      "inicio": 46.47,
+      "fim": 46.95
+    },
+    {
+      "texto": "PROBLEMAS REAIS",
+      "inicio": 47.46,
+      "fim": 48.06
+    },
+    {
+      "texto": "O FUTURO",
+      "inicio": 49.03,
+      "fim": 49.36
+    },
+    {
+      "texto": "JÁ COMEÇOU",
+      "inicio": 49.75,
+      "fim": 50.16
+    },
+    {
+      "texto": "NOS LABORATÓRIOS",
+      "inicio": 50.5,
+      "fim": 51.02
+    },
+    {
+      "texto": "DE PESQUISA",
+      "inicio": 51.36,
+      "fim": 51.82
+    },
+    {
+      "texto": "QUANDO DESENHAMOS",
+      "inicio": 52.89,
+      "fim": 53.01
     },
     {
       "texto": "ESTRUTURAS",
-      "inicio": 11.66,
-      "fim": 12.01
+      "inicio": 53.87,
+      "fim": 54.27
     },
     {
-      "texto": "SE BASEIAM",
-      "inicio": 12.33,
-      "fim": 12.78
+      "texto": "NO NÍVEL ATÔMICO",
+      "inicio": 54.59,
+      "fim": 55.24
     },
     {
-      "texto": "EM UMA",
-      "inicio": 12.92,
-      "fim": 13.19
+      "texto": "ENCONTRAMOS ESPAÇO",
+      "inicio": 55.98,
+      "fim": 56.64
     },
     {
-      "texto": "SOLUÇÃO",
-      "inicio": 13.51,
-      "fim": 13.98
+      "texto": "PARA SOLUCIONAR",
+      "inicio": 57.07,
+      "fim": 57.49
     },
     {
-      "texto": "PARTICULAR",
-      "inicio": 14.54,
-      "fim": 15.02
+      "texto": "OS MAIORES DESAFIOS",
+      "inicio": 57.95,
+      "fim": 58.56
     },
     {
-      "texto": "DAS EQUAÇÕES",
-      "inicio": 15.22,
-      "fim": 15.65
+      "texto": "DO NOSSO TEMPO",
+      "inicio": 58.84,
+      "fim": 59.44
     },
     {
-      "texto": "DE CAMPO",
-      "inicio": 15.86,
-      "fim": 16.14
-    },
-    {
-      "texto": "DE EINSTEIN,",
-      "inicio": 16.59,
-      "fim": 16.8
-    },
-    {
-      "texto": "E SÃO",
-      "inicio": 17.37,
-      "fim": 17.61
-    },
-    {
-      "texto": "TOTALMENTE",
-      "inicio": 18.23,
-      "fim": 18.73
-    },
-    {
-      "texto": "COMPATÍVEIS",
-      "inicio": 19.34,
-      "fim": 19.86
-    },
-    {
-      "texto": "COM A",
-      "inicio": 19.98,
-      "fim": 20.21
-    },
-    {
-      "texto": "RELATIVIDADE",
-      "inicio": 20.73,
-      "fim": 21.28
-    },
-    {
-      "texto": "GERAL.",
-      "inicio": 21.46,
-      "fim": 21.83
-    },
-    {
-      "texto": "PODE-SE",
-      "inicio": 22.48,
-      "fim": 22.88
-    },
-    {
-      "texto": "VISUALIZÁ-LAS",
-      "inicio": 23.51,
-      "fim": 24.15
-    },
-    {
-      "texto": "COMO UM",
-      "inicio": 24.36,
-      "fim": 24.62
-    },
-    {
-      "texto": "TÚNEL",
-      "inicio": 24.99,
-      "fim": 25.32
-    },
-    {
-      "texto": "COM DUAS",
-      "inicio": 25.59,
-      "fim": 25.86
-    },
-    {
-      "texto": "EXTREMIDADES",
-      "inicio": 26.49,
-      "fim": 27.02
-    },
-    {
-      "texto": "EM PONTOS",
-      "inicio": 27.27,
-      "fim": 27.56
-    },
-    {
-      "texto": "SEPARADOS,",
-      "inicio": 28.16,
-      "fim": 28.66
-    },
-    {
-      "texto": "SEJA EM",
-      "inicio": 29.07,
-      "fim": 29.35
-    },
-    {
-      "texto": "LUGARES",
-      "inicio": 29.74,
-      "fim": 30.1
-    },
-    {
-      "texto": "DIFERENTES,",
-      "inicio": 30.59,
-      "fim": 31.11
-    },
-    {
-      "texto": "EM MOMENTOS",
-      "inicio": 31.42,
-      "fim": 31.95
-    },
-    {
-      "texto": "DISTINTOS,",
-      "inicio": 32.41,
-      "fim": 32.84
-    },
-    {
-      "texto": "OU COM ESSAS",
-      "inicio": 33.15,
-      "fim": 33.56
-    },
-    {
-      "texto": "DUAS DIFERENÇAS",
-      "inicio": 34.02,
-      "fim": 34.45
-    },
-    {
-      "texto": "AO MESMO TEMPO.",
-      "inicio": 34.82,
-      "fim": 35.34
-    },
-    {
-      "texto": "NA ESCALA",
-      "inicio": 36.66,
-      "fim": 37.07
-    },
-    {
-      "texto": "QUÂNTICA,",
-      "inicio": 37.59,
-      "fim": 38.08
-    },
-    {
-      "texto": "QUALQUER",
-      "inicio": 38.57,
-      "fim": 38.99
-    },
-    {
-      "texto": "TEORIA",
-      "inicio": 39.38,
-      "fim": 39.73
-    },
-    {
-      "texto": "RAZOÁVEL",
-      "inicio": 40.23,
-      "fim": 40.76
-    },
-    {
-      "texto": "DE GRAVIDADE",
-      "inicio": 41.22,
-      "fim": 41.68
-    },
-    {
-      "texto": "PERMITE",
-      "inicio": 42.13,
-      "fim": 42.5
-    },
-    {
-      "texto": "QUE UNIVERSOS",
-      "inicio": 42.85,
-      "fim": 43.19
-    },
-    {
-      "texto": "FECHADOS",
-      "inicio": 43.63,
-      "fim": 44.02
-    },
-    {
-      "texto": "SE RAMIFIQUEM",
-      "inicio": 44.6,
-      "fim": 45.1
-    },
-    {
-      "texto": "DE NOSSA",
-      "inicio": 45.31,
-      "fim": 45.6
-    },
-    {
-      "texto": "REGIÃO",
-      "inicio": 45.92,
-      "fim": 46.22
-    },
-    {
-      "texto": "QUASE PLANA",
-      "inicio": 46.68,
-      "fim": 47.16
-    },
-    {
-      "texto": "DE ESPAÇO-TEMPO.",
-      "inicio": 47.6,
-      "fim": 48.24
-    },
-    {
-      "texto": "ESSE UNIVERSOS",
-      "inicio": 48.88,
-      "fim": 49.62
-    },
-    {
-      "texto": "CORRESPONDEM",
-      "inicio": 50.11,
-      "fim": 50.78
-    },
-    {
-      "texto": "A BURACOS",
-      "inicio": 51.05,
-      "fim": 51.46
-    },
-    {
-      "texto": "DE MINHOCA",
-      "inicio": 51.81,
-      "fim": 52.08
-    },
-    {
-      "texto": "QUE CONECTAM",
-      "inicio": 52.68,
-      "fim": 53.15
-    },
-    {
-      "texto": "DUAS REGIÕES",
-      "inicio": 53.64,
-      "fim": 54.12
-    },
-    {
-      "texto": "ASSINTOTICAMENTE",
-      "inicio": 54.91,
-      "fim": 55.67
-    },
-    {
-      "texto": "EUCLIDIANAS.",
-      "inicio": 56.1,
-      "fim": 56.76
-    },
-    {
-      "texto": "COMO UM",
-      "inicio": 57.54,
-      "fim": 57.87
-    },
-    {
-      "texto": "OBSERVADOR",
-      "inicio": 58.46,
-      "fim": 59.01
-    },
-    {
-      "texto": "NA REGIÃO",
-      "inicio": 59.34,
-      "fim": 59.62
-    },
-    {
-      "texto": "PLANA,",
-      "inicio": 59.9,
-      "fim": 60.02
-    },
-    {
-      "texto": "NÃO CONSEGUE",
-      "inicio": 60.77,
-      "fim": 61.16
-    },
-    {
-      "texto": "MEDIR",
-      "inicio": 61.54,
-      "fim": 61.85
-    },
-    {
-      "texto": "ESSE ESTADO",
-      "inicio": 62.16,
-      "fim": 62.53
-    },
-    {
-      "texto": "QUÂNTICO,",
-      "inicio": 62.97,
-      "fim": 63.09
-    },
-    {
-      "texto": "ELE PRECISA",
-      "inicio": 63.81,
-      "fim": 64.12
-    },
-    {
-      "texto": "SOMAR",
-      "inicio": 64.55,
-      "fim": 64.92
-    },
-    {
-      "texto": "TODAS AS",
-      "inicio": 65.23,
-      "fim": 65.51
-    },
-    {
-      "texto": "POSSIBILIDADES,",
-      "inicio": 66.08,
-      "fim": 66.3
-    },
-    {
-      "texto": "FAZENDO COM",
-      "inicio": 67.24,
-      "fim": 67.56
-    },
-    {
-      "texto": "QUE O ESTADO",
-      "inicio": 67.8,
-      "fim": 68.14
-    },
-    {
-      "texto": "FINAL PAREÇA",
-      "inicio": 68.61,
-      "fim": 69.11
-    },
-    {
-      "texto": "MISTO",
-      "inicio": 69.58,
-      "fim": 70.01
-    },
-    {
-      "texto": "EM VEZ",
-      "inicio": 70.3,
-      "fim": 70.53
-    },
-    {
-      "texto": "DE PURO.",
-      "inicio": 70.83,
-      "fim": 71.27
-    },
-    {
-      "texto": "A GEOMETRIA",
-      "inicio": 72.26,
-      "fim": 72.78
-    },
-    {
-      "texto": "DO COSMOS",
-      "inicio": 73.19,
-      "fim": 73.55
-    },
-    {
-      "texto": "GUARDA ATALHOS",
-      "inicio": 73.98,
-      "fim": 74.45
-    },
-    {
-      "texto": "QUE DESAFIAM",
-      "inicio": 75.05,
-      "fim": 75.63
-    },
-    {
-      "texto": "NOSSA COMPREENSÃO",
-      "inicio": 76.12,
-      "fim": 76.65
-    },
-    {
-      "texto": "LINEAR",
-      "inicio": 77.06,
-      "fim": 77.47
-    },
-    {
-      "texto": "DA REALIDADE.",
-      "inicio": 77.89,
-      "fim": 78.43
-    },
-    {
-      "texto": "O QUE MAIS",
-      "inicio": 79.03,
-      "fim": 79.37
-    },
-    {
-      "texto": "A CIÊNCIA",
-      "inicio": 79.77,
-      "fim": 80.12
-    },
-    {
-      "texto": "ESCONDE",
-      "inicio": 80.5,
-      "fim": 80.9
-    },
-    {
-      "texto": "NAS DOBRAS",
-      "inicio": 81.25,
-      "fim": 81.65
-    },
-    {
-      "texto": "DO ESPAÇO?",
-      "inicio": 82.04,
-      "fim": 82.55
-    },
-    {
-      "texto": "DEIXE SUA",
-      "inicio": 83.1,
-      "fim": 83.39
-    },
-    {
-      "texto": "OPINIÃO",
-      "inicio": 83.74,
-      "fim": 84.15
+      "texto": "DEIXE SUA OPINIÃO",
+      "inicio": 60.37,
+      "fim": 60.66
     },
     {
       "texto": "NOS COMENTÁRIOS",
-      "inicio": 84.51,
-      "fim": 85.03
+      "inicio": 61.28,
+      "fim": 61.86
     },
     {
       "texto": "E SIGA O CANAL",
-      "inicio": 85.53,
-      "fim": 86.01
+      "inicio": 62.14,
+      "fim": 62.5
     },
     {
       "texto": "PARA EXPLORAR",
-      "inicio": 86.37,
-      "fim": 86.82
+      "inicio": 62.89,
+      "fim": 63.27
     },
     {
-      "texto": "O ALÉM",
-      "inicio": 87.11,
-      "fim": 87.35
+      "texto": "O MUNDO",
+      "inicio": 63.54,
+      "fim": 63.8
     },
     {
-      "texto": "DO ÓBVIO.",
-      "inicio": 87.72,
-      "fim": 88.01
+      "texto": "ALÉM DO ÓBVIO",
+      "inicio": 64.13,
+      "fim": 64.68
     }
   ],
   "cenas": {
     "background_clips": [
       {
-        "arquivo": "output\\temp_media\\background_01.mp4",
-        "tipo": "video",
-        "termo": "Buraco de minhoca"
-      },
-      {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Futuro Já Começou"
+        "termo": "O Futuro Já Começou",
+        "url": "https://cdn.pixabay.com/video/2015/08/07/5-135665794_medium.mp4"
       },
       {
-        "arquivo": "output\\temp_media\\background_03.mp4",
-        "tipo": "video",
-        "termo": "abstract dark background"
+        "url": "https://cdn.pixabay.com/video/2016/10/21/6044-188286505_medium.mp4",
+        "termo_busca": "deep space nebula"
+      },
+      {
+        "url": "https://cdn.pixabay.com/video/2017/05/03/8947-215890483_medium.mp4",
+        "termo_busca": "earth from space"
       }
     ],
     "overlays": [
@@ -526,53 +311,13 @@
         "numero": 1,
         "arquivo": "output\\temp_media\\overlay_01_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 0.46,
-        "fim_seg": 3.46,
+        "inicio_seg": 0.1,
+        "fim_seg": 3.1,
         "movimento_camera": "zoom_in",
-        "termo": "spacetime fabric grid",
-        "trecho_narracao": "DUAS REGIÕES"
-      },
-      {
-        "numero": 2,
-        "arquivo": "output\\temp_media\\overlay_02_1.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 18.79,
-        "fim_seg": 21.79,
-        "movimento_camera": "zoom_in",
-        "termo": "gravitational lensing space",
-        "trecho_narracao": "TOTALMENTE"
-      },
-      {
-        "numero": 3,
-        "arquivo": "output\\temp_media\\overlay_03_1.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 39.57,
-        "fim_seg": 42.57,
-        "movimento_camera": "pan_esquerda",
-        "termo": "quantum foam physics",
-        "trecho_narracao": "QUÂNTICA,"
-      },
-      {
-        "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 64.4,
-        "fim_seg": 67.4,
-        "movimento_camera": "zoom_out",
-        "termo": "flat spacetime grid",
-        "trecho_narracao": "NA REGIÃO"
-      },
-      {
-        "numero": 5,
-        "arquivo": "output\\temp_media\\overlay_05_1.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 87.73,
-        "fim_seg": 88.01,
-        "movimento_camera": "zoom_in",
-        "termo": "mysterious black hole",
-        "trecho_narracao": "A CIÊNCIA ESCONDE"
+        "termo": "molecular structure",
+        "trecho_narracao": "E SE VOCÊ",
+        "url": "https://pixabay.com/get/g73ec4a313136e038d16d83b3d20f5cf640677e3bc488626a308cd6a80f62b6f7ba6c28a74a6a92a6acf345c88825d423_1280.jpg"
       }
-    ],
-    "legacy_items": []
+    ]
   }
 }

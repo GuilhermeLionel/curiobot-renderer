@@ -3,7 +3,7 @@ import {
   AbsoluteFill,
   Audio,
   Img,
-  OffthreadVideo,
+  Video,
   Sequence,
   interpolate,
   spring,
@@ -82,7 +82,7 @@ const FundoAnimado: React.FC<{ src?: string; isVideo?: boolean; index?: number }
   return (
     <AbsoluteFill style={{ overflow: "hidden", backgroundColor: "#070a12" }}>
       {isVideo ? (
-        <OffthreadVideo
+        <Video
           src={src!}
           muted
           style={{

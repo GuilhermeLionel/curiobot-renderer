@@ -1,357 +1,351 @@
 {
-  "quadroEditorial": "O Lado Oculto",
+  "quadroEditorial": "O Futuro Já Começou",
   "audioFile": "narration.wav",
-  "musicUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/Kevin_MacLeod_-_Impact_Moderato.ogg/Kevin_MacLeod_-_Impact_Moderato.ogg.mp3",
   "legendas": [
     {
-      "texto": "IMAGENS DE",
+      "texto": "HÁ CERCA DE",
       "inicio": 0.0,
-      "fim": 0.29
+      "fim": 0.59
     },
     {
-      "texto": "SATÉLITE",
-      "inicio": 0.86,
-      "fim": 1.54
+      "texto": "4,6 BILHÕES",
+      "inicio": 1.06,
+      "fim": 2.69
     },
     {
-      "texto": "REVELAM",
-      "inicio": 1.93,
-      "fim": 2.14
+      "texto": "DE ANOS,",
+      "inicio": 2.69,
+      "fim": 3.74
     },
     {
-      "texto": "SELVAS",
-      "inicio": 2.58,
-      "fim": 3.12
+      "texto": "UMA REGIÃO",
+      "inicio": 4.11,
+      "fim": 4.34
     },
     {
-      "texto": "VERDES E",
-      "inicio": 3.44,
-      "fim": 3.79
+      "texto": "DENSA DE",
+      "inicio": 4.55,
+      "fim": 5.04
     },
     {
-      "texto": "DENSAS NO",
-      "inicio": 4.12,
-      "fim": 4.45
+      "texto": "UMA NUVEM",
+      "inicio": 5.04,
+      "fim": 5.52
     },
     {
-      "texto": "FUNDO DO",
-      "inicio": 4.77,
-      "fim": 5.12
+      "texto": "MOLECULAR",
+      "inicio": 6.01,
+      "fim": 6.46
     },
     {
-      "texto": "MAR,",
-      "inicio": 5.38,
-      "fim": 5.73
+      "texto": "COLAPSOU,",
+      "inicio": 7.03,
+      "fim": 7.65
     },
     {
-      "texto": "CRESCENDO EM",
-      "inicio": 6.18,
-      "fim": 6.55
+      "texto": "CRIANDO O SOL",
+      "inicio": 8.36,
+      "fim": 9.22
     },
     {
-      "texto": "ÁGUAS GÉLIDAS,",
-      "inicio": 7.15,
-      "fim": 7.74
+      "texto": "E UM DISCO",
+      "inicio": 9.48,
+      "fim": 9.88
     },
     {
-      "texto": "ONDE ÁRVORES",
-      "inicio": 8.35,
-      "fim": 8.76
+      "texto": "PROTOPLANETÁRIO.",
+      "inicio": 10.37,
+      "fim": 11.24
     },
     {
-      "texto": "COMUNS",
-      "inicio": 9.15,
-      "fim": 9.38
+      "texto": "99,86%",
+      "inicio": 14.19,
+      "fim": 16.72
     },
     {
-      "texto": "JAMAIS",
-      "inicio": 9.77,
-      "fim": 10.15
+      "texto": "DA MASSA",
+      "inicio": 16.72,
+      "fim": 17.04
     },
     {
-      "texto": "SOBREVIVERIAM.",
-      "inicio": 10.82,
-      "fim": 11.45
+      "texto": "DO SISTEMA",
+      "inicio": 17.04,
+      "fim": 17.4
     },
     {
-      "texto": "ESSAS",
-      "inicio": 11.97,
-      "fim": 12.35
+      "texto": "SOLAR",
+      "inicio": 17.73,
+      "fim": 18.16
     },
     {
-      "texto": "ESTRUTURAS",
-      "inicio": 12.87,
-      "fim": 13.34
+      "texto": "É CONSTITUÍDA",
+      "inicio": 18.53,
+      "fim": 18.65
     },
     {
-      "texto": "SUBMARINAS",
-      "inicio": 13.88,
-      "fim": 14.28
+      "texto": "QUASE",
+      "inicio": 19.35,
+      "fim": 19.65
     },
     {
-      "texto": "DE MACROALGAS",
-      "inicio": 14.86,
-      "fim": 15.35
+      "texto": "INTEIRAMENTE",
+      "inicio": 20.25,
+      "fim": 20.91
     },
     {
-      "texto": "COBREM VASTAS",
-      "inicio": 15.82,
-      "fim": 16.32
+      "texto": "PELA MASSA",
+      "inicio": 20.91,
+      "fim": 21.27
     },
     {
-      "texto": "EXTENSÕES",
-      "inicio": 16.59,
-      "fim": 17.26
+      "texto": "DO SOL.",
+      "inicio": 21.58,
+      "fim": 21.91
     },
     {
-      "texto": "DA ZONA",
-      "inicio": 17.36,
-      "fim": 17.65
+      "texto": "OS PLANETAS",
+      "inicio": 22.38,
+      "fim": 22.76
     },
     {
-      "texto": "NERÍTICA",
-      "inicio": 18.06,
-      "fim": 18.38
+      "texto": "MAIS PRÓXIMOS",
+      "inicio": 23.12,
+      "fim": 23.66
     },
     {
-      "texto": "COSTEIRA.",
-      "inicio": 18.82,
-      "fim": 19.3
+      "texto": "SÃO OS QUATRO",
+      "inicio": 23.9,
+      "fim": 24.32
     },
     {
-      "texto": "POR DÉCADAS,",
-      "inicio": 19.82,
-      "fim": 20.35
+      "texto": "PLANETAS",
+      "inicio": 24.59,
+      "fim": 24.94
     },
     {
-      "texto": "A CIÊNCIA",
-      "inicio": 20.66,
-      "fim": 20.93
+      "texto": "TERRESTRES",
+      "inicio": 25.38,
+      "fim": 25.87
     },
     {
-      "texto": "ACREDITOU",
-      "inicio": 21.37,
-      "fim": 21.75
+      "texto": "E ROCHOSOS,",
+      "inicio": 26.24,
+      "fim": 26.78
     },
     {
-      "texto": "QUE ELAS",
-      "inicio": 21.99,
-      "fim": 22.18
+      "texto": "MERCÚRIO,",
+      "inicio": 27.19,
+      "fim": 27.6
     },
     {
-      "texto": "DEPENDIAM",
-      "inicio": 22.68,
-      "fim": 23.03
+      "texto": "VÉNUS,",
+      "inicio": 28.03,
+      "fim": 28.38
     },
     {
-      "texto": "EXCLUSIVAMENTE",
-      "inicio": 23.59,
-      "fim": 24.16
+      "texto": "TERRA",
+      "inicio": 28.78,
+      "fim": 28.92
     },
     {
-      "texto": "DO FRIO",
-      "inicio": 24.37,
-      "fim": 24.63
+      "texto": "E MARTE,",
+      "inicio": 29.4,
+      "fim": 29.84
     },
     {
-      "texto": "POLAR E",
-      "inicio": 24.89,
-      "fim": 25.13
+      "texto": "ENQUANTO",
+      "inicio": 30.35,
+      "fim": 30.74
     },
     {
-      "texto": "TEMPERADO",
-      "inicio": 25.68,
-      "fim": 26.06
+      "texto": "ALÉM DA LINHA",
+      "inicio": 31.03,
+      "fim": 31.4
     },
     {
-      "texto": "PARA",
-      "inicio": 26.22,
-      "fim": 26.41
+      "texto": "DE GELO,",
+      "inicio": 31.66,
+      "fim": 31.99
     },
     {
-      "texto": "SOBREVIVER",
-      "inicio": 26.96,
-      "fim": 27.56
+      "texto": "ENCONTRAM-SE",
+      "inicio": 32.49,
+      "fim": 32.91
     },
     {
-      "texto": "E SUSTENTAR",
-      "inicio": 27.91,
-      "fim": 28.32
+      "texto": "OS GIGANTES",
+      "inicio": 33.25,
+      "fim": 33.69
     },
     {
-      "texto": "ECOSSISTEMAS",
-      "inicio": 28.91,
-      "fim": 29.56
+      "texto": "GASOSOS",
+      "inicio": 34.1,
+      "fim": 34.51
     },
     {
-      "texto": "INTEIROS.",
-      "inicio": 29.9,
-      "fim": 30.34
+      "texto": "E GELADOS.",
+      "inicio": 34.82,
+      "fim": 35.27
     },
     {
-      "texto": "NO ENTANTO,",
-      "inicio": 30.68,
-      "fim": 31.42
-    },
-    {
-      "texto": "EXPEDIÇÕES",
-      "inicio": 31.84,
-      "fim": 32.32
-    },
-    {
-      "texto": "RECENTES",
-      "inicio": 32.74,
-      "fim": 33.15
-    },
-    {
-      "texto": "REGISTRARAM",
-      "inicio": 33.67,
-      "fim": 34.02
-    },
-    {
-      "texto": "FLORESTAS",
-      "inicio": 34.42,
-      "fim": 34.81
-    },
-    {
-      "texto": "IDÊNTICAS",
-      "inicio": 35.3,
-      "fim": 35.5
-    },
-    {
-      "texto": "PROSPERANDO",
-      "inicio": 36.21,
-      "fim": 36.65
-    },
-    {
-      "texto": "EM ÁGUAS",
-      "inicio": 36.93,
+      "texto": "O SISTEMA",
+      "inicio": 36.81,
       "fim": 37.19
     },
     {
-      "texto": "TROPICAIS",
-      "inicio": 37.76,
-      "fim": 38.16
+      "texto": "SOLAR",
+      "inicio": 37.5,
+      "fim": 37.9
     },
     {
-      "texto": "NA COSTA",
-      "inicio": 38.44,
-      "fim": 38.74
+      "texto": "É UM SISTEMA",
+      "inicio": 38.17,
+      "fim": 38.61
     },
     {
-      "texto": "DO EQUADOR.",
-      "inicio": 39.17,
-      "fim": 39.56
+      "texto": "DINÂMICO",
+      "inicio": 39.07,
+      "fim": 39.52
     },
     {
-      "texto": "MESMO",
-      "inicio": 40.16,
-      "fim": 40.54
+      "texto": "COMPLEXO",
+      "inicio": 40.02,
+      "fim": 40.55
     },
     {
-      "texto": "COBRINDO UMA",
-      "inicio": 40.9,
-      "fim": 41.22
+      "texto": "E FASCINANTE.",
+      "inicio": 40.92,
+      "fim": 41.52
     },
     {
-      "texto": "FRAÇÃO MÍNIMA",
-      "inicio": 41.74,
-      "fim": 42.14
+      "texto": "CONHECIMENTOS",
+      "inicio": 42.43,
+      "fim": 43.09
     },
     {
-      "texto": "DA SUPERFÍCIE",
-      "inicio": 42.53,
-      "fim": 42.94
+      "texto": "BÁSICOS",
+      "inicio": 43.33,
+      "fim": 43.73
     },
     {
-      "texto": "DO PLANETA,",
-      "inicio": 43.34,
-      "fim": 43.79
+      "texto": "DE GRAVIDADE",
+      "inicio": 44.14,
+      "fim": 44.76
     },
     {
-      "texto": "ESSAS COMUNIDADES",
-      "inicio": 44.3,
-      "fim": 44.92
+      "texto": "E PERTURBAÇÃO",
+      "inicio": 45.19,
+      "fim": 45.83
     },
     {
-      "texto": "PRODUZEM",
-      "inicio": 45.41,
-      "fim": 45.74
+      "texto": "AJUDAM",
+      "inicio": 46.13,
+      "fim": 46.55
     },
     {
-      "texto": "UMA FRAÇÃO",
-      "inicio": 46.12,
-      "fim": 46.46
+      "texto": "A COMPREENDER",
+      "inicio": 46.89,
+      "fim": 47.31
     },
     {
-      "texto": "DESPROPORCIONAL",
-      "inicio": 47.16,
-      "fim": 47.88
+      "texto": "FEIÇÕES DIVERSAS,",
+      "inicio": 47.75,
+      "fim": 48.34
     },
     {
-      "texto": "DA ENERGIA",
-      "inicio": 48.24,
-      "fim": 48.65
+      "texto": "COMO",
+      "inicio": 48.62,
+      "fim": 48.87
     },
     {
-      "texto": "QUE ALIMENTA",
-      "inicio": 49.07,
-      "fim": 49.46
+      "texto": "O AQUECIMENTO",
+      "inicio": 49.2,
+      "fim": 49.72
     },
     {
-      "texto": "A VIDA",
-      "inicio": 49.71,
-      "fim": 49.95
+      "texto": "DE LUAS",
+      "inicio": 50.01,
+      "fim": 50.42
     },
     {
-      "texto": "MARINHA",
-      "inicio": 50.31,
-      "fim": 50.62
+      "texto": "E A ESTRUTURA",
+      "inicio": 50.71,
+      "fim": 51.14
     },
     {
-      "texto": "GLOBAL.",
-      "inicio": 50.98,
-      "fim": 51.36
+      "texto": "DOS ANÉIS",
+      "inicio": 51.45,
+      "fim": 51.8
     },
     {
-      "texto": "A NATUREZA",
-      "inicio": 51.91,
-      "fim": 52.37
+      "texto": "DE SATURNO.",
+      "inicio": 52.07,
+      "fim": 52.55
     },
     {
-      "texto": "SEMPRE",
-      "inicio": 52.79,
-      "fim": 53.15
+      "texto": "COMPREENDER",
+      "inicio": 52.55,
+      "fim": 53.83
     },
     {
-      "texto": "ENCONTRA",
-      "inicio": 53.48,
-      "fim": 53.86
+      "texto": "ESSAS ENGRENAGENS",
+      "inicio": 55.23,
+      "fim": 55.78
     },
     {
-      "texto": "CAMINHOS",
-      "inicio": 54.26,
-      "fim": 54.67
+      "texto": "CELESTES",
+      "inicio": 56.13,
+      "fim": 56.56
     },
     {
-      "texto": "PARA SURPREENDER",
-      "inicio": 55.06,
-      "fim": 55.18
+      "texto": "REVELA A DELICADA",
+      "inicio": 56.91,
+      "fim": 57.54
     },
     {
-      "texto": "NOSSAS",
-      "inicio": 55.93,
-      "fim": 56.17
+      "texto": "ARQUITETURA",
+      "inicio": 58.01,
+      "fim": 58.5
     },
     {
-      "texto": "CERTEZAS",
-      "inicio": 56.63,
-      "fim": 57.06
+      "texto": "DO NOSSO ENDEREÇO",
+      "inicio": 58.86,
+      "fim": 59.36
     },
     {
-      "texto": "MAIS BÁSICAS.",
-      "inicio": 57.48,
-      "fim": 57.94
+      "texto": "NO COSMOS.",
+      "inicio": 59.67,
+      "fim": 60.11
+    },
+    {
+      "texto": "DEIXE SUA OPINIÃO",
+      "inicio": 60.79,
+      "fim": 61.27
+    },
+    {
+      "texto": "NOS COMENTÁRIOS",
+      "inicio": 61.65,
+      "fim": 62.16
+    },
+    {
+      "texto": "E SIGA O CANAL",
+      "inicio": 62.6,
+      "fim": 63.03
+    },
+    {
+      "texto": "PARA EXPLORAR",
+      "inicio": 63.4,
+      "fim": 63.79
+    },
+    {
+      "texto": "MAIS MISTÉRIOS",
+      "inicio": 64.13,
+      "fim": 64.64
+    },
+    {
+      "texto": "ALÉM DO ÓBVIO.",
+      "inicio": 64.96,
+      "fim": 65.42
     }
   ],
   "cenas": {
@@ -359,16 +353,16 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Floresta de algas",
-        "url": "https://cdn.pixabay.com/video/2023/09/10/179950-862981933_medium.mp4",
-        "rotulo": "Floresta de algas"
+        "termo": "Sistema Solar",
+        "url": "https://cdn.pixabay.com/video/2018/03/31/15299-262921851_medium.mp4",
+        "rotulo": "Sistema Solar"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Lado Oculto",
+        "termo": "O Futuro Já Começou",
         "url": "https://cdn.pixabay.com/video/2023/09/22/181881-867575967_medium.mp4",
-        "rotulo": "O Lado Oculto"
+        "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
@@ -386,46 +380,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "satellite earth view",
-        "trecho_narracao": "IMAGENS DE",
-        "url": "https://pixabay.com/get/gc1e6df3e0bf69cf54c259d1c0851307704bda6e771caeddc0b8ad14366473d2c65ff89894da115128223cbdac0b37b9e077a76e84c08f0c73c788c59cb8facf0_1280.jpg",
-        "rotulo": "satellite earth view"
+        "termo": "ancient nebula space",
+        "trecho_narracao": "HÁ CERCA DE",
+        "url": "https://pixabay.com/get/g96cf8dabd7f7d821c4580ada450a6b2ff499fbaf2ba93c7147ba2d6596833175fa0734a1247be87e936b3a0c8c777b19ef4b2a4028d8bb59875f1ce00b7846ba_1280.jpg",
+        "rotulo": "ancient nebula space"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 18.78,
-        "fim_seg": 21.78,
-        "movimento_camera": "zoom_in",
-        "termo": "coastal ocean floor",
-        "trecho_narracao": "COSTEIRA.",
-        "url": "https://pixabay.com/get/g9b2ff3445076b1cbe661cf81387aa2c136363a46b92c0438116c527e5e43bfaabdb4c84b32046831ab31da270ce9a492bbb508cb223494d4e3633df9d4a6b282_1280.jpg",
-        "rotulo": "coastal ocean floor"
+        "inicio_seg": 25.12,
+        "fim_seg": 28.12,
+        "movimento_camera": "pan_esquerda",
+        "termo": "inner rocky planets",
+        "trecho_narracao": "E ROCHOSOS,",
+        "url": "https://pixabay.com/get/g1ca1cd8d70f9719065be9e7ede4da03c07f59d59b91ebff4974f6d29ebee3725ac135ba51cdbf3195a0af9c7cc069e887b36d1439a5e91505245bde63135dcc6_1280.png",
+        "rotulo": "inner rocky planets"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 38.31,
-        "fim_seg": 41.31,
-        "movimento_camera": "zoom_out",
-        "termo": "ecuador coast map",
-        "trecho_narracao": "DO EQUADOR.",
-        "url": "https://pixabay.com/get/gb9313c6b77f9012a5a4071f8a71f1f631983fe03c876009898b6cb823f4f40ac715d15579702bba388f6840033e089ae1dc03df35a9250ea33781f644f3f1b06_1280.jpg",
-        "rotulo": "ecuador coast map"
+        "inicio_seg": 45.71,
+        "fim_seg": 48.71,
+        "movimento_camera": "pan_esquerda",
+        "termo": "orbital gravity physics",
+        "trecho_narracao": "COMPREENDER",
+        "url": "https://pixabay.com/get/g93f89f463dd3d25df8c441ad46ca579293c43c09308ee56522a1a39076ca623c0f0e190bfad10b3c2cf707c18eb14ddafa9d7e53844197e90b5ade01f593e471_1280.jpg",
+        "rotulo": "orbital gravity physics"
       },
       {
         "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
+        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 57.52,
-        "fim_seg": 58.21,
+        "inicio_seg": 64.82,
+        "fim_seg": 66.21,
         "movimento_camera": "zoom_in",
-        "termo": "satellite earth view",
-        "trecho_narracao": "COMENTE",
-        "url": "https://pixabay.com/get/g8b78c1a6987e1969b9d72281a6e09e90a11383f246ea5aa97e0de93ef9310a127aeca0600cd7222b2915e1a7a76d741a596ee1673d24760c87ad45c85c175679_1280.jpg",
-        "rotulo": "satellite earth view"
+        "termo": "deep space stars",
+        "trecho_narracao": "ALÉM DO ÓBVIO.",
+        "url": "https://pixabay.com/get/g2ed092d5b556c9ffa0e54845791997985570bb8a07337a0f6f5936919bec46d4607d10ea4bfeddf2804c27fa0745a0333858b866094ce94c4ace7bc79af54f5a_1280.jpg",
+        "rotulo": "deep space stars"
       }
     ]
   }

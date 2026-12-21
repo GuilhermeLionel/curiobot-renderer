@@ -3,349 +3,384 @@
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "HÁ CERCA DE",
+      "texto": "O OXIGÊNIO TEM",
       "inicio": 0.0,
-      "fim": 0.59
+      "fim": 0.24
     },
     {
-      "texto": "4,6 BILHÕES",
-      "inicio": 1.06,
-      "fim": 2.69
+      "texto": "NÚMERO ATÔMICO",
+      "inicio": 0.69,
+      "fim": 1.49
     },
     {
-      "texto": "DE ANOS,",
-      "inicio": 2.69,
-      "fim": 3.74
+      "texto": "OITO,",
+      "inicio": 1.59,
+      "fim": 1.96
     },
     {
-      "texto": "UMA REGIÃO",
-      "inicio": 4.11,
-      "fim": 4.34
+      "texto": "PORQUE CARREGA",
+      "inicio": 2.28,
+      "fim": 2.88
     },
     {
-      "texto": "DENSA DE",
-      "inicio": 4.55,
-      "fim": 5.04
+      "texto": "EXATAMENTE",
+      "inicio": 3.33,
+      "fim": 3.98
     },
     {
-      "texto": "UMA NUVEM",
-      "inicio": 5.04,
-      "fim": 5.52
+      "texto": "OITO PRÓTONS",
+      "inicio": 4.2,
+      "fim": 4.68
     },
     {
-      "texto": "MOLECULAR",
-      "inicio": 6.01,
-      "fim": 6.46
+      "texto": "EM SEU NÚCLEO.",
+      "inicio": 4.89,
+      "fim": 5.47
     },
     {
-      "texto": "COLAPSOU,",
-      "inicio": 7.03,
-      "fim": 7.65
+      "texto": "ESSA CONTAGEM",
+      "inicio": 6.95,
+      "fim": 7.43
     },
     {
-      "texto": "CRIANDO O SOL",
-      "inicio": 8.36,
-      "fim": 9.22
+      "texto": "PRECISA",
+      "inicio": 7.83,
+      "fim": 8.36
     },
     {
-      "texto": "E UM DISCO",
-      "inicio": 9.48,
-      "fim": 9.88
+      "texto": "DEFINE A IDENTIDADE",
+      "inicio": 8.85,
+      "fim": 9.54
     },
     {
-      "texto": "PROTOPLANETÁRIO.",
-      "inicio": 10.37,
+      "texto": "DE CADA ESPÉCIE",
+      "inicio": 9.88,
+      "fim": 10.38
+    },
+    {
+      "texto": "DE ÁTOMO PRESENTE",
+      "inicio": 10.75,
       "fim": 11.24
     },
     {
-      "texto": "99,86%",
-      "inicio": 14.19,
-      "fim": 16.72
+      "texto": "NO UNIVERSO",
+      "inicio": 11.54,
+      "fim": 11.9
     },
     {
-      "texto": "DA MASSA",
-      "inicio": 16.72,
-      "fim": 17.04
+      "texto": "BARIÔNICO.",
+      "inicio": 12.28,
+      "fim": 12.88
     },
     {
-      "texto": "DO SISTEMA",
-      "inicio": 17.04,
-      "fim": 17.4
+      "texto": "ENQUANTO OS",
+      "inicio": 13.92,
+      "fim": 14.29
     },
     {
-      "texto": "SOLAR",
-      "inicio": 17.73,
-      "fim": 18.16
+      "texto": "PRÓTONS DETERMINAM",
+      "inicio": 14.68,
+      "fim": 15.23
     },
     {
-      "texto": "É CONSTITUÍDA",
-      "inicio": 18.53,
-      "fim": 18.65
+      "texto": "O ELEMENTO,",
+      "inicio": 15.54,
+      "fim": 16.04
     },
     {
-      "texto": "QUASE",
-      "inicio": 19.35,
-      "fim": 19.65
+      "texto": "VARIAÇÕES",
+      "inicio": 16.4,
+      "fim": 16.93
     },
     {
-      "texto": "INTEIRAMENTE",
-      "inicio": 20.25,
-      "fim": 20.91
+      "texto": "NOS NÊUTRONS",
+      "inicio": 17.27,
+      "fim": 17.66
     },
     {
-      "texto": "PELA MASSA",
-      "inicio": 20.91,
-      "fim": 21.27
+      "texto": "CRIAM OS ISÓTOPOS.",
+      "inicio": 18.12,
+      "fim": 18.9
     },
     {
-      "texto": "DO SOL.",
-      "inicio": 21.58,
-      "fim": 21.91
+      "texto": "A MATÉRIA",
+      "inicio": 19.91,
+      "fim": 20.03
     },
     {
-      "texto": "OS PLANETAS",
-      "inicio": 22.38,
-      "fim": 22.76
+      "texto": "SE TRANSFORMA",
+      "inicio": 20.7,
+      "fim": 21.21
     },
     {
-      "texto": "MAIS PRÓXIMOS",
-      "inicio": 23.12,
-      "fim": 23.66
+      "texto": "CONSTANTEMENTE,",
+      "inicio": 21.91,
+      "fim": 22.57
     },
     {
-      "texto": "SÃO OS QUATRO",
-      "inicio": 23.9,
-      "fim": 24.32
+      "texto": "ATRAVÉS DE",
+      "inicio": 22.85,
+      "fim": 23.17
     },
     {
-      "texto": "PLANETAS",
-      "inicio": 24.59,
-      "fim": 24.94
+      "texto": "REAÇÕES NUCLEARES",
+      "inicio": 23.71,
+      "fim": 24.29
     },
     {
-      "texto": "TERRESTRES",
+      "texto": "QUE ALTERAM",
+      "inicio": 24.63,
+      "fim": 25.03
+    },
+    {
+      "texto": "ESSES NÚMEROS",
       "inicio": 25.38,
-      "fim": 25.87
+      "fim": 25.76
     },
     {
-      "texto": "E ROCHOSOS,",
+      "texto": "FUNDAMENTAIS.",
       "inicio": 26.24,
-      "fim": 26.78
+      "fim": 26.84
     },
     {
-      "texto": "MERCÚRIO,",
-      "inicio": 27.19,
-      "fim": 27.6
+      "texto": "MAS A DINÂMICA",
+      "inicio": 28.11,
+      "fim": 28.54
     },
     {
-      "texto": "VÉNUS,",
-      "inicio": 28.03,
-      "fim": 28.38
+      "texto": "DESSES ELEMENTOS",
+      "inicio": 28.99,
+      "fim": 29.51
     },
     {
-      "texto": "TERRA",
-      "inicio": 28.78,
-      "fim": 28.92
+      "texto": "VAI MUITO ALÉM",
+      "inicio": 29.75,
+      "fim": 30.16
     },
     {
-      "texto": "E MARTE,",
-      "inicio": 29.4,
-      "fim": 29.84
+      "texto": "DOS ÁTOMOS ISOLADOS.",
+      "inicio": 30.74,
+      "fim": 31.58
     },
     {
-      "texto": "ENQUANTO",
-      "inicio": 30.35,
-      "fim": 30.74
+      "texto": "EM ECOSSISTEMAS",
+      "inicio": 32.73,
+      "fim": 33.33
     },
     {
-      "texto": "ALÉM DA LINHA",
-      "inicio": 31.03,
-      "fim": 31.4
+      "texto": "FLORESTAIS,",
+      "inicio": 33.68,
+      "fim": 34.2
     },
     {
-      "texto": "DE GELO,",
-      "inicio": 31.66,
-      "fim": 31.99
+      "texto": "A DECOMPOSIÇÃO",
+      "inicio": 34.51,
+      "fim": 35.11
     },
     {
-      "texto": "ENCONTRAM-SE",
-      "inicio": 32.49,
-      "fim": 32.91
+      "texto": "DE FOLHAS REVELA",
+      "inicio": 35.49,
+      "fim": 35.96
     },
     {
-      "texto": "OS GIGANTES",
-      "inicio": 33.25,
-      "fim": 33.69
+      "texto": "UMA MOBILIDADE",
+      "inicio": 36.43,
+      "fim": 36.97
     },
     {
-      "texto": "GASOSOS",
-      "inicio": 34.1,
-      "fim": 34.51
+      "texto": "SURPREENDENTE.",
+      "inicio": 37.63,
+      "fim": 38.31
     },
     {
-      "texto": "E GELADOS.",
-      "inicio": 34.82,
-      "fim": 35.27
+      "texto": "AO LONGO",
+      "inicio": 39.19,
+      "fim": 39.54
     },
     {
-      "texto": "O SISTEMA",
-      "inicio": 36.81,
-      "fim": 37.19
+      "texto": "DE SESSENTA MESES,",
+      "inicio": 40.0,
+      "fim": 40.6
     },
     {
-      "texto": "SOLAR",
-      "inicio": 37.5,
-      "fim": 37.9
-    },
-    {
-      "texto": "É UM SISTEMA",
-      "inicio": 38.17,
-      "fim": 38.61
-    },
-    {
-      "texto": "DINÂMICO",
-      "inicio": 39.07,
-      "fim": 39.52
-    },
-    {
-      "texto": "COMPLEXO",
-      "inicio": 40.02,
-      "fim": 40.55
-    },
-    {
-      "texto": "E FASCINANTE.",
+      "texto": "ENQUANTO AS",
       "inicio": 40.92,
-      "fim": 41.52
+      "fim": 41.23
     },
     {
-      "texto": "CONHECIMENTOS",
-      "inicio": 42.43,
-      "fim": 43.09
+      "texto": "CONCENTRAÇÕES",
+      "inicio": 41.74,
+      "fim": 42.35
     },
     {
-      "texto": "BÁSICOS",
-      "inicio": 43.33,
-      "fim": 43.73
+      "texto": "DE NITROGÊNIO,",
+      "inicio": 42.8,
+      "fim": 42.94
     },
     {
-      "texto": "DE GRAVIDADE",
-      "inicio": 44.14,
-      "fim": 44.76
+      "texto": "CÁLCIO, ZINCO,",
+      "inicio": 43.77,
+      "fim": 44.3
     },
     {
-      "texto": "E PERTURBAÇÃO",
-      "inicio": 45.19,
-      "fim": 45.83
+      "texto": "MAGNÉSIO, FERRO,",
+      "inicio": 44.76,
+      "fim": 45.46
     },
     {
-      "texto": "AJUDAM",
-      "inicio": 46.13,
-      "fim": 46.55
+      "texto": "MANGANÊS,",
+      "inicio": 45.9,
+      "fim": 46.35
     },
     {
-      "texto": "A COMPREENDER",
-      "inicio": 46.89,
-      "fim": 47.31
+      "texto": "COBRE E SÓDIO",
+      "inicio": 46.86,
+      "fim": 47.22
     },
     {
-      "texto": "FEIÇÕES DIVERSAS,",
-      "inicio": 47.75,
-      "fim": 48.34
+      "texto": "GERALMENTE AUMENTAM",
+      "inicio": 48.07,
+      "fim": 48.62
     },
     {
-      "texto": "COMO",
-      "inicio": 48.62,
-      "fim": 48.87
+      "texto": "COM O TEMPO,",
+      "inicio": 48.92,
+      "fim": 49.34
     },
     {
-      "texto": "O AQUECIMENTO",
-      "inicio": 49.2,
-      "fim": 49.72
+      "texto": "O FÓSFORO",
+      "inicio": 49.99,
+      "fim": 50.11
     },
     {
-      "texto": "DE LUAS",
-      "inicio": 50.01,
-      "fim": 50.42
-    },
-    {
-      "texto": "E A ESTRUTURA",
-      "inicio": 50.71,
+      "texto": "E O POTÁSSIO",
+      "inicio": 50.73,
       "fim": 51.14
     },
     {
-      "texto": "DOS ANÉIS",
-      "inicio": 51.45,
-      "fim": 51.8
+      "texto": "DIMINUEM,",
+      "inicio": 51.59,
+      "fim": 52.1
     },
     {
-      "texto": "DE SATURNO.",
-      "inicio": 52.07,
-      "fim": 52.55
+      "texto": "MOSTRANDO QUE",
+      "inicio": 52.62,
+      "fim": 52.93
     },
     {
-      "texto": "COMPREENDER",
-      "inicio": 52.55,
-      "fim": 53.83
+      "texto": "A ALTERAÇÃO",
+      "inicio": 53.29,
+      "fim": 53.7
     },
     {
-      "texto": "ESSAS ENGRENAGENS",
-      "inicio": 55.23,
-      "fim": 55.78
+      "texto": "DE PESO",
+      "inicio": 53.98,
+      "fim": 54.27
     },
     {
-      "texto": "CELESTES",
-      "inicio": 56.13,
-      "fim": 56.56
+      "texto": "E CONCENTRAÇÃO",
+      "inicio": 54.77,
+      "fim": 55.34
     },
     {
-      "texto": "REVELA A DELICADA",
-      "inicio": 56.91,
-      "fim": 57.54
+      "texto": "VARIA PARA CADA",
+      "inicio": 55.73,
+      "fim": 56.13
     },
     {
-      "texto": "ARQUITETURA",
-      "inicio": 58.01,
-      "fim": 58.5
+      "texto": "ELEMENTO DURANTE",
+      "inicio": 56.56,
+      "fim": 56.98
     },
     {
-      "texto": "DO NOSSO ENDEREÇO",
-      "inicio": 58.86,
-      "fim": 59.36
+      "texto": "O PROCESSO.",
+      "inicio": 57.35,
+      "fim": 57.78
     },
     {
-      "texto": "NO COSMOS.",
-      "inicio": 59.67,
-      "fim": 60.11
+      "texto": "A QUÍMICA",
+      "inicio": 59.52,
+      "fim": 59.96
     },
     {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 60.79,
-      "fim": 61.27
+      "texto": "NÃO ESTÁ APENAS",
+      "inicio": 60.31,
+      "fim": 60.68
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 61.65,
+      "texto": "NOS LIVROS,",
+      "inicio": 61.05,
+      "fim": 61.55
+    },
+    {
+      "texto": "ELA DITA",
+      "inicio": 61.86,
       "fim": 62.16
     },
     {
-      "texto": "E SIGA O CANAL",
-      "inicio": 62.6,
-      "fim": 63.03
+      "texto": "O RITMO INVISÍVEL",
+      "inicio": 62.63,
+      "fim": 63.23
     },
     {
-      "texto": "PARA EXPLORAR",
-      "inicio": 63.4,
-      "fim": 63.79
+      "texto": "DA DECOMPOSIÇÃO",
+      "inicio": 63.79,
+      "fim": 64.4
     },
     {
-      "texto": "MAIS MISTÉRIOS",
-      "inicio": 64.13,
-      "fim": 64.64
+      "texto": "E DA VIDA",
+      "inicio": 64.68,
+      "fim": 65.02
     },
     {
-      "texto": "ALÉM DO ÓBVIO.",
-      "inicio": 64.96,
-      "fim": 65.42
+      "texto": "NA TERRA.",
+      "inicio": 65.35,
+      "fim": 65.75
+    },
+    {
+      "texto": "O QUE MAIS",
+      "inicio": 66.87,
+      "fim": 67.22
+    },
+    {
+      "texto": "A MOVIMENTAÇÃO",
+      "inicio": 67.63,
+      "fim": 68.11
+    },
+    {
+      "texto": "SILENCIOSA",
+      "inicio": 68.62,
+      "fim": 69.12
+    },
+    {
+      "texto": "DOS ELEMENTOS",
+      "inicio": 69.47,
+      "fim": 69.88
+    },
+    {
+      "texto": "REVELA SOBRE",
+      "inicio": 70.22,
+      "fim": 70.58
+    },
+    {
+      "texto": "O NOSSO PLANETA?",
+      "inicio": 70.98,
+      "fim": 71.51
+    },
+    {
+      "texto": "COMENTE ABAIXO",
+      "inicio": 72.34,
+      "fim": 72.85
+    },
+    {
+      "texto": "E CONTINUE EXPLORANDO",
+      "inicio": 73.35,
+      "fim": 73.92
+    },
+    {
+      "texto": "O CURIOBOT.",
+      "inicio": 74.33,
+      "fim": 74.78
     }
   ],
   "cenas": {
@@ -353,22 +388,22 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Sistema Solar",
-        "url": "https://cdn.pixabay.com/video/2018/03/31/15299-262921851_medium.mp4",
-        "rotulo": "Sistema Solar"
+        "termo": "Elemento (química)",
+        "url": "https://pixabay.com/get/g8a4d3bccffab89876335e2b1837d18d975cb9886a31b7b8806633ab54ff354949939c5b472fa3f96370ceb537a266f34eaef0033d31c84e1e8d6be662bea9b36_1280.jpg",
+        "rotulo": "Elemento (química)"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "O Futuro Já Começou",
-        "url": "https://cdn.pixabay.com/video/2023/09/22/181881-867575967_medium.mp4",
+        "url": "https://pixabay.com/get/gcd9d330026aad4759b9b6fe24db947ebafd1f458ee94992d0496f9f8d1be6c1cb229d18b55dc8a171f83db5532253fe47442396526e1647cfc3a2c1460d59677_1280.jpg",
         "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://cdn.pixabay.com/video/2019/10/09/27669-365224683_medium.mp4",
+        "url": "https://pixabay.com/get/g0eb032ee0bd0e1cd0de0b161d17037191a8273a291085ec06fbb44fc4592d4674d6fc63020c648f18be9b07635b2c4c8ad7c6f1ca3d06115e919cb1ad10cec12_1280.jpg",
         "rotulo": "abstract dark background"
       }
     ],
@@ -380,46 +415,58 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "ancient nebula space",
-        "trecho_narracao": "HÁ CERCA DE",
-        "url": "https://pixabay.com/get/g96cf8dabd7f7d821c4580ada450a6b2ff499fbaf2ba93c7147ba2d6596833175fa0734a1247be87e936b3a0c8c777b19ef4b2a4028d8bb59875f1ce00b7846ba_1280.jpg",
-        "rotulo": "ancient nebula space"
+        "termo": "oxygen atom model",
+        "trecho_narracao": "O OXIGÊNIO",
+        "url": "https://pixabay.com/get/g8748330060f41299c36775fbb4a01782db6e76533d35638f5f2e32c5bb00932cb8ee5a4d8b008f82e6ba180f54bfc0f10a87470bfb8e521058434345e28ed29b_1280.jpg",
+        "rotulo": "oxygen atom model"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 25.12,
-        "fim_seg": 28.12,
-        "movimento_camera": "pan_esquerda",
-        "termo": "inner rocky planets",
-        "trecho_narracao": "E ROCHOSOS,",
-        "url": "https://pixabay.com/get/g1ca1cd8d70f9719065be9e7ede4da03c07f59d59b91ebff4974f6d29ebee3725ac135ba51cdbf3195a0af9c7cc069e887b36d1439a5e91505245bde63135dcc6_1280.png",
-        "rotulo": "inner rocky planets"
+        "inicio_seg": 17.81,
+        "fim_seg": 20.81,
+        "movimento_camera": "zoom_in",
+        "termo": "neutron isotope atom",
+        "trecho_narracao": "CRIAM",
+        "url": "https://pixabay.com/get/g1c13de7fc91bbe9c068c199cd275c2c084480f01ac77bf63db40cbaa1682c6a090c3e4552b4a9c5ee0e6b4199428db9e_1280.jpg",
+        "rotulo": "neutron isotope atom"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 45.71,
-        "fim_seg": 48.71,
+        "inicio_seg": 38.99,
+        "fim_seg": 41.99,
         "movimento_camera": "pan_esquerda",
-        "termo": "orbital gravity physics",
-        "trecho_narracao": "COMPREENDER",
-        "url": "https://pixabay.com/get/g93f89f463dd3d25df8c441ad46ca579293c43c09308ee56522a1a39076ca623c0f0e190bfad10b3c2cf707c18eb14ddafa9d7e53844197e90b5ade01f593e471_1280.jpg",
-        "rotulo": "orbital gravity physics"
+        "termo": "soil nutrients minerals",
+        "trecho_narracao": "AO LONGO",
+        "url": "https://pixabay.com/get/gac834fa8c832a369160d9d0d2d5cd0052ffc94b57f4e7aa99604c55852e8a3f539f1478c140df0dfdb3ee898cd99c4e1ec6594a7eff9a0ddcd3175192ec29155_1280.jpg",
+        "rotulo": "soil nutrients minerals"
       },
       {
         "numero": 4,
         "arquivo": "output\\temp_media\\overlay_04_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 64.82,
-        "fim_seg": 66.21,
+        "inicio_seg": 55.51,
+        "fim_seg": 58.51,
+        "movimento_camera": "pan_direita",
+        "termo": "forest floor roots",
+        "trecho_narracao": "VARIA",
+        "url": "https://pixabay.com/get/g653a969b2cb0d2fa3543ccca25301f51152b655660412f27c1a20124d4a77d94f8fe3e8157e0ff1f6052be6478fa51f2362c4f7ec302777d5e8df09ed536d395_1280.jpg",
+        "rotulo": "forest floor roots"
+      },
+      {
+        "numero": 5,
+        "arquivo": "output\\temp_media\\overlay_05_2.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 74.32,
+        "fim_seg": 77.32,
         "movimento_camera": "zoom_in",
-        "termo": "deep space stars",
-        "trecho_narracao": "ALÉM DO ÓBVIO.",
-        "url": "https://pixabay.com/get/g2ed092d5b556c9ffa0e54845791997985570bb8a07337a0f6f5936919bec46d4607d10ea4bfeddf2804c27fa0745a0333858b866094ce94c4ace7bc79af54f5a_1280.jpg",
-        "rotulo": "deep space stars"
+        "termo": "oxygen atom model",
+        "trecho_narracao": "O CURIOBOT.",
+        "url": "https://pixabay.com/get/g9d7031a20d0dba267a83f6deffc69b37fe2cfb296791894bf8ea892fb631c9261efa0335efb84f6548d49d3c82297f14df7c7e8bd24e4b380201f4d54f85476b_1280.jpg",
+        "rotulo": "oxygen atom model"
       }
     ]
   }

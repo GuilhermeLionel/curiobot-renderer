@@ -1,309 +1,381 @@
 {
-  "quadroEditorial": "O Futuro Já Começou",
+  "quadroEditorial": "O Lado Oculto",
   "audioFile": "narration.wav",
   "musicUrl": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4b/Kevin_MacLeod_-_Impact_Moderato.ogg/Kevin_MacLeod_-_Impact_Moderato.ogg.mp3",
   "legendas": [
     {
-      "texto": "E SE VOCÊ",
+      "texto": "IMAGENS DE",
       "inicio": 0.0,
-      "fim": 0.31
+      "fim": 0.29
     },
     {
-      "texto": "PUDESSE CONSTRUIR",
-      "inicio": 1.26,
-      "fim": 2.22
+      "texto": "SATÉLITE",
+      "inicio": 0.86,
+      "fim": 1.54
     },
     {
-      "texto": "UM MATERIAL SÓLIDO",
-      "inicio": 2.22,
-      "fim": 3.43
+      "texto": "REVELAM",
+      "inicio": 1.93,
+      "fim": 2.14
     },
     {
-      "texto": "COM ESPAÇOS VAZIOS",
-      "inicio": 3.66,
-      "fim": 4.55
+      "texto": "SELVAS",
+      "inicio": 2.58,
+      "fim": 3.12
     },
     {
-      "texto": "PERFEITAMENTE CALCULADOS",
-      "inicio": 4.55,
-      "fim": 5.76
+      "texto": "VERDES E",
+      "inicio": 3.44,
+      "fim": 3.79
     },
     {
-      "texto": "EM ESCALA MOLECULAR?",
-      "inicio": 5.93,
-      "fim": 7.38
+      "texto": "DENSAS NO",
+      "inicio": 4.12,
+      "fim": 4.45
     },
     {
-      "texto": "A QUÍMICA RETICULAR",
-      "inicio": 8.53,
-      "fim": 8.88
+      "texto": "FUNDO DO",
+      "inicio": 4.77,
+      "fim": 5.12
     },
     {
-      "texto": "É O ESTUDO",
-      "inicio": 9.93,
-      "fim": 10.37
+      "texto": "MAR,",
+      "inicio": 5.38,
+      "fim": 5.73
     },
     {
-      "texto": "DA LIGAÇÃO",
-      "inicio": 10.67,
-      "fim": 11.24
+      "texto": "CRESCENDO EM",
+      "inicio": 6.18,
+      "fim": 6.55
     },
     {
-      "texto": "DE ENTIDADES QUÍMICAS",
-      "inicio": 11.24,
-      "fim": 12.4
+      "texto": "ÁGUAS GÉLIDAS,",
+      "inicio": 7.15,
+      "fim": 7.74
     },
     {
-      "texto": "COM UNIDADES DISTINTAS",
-      "inicio": 12.84,
-      "fim": 14.13
+      "texto": "ONDE ÁRVORES",
+      "inicio": 8.35,
+      "fim": 8.76
     },
     {
-      "texto": "ATRAVÉS DE FORTES",
-      "inicio": 14.51,
-      "fim": 14.69
+      "texto": "COMUNS",
+      "inicio": 9.15,
+      "fim": 9.38
     },
     {
-      "texto": "LIGAÇÕES EM ESTRUTURAS",
-      "inicio": 15.66,
-      "fim": 16.49
+      "texto": "JAMAIS",
+      "inicio": 9.77,
+      "fim": 10.15
     },
     {
-      "texto": "ESTENDIDAS",
-      "inicio": 16.9,
-      "fim": 17.52
+      "texto": "SOBREVIVERIAM.",
+      "inicio": 10.82,
+      "fim": 11.45
     },
     {
-      "texto": "COMO AS REDES",
-      "inicio": 18.16,
-      "fim": 18.42
-    },
-    {
-      "texto": "METALORGÂNICAS",
-      "inicio": 19.24,
-      "fim": 20.31
-    },
-    {
-      "texto": "CONHECIDAS EM INGLÊS",
-      "inicio": 20.49,
-      "fim": 21.44
-    },
-    {
-      "texto": "COMO MOFS",
-      "inicio": 21.69,
-      "fim": 22.26
-    },
-    {
-      "texto": "ESSES POLÍMEROS",
-      "inicio": 23.24,
-      "fim": 23.39
-    },
-    {
-      "texto": "DE COORDENAÇÃO",
-      "inicio": 24.17,
-      "fim": 24.82
-    },
-    {
-      "texto": "ALTAMENTE POROSOS",
-      "inicio": 25.33,
-      "fim": 26.24
-    },
-    {
-      "texto": "SÃO FORMADOS",
-      "inicio": 26.48,
-      "fim": 26.97
-    },
-    {
-      "texto": "POR BLOCOS MOLECULARES",
-      "inicio": 27.54,
-      "fim": 28.53
-    },
-    {
-      "texto": "INTERLIGADOS",
-      "inicio": 28.94,
-      "fim": 29.81
-    },
-    {
-      "texto": "ESSA POROSIDADE",
-      "inicio": 30.71,
-      "fim": 31.43
-    },
-    {
-      "texto": "PODE SER UTILIZADA",
-      "inicio": 31.68,
-      "fim": 32.41
-    },
-    {
-      "texto": "DENTRE OUTRAS",
-      "inicio": 32.71,
-      "fim": 33.16
-    },
-    {
-      "texto": "APLICAÇÕES",
-      "inicio": 33.63,
-      "fim": 34.26
-    },
-    {
-      "texto": "NA DESCONTAMINAÇÃO",
-      "inicio": 34.63,
-      "fim": 35.35
-    },
-    {
-      "texto": "DA ÁGUA",
-      "inicio": 35.54,
-      "fim": 35.81
-    },
-    {
-      "texto": "POR ADISSORÇÃO",
-      "inicio": 36.2,
-      "fim": 36.82
-    },
-    {
-      "texto": "AO TRANSFORMAR",
-      "inicio": 37.8,
-      "fim": 38.39
-    },
-    {
-      "texto": "ESTRUTURAS INVISÍVEIS",
-      "inicio": 38.87,
-      "fim": 39.57
-    },
-    {
-      "texto": "EM FERRAMENTAS PRÁTICAS",
-      "inicio": 40.04,
-      "fim": 41.14
-    },
-    {
-      "texto": "ATRAVÉS DE SEQUÊNCIAS",
-      "inicio": 41.66,
-      "fim": 42.28
-    },
-    {
-      "texto": "DIDÁTICAS",
-      "inicio": 42.65,
-      "fim": 43.13
-    },
-    {
-      "texto": "E ATIVIDADES EXPERIMENTAIS",
-      "inicio": 43.52,
-      "fim": 44.6
-    },
-    {
-      "texto": "A CIÊNCIA ABRE CAMINHO",
-      "inicio": 45.2,
-      "fim": 45.39
-    },
-    {
-      "texto": "PARA RESOLVER",
-      "inicio": 46.47,
-      "fim": 46.95
-    },
-    {
-      "texto": "PROBLEMAS REAIS",
-      "inicio": 47.46,
-      "fim": 48.06
-    },
-    {
-      "texto": "O FUTURO",
-      "inicio": 49.03,
-      "fim": 49.36
-    },
-    {
-      "texto": "JÁ COMEÇOU",
-      "inicio": 49.75,
-      "fim": 50.16
-    },
-    {
-      "texto": "NOS LABORATÓRIOS",
-      "inicio": 50.5,
-      "fim": 51.02
-    },
-    {
-      "texto": "DE PESQUISA",
-      "inicio": 51.36,
-      "fim": 51.82
-    },
-    {
-      "texto": "QUANDO DESENHAMOS",
-      "inicio": 52.89,
-      "fim": 53.01
+      "texto": "ESSAS",
+      "inicio": 11.97,
+      "fim": 12.35
     },
     {
       "texto": "ESTRUTURAS",
-      "inicio": 53.87,
-      "fim": 54.27
+      "inicio": 12.87,
+      "fim": 13.34
     },
     {
-      "texto": "NO NÍVEL ATÔMICO",
-      "inicio": 54.59,
-      "fim": 55.24
+      "texto": "SUBMARINAS",
+      "inicio": 13.88,
+      "fim": 14.28
     },
     {
-      "texto": "ENCONTRAMOS ESPAÇO",
-      "inicio": 55.98,
-      "fim": 56.64
+      "texto": "DE MACROALGAS",
+      "inicio": 14.86,
+      "fim": 15.35
     },
     {
-      "texto": "PARA SOLUCIONAR",
-      "inicio": 57.07,
-      "fim": 57.49
+      "texto": "COBREM VASTAS",
+      "inicio": 15.82,
+      "fim": 16.32
     },
     {
-      "texto": "OS MAIORES DESAFIOS",
-      "inicio": 57.95,
-      "fim": 58.56
+      "texto": "EXTENSÕES",
+      "inicio": 16.59,
+      "fim": 17.26
     },
     {
-      "texto": "DO NOSSO TEMPO",
-      "inicio": 58.84,
-      "fim": 59.44
+      "texto": "DA ZONA",
+      "inicio": 17.36,
+      "fim": 17.65
     },
     {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 60.37,
-      "fim": 60.66
+      "texto": "NERÍTICA",
+      "inicio": 18.06,
+      "fim": 18.38
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 61.28,
-      "fim": 61.86
+      "texto": "COSTEIRA.",
+      "inicio": 18.82,
+      "fim": 19.3
     },
     {
-      "texto": "E SIGA O CANAL",
-      "inicio": 62.14,
-      "fim": 62.5
+      "texto": "POR DÉCADAS,",
+      "inicio": 19.82,
+      "fim": 20.35
     },
     {
-      "texto": "PARA EXPLORAR",
-      "inicio": 62.89,
-      "fim": 63.27
+      "texto": "A CIÊNCIA",
+      "inicio": 20.66,
+      "fim": 20.93
     },
     {
-      "texto": "O MUNDO",
-      "inicio": 63.54,
-      "fim": 63.8
+      "texto": "ACREDITOU",
+      "inicio": 21.37,
+      "fim": 21.75
     },
     {
-      "texto": "ALÉM DO ÓBVIO",
-      "inicio": 64.13,
-      "fim": 64.68
+      "texto": "QUE ELAS",
+      "inicio": 21.99,
+      "fim": 22.18
+    },
+    {
+      "texto": "DEPENDIAM",
+      "inicio": 22.68,
+      "fim": 23.03
+    },
+    {
+      "texto": "EXCLUSIVAMENTE",
+      "inicio": 23.59,
+      "fim": 24.16
+    },
+    {
+      "texto": "DO FRIO",
+      "inicio": 24.37,
+      "fim": 24.63
+    },
+    {
+      "texto": "POLAR E",
+      "inicio": 24.89,
+      "fim": 25.13
+    },
+    {
+      "texto": "TEMPERADO",
+      "inicio": 25.68,
+      "fim": 26.06
+    },
+    {
+      "texto": "PARA",
+      "inicio": 26.22,
+      "fim": 26.41
+    },
+    {
+      "texto": "SOBREVIVER",
+      "inicio": 26.96,
+      "fim": 27.56
+    },
+    {
+      "texto": "E SUSTENTAR",
+      "inicio": 27.91,
+      "fim": 28.32
+    },
+    {
+      "texto": "ECOSSISTEMAS",
+      "inicio": 28.91,
+      "fim": 29.56
+    },
+    {
+      "texto": "INTEIROS.",
+      "inicio": 29.9,
+      "fim": 30.34
+    },
+    {
+      "texto": "NO ENTANTO,",
+      "inicio": 30.68,
+      "fim": 31.42
+    },
+    {
+      "texto": "EXPEDIÇÕES",
+      "inicio": 31.84,
+      "fim": 32.32
+    },
+    {
+      "texto": "RECENTES",
+      "inicio": 32.74,
+      "fim": 33.15
+    },
+    {
+      "texto": "REGISTRARAM",
+      "inicio": 33.67,
+      "fim": 34.02
+    },
+    {
+      "texto": "FLORESTAS",
+      "inicio": 34.42,
+      "fim": 34.81
+    },
+    {
+      "texto": "IDÊNTICAS",
+      "inicio": 35.3,
+      "fim": 35.5
+    },
+    {
+      "texto": "PROSPERANDO",
+      "inicio": 36.21,
+      "fim": 36.65
+    },
+    {
+      "texto": "EM ÁGUAS",
+      "inicio": 36.93,
+      "fim": 37.19
+    },
+    {
+      "texto": "TROPICAIS",
+      "inicio": 37.76,
+      "fim": 38.16
+    },
+    {
+      "texto": "NA COSTA",
+      "inicio": 38.44,
+      "fim": 38.74
+    },
+    {
+      "texto": "DO EQUADOR.",
+      "inicio": 39.17,
+      "fim": 39.56
+    },
+    {
+      "texto": "MESMO",
+      "inicio": 40.16,
+      "fim": 40.54
+    },
+    {
+      "texto": "COBRINDO UMA",
+      "inicio": 40.9,
+      "fim": 41.22
+    },
+    {
+      "texto": "FRAÇÃO MÍNIMA",
+      "inicio": 41.74,
+      "fim": 42.14
+    },
+    {
+      "texto": "DA SUPERFÍCIE",
+      "inicio": 42.53,
+      "fim": 42.94
+    },
+    {
+      "texto": "DO PLANETA,",
+      "inicio": 43.34,
+      "fim": 43.79
+    },
+    {
+      "texto": "ESSAS COMUNIDADES",
+      "inicio": 44.3,
+      "fim": 44.92
+    },
+    {
+      "texto": "PRODUZEM",
+      "inicio": 45.41,
+      "fim": 45.74
+    },
+    {
+      "texto": "UMA FRAÇÃO",
+      "inicio": 46.12,
+      "fim": 46.46
+    },
+    {
+      "texto": "DESPROPORCIONAL",
+      "inicio": 47.16,
+      "fim": 47.88
+    },
+    {
+      "texto": "DA ENERGIA",
+      "inicio": 48.24,
+      "fim": 48.65
+    },
+    {
+      "texto": "QUE ALIMENTA",
+      "inicio": 49.07,
+      "fim": 49.46
+    },
+    {
+      "texto": "A VIDA",
+      "inicio": 49.71,
+      "fim": 49.95
+    },
+    {
+      "texto": "MARINHA",
+      "inicio": 50.31,
+      "fim": 50.62
+    },
+    {
+      "texto": "GLOBAL.",
+      "inicio": 50.98,
+      "fim": 51.36
+    },
+    {
+      "texto": "A NATUREZA",
+      "inicio": 51.91,
+      "fim": 52.37
+    },
+    {
+      "texto": "SEMPRE",
+      "inicio": 52.79,
+      "fim": 53.15
+    },
+    {
+      "texto": "ENCONTRA",
+      "inicio": 53.48,
+      "fim": 53.86
+    },
+    {
+      "texto": "CAMINHOS",
+      "inicio": 54.26,
+      "fim": 54.67
+    },
+    {
+      "texto": "PARA SURPREENDER",
+      "inicio": 55.06,
+      "fim": 55.18
+    },
+    {
+      "texto": "NOSSAS",
+      "inicio": 55.93,
+      "fim": 56.17
+    },
+    {
+      "texto": "CERTEZAS",
+      "inicio": 56.63,
+      "fim": 57.06
+    },
+    {
+      "texto": "MAIS BÁSICAS.",
+      "inicio": 57.48,
+      "fim": 57.94
     }
   ],
   "cenas": {
     "background_clips": [
       {
+        "arquivo": "output\\temp_media\\background_01.mp4",
+        "tipo": "video",
+        "termo": "Floresta de algas",
+        "url": "https://cdn.pixabay.com/video/2023/09/10/179950-862981933_medium.mp4",
+        "rotulo": "Floresta de algas"
+      },
+      {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Futuro Já Começou",
-        "url": "https://cdn.pixabay.com/video/2015/08/07/5-135665794_medium.mp4"
+        "termo": "O Lado Oculto",
+        "url": "https://cdn.pixabay.com/video/2023/09/22/181881-867575967_medium.mp4",
+        "rotulo": "O Lado Oculto"
       },
       {
-        "url": "https://cdn.pixabay.com/video/2016/10/21/6044-188286505_medium.mp4",
-        "termo_busca": "deep space nebula"
-      },
-      {
-        "url": "https://cdn.pixabay.com/video/2017/05/03/8947-215890483_medium.mp4",
-        "termo_busca": "earth from space"
+        "arquivo": "output\\temp_media\\background_03.mp4",
+        "tipo": "video",
+        "termo": "abstract dark background",
+        "url": "https://cdn.pixabay.com/video/2019/10/09/27669-365224683_medium.mp4",
+        "rotulo": "abstract dark background"
       }
     ],
     "overlays": [
@@ -311,12 +383,49 @@
         "numero": 1,
         "arquivo": "output\\temp_media\\overlay_01_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 0.1,
-        "fim_seg": 3.1,
+        "inicio_seg": 0.0,
+        "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "molecular structure",
-        "trecho_narracao": "E SE VOCÊ",
-        "url": "https://pixabay.com/get/g73ec4a313136e038d16d83b3d20f5cf640677e3bc488626a308cd6a80f62b6f7ba6c28a74a6a92a6acf345c88825d423_1280.jpg"
+        "termo": "satellite earth view",
+        "trecho_narracao": "IMAGENS DE",
+        "url": "https://pixabay.com/get/gc1e6df3e0bf69cf54c259d1c0851307704bda6e771caeddc0b8ad14366473d2c65ff89894da115128223cbdac0b37b9e077a76e84c08f0c73c788c59cb8facf0_1280.jpg",
+        "rotulo": "satellite earth view"
+      },
+      {
+        "numero": 2,
+        "arquivo": "output\\temp_media\\overlay_02_1.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 18.78,
+        "fim_seg": 21.78,
+        "movimento_camera": "zoom_in",
+        "termo": "coastal ocean floor",
+        "trecho_narracao": "COSTEIRA.",
+        "url": "https://pixabay.com/get/g9b2ff3445076b1cbe661cf81387aa2c136363a46b92c0438116c527e5e43bfaabdb4c84b32046831ab31da270ce9a492bbb508cb223494d4e3633df9d4a6b282_1280.jpg",
+        "rotulo": "coastal ocean floor"
+      },
+      {
+        "numero": 3,
+        "arquivo": "output\\temp_media\\overlay_03_1.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 38.31,
+        "fim_seg": 41.31,
+        "movimento_camera": "zoom_out",
+        "termo": "ecuador coast map",
+        "trecho_narracao": "DO EQUADOR.",
+        "url": "https://pixabay.com/get/gb9313c6b77f9012a5a4071f8a71f1f631983fe03c876009898b6cb823f4f40ac715d15579702bba388f6840033e089ae1dc03df35a9250ea33781f644f3f1b06_1280.jpg",
+        "rotulo": "ecuador coast map"
+      },
+      {
+        "numero": 4,
+        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 57.52,
+        "fim_seg": 58.21,
+        "movimento_camera": "zoom_in",
+        "termo": "satellite earth view",
+        "trecho_narracao": "COMENTE",
+        "url": "https://pixabay.com/get/g8b78c1a6987e1969b9d72281a6e09e90a11383f246ea5aa97e0de93ef9310a127aeca0600cd7222b2915e1a7a76d741a596ee1673d24760c87ad45c85c175679_1280.jpg",
+        "rotulo": "satellite earth view"
       }
     ]
   }

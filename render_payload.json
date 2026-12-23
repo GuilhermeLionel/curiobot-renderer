@@ -3,384 +3,369 @@
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "O OXIGÊNIO TEM",
+      "texto": "VOCÊ SABIA",
       "inicio": 0.0,
-      "fim": 0.24
+      "fim": 0.39
     },
     {
-      "texto": "NÚMERO ATÔMICO",
-      "inicio": 0.69,
-      "fim": 1.49
+      "texto": "QUE MÉTODOS",
+      "inicio": 0.94,
+      "fim": 1.48
     },
     {
-      "texto": "OITO,",
-      "inicio": 1.59,
-      "fim": 1.96
+      "texto": "DE DETECÇÃO",
+      "inicio": 1.82,
+      "fim": 2.45
     },
     {
-      "texto": "PORQUE CARREGA",
-      "inicio": 2.28,
-      "fim": 2.88
+      "texto": "DE EXOPLANETAS?",
+      "inicio": 2.9,
+      "fim": 3.79
     },
     {
-      "texto": "EXATAMENTE",
-      "inicio": 3.33,
-      "fim": 3.98
+      "texto": "UMA ESTRELA",
+      "inicio": 5.16,
+      "fim": 5.76
     },
     {
-      "texto": "OITO PRÓTONS",
-      "inicio": 4.2,
-      "fim": 4.68
+      "texto": "PODE BRILHAR",
+      "inicio": 6.13,
+      "fim": 6.25
     },
     {
-      "texto": "EM SEU NÚCLEO.",
-      "inicio": 4.89,
-      "fim": 5.47
+      "texto": "UM BILHÃO",
+      "inicio": 6.78,
+      "fim": 7.15
     },
     {
-      "texto": "ESSA CONTAGEM",
-      "inicio": 6.95,
-      "fim": 7.43
+      "texto": "DE VEZES",
+      "inicio": 7.37,
+      "fim": 7.7
     },
     {
-      "texto": "PRECISA",
-      "inicio": 7.83,
-      "fim": 8.36
+      "texto": "MAIS FORTE",
+      "inicio": 8.13,
+      "fim": 8.52
     },
     {
-      "texto": "DEFINE A IDENTIDADE",
-      "inicio": 8.85,
-      "fim": 9.54
+      "texto": "QUE O REFLEXO",
+      "inicio": 8.94,
+      "fim": 9.4
     },
     {
-      "texto": "DE CADA ESPÉCIE",
-      "inicio": 9.88,
-      "fim": 10.38
+      "texto": "DE SEUS PRÓPRIOS",
+      "inicio": 9.77,
+      "fim": 10.15
     },
     {
-      "texto": "DE ÁTOMO PRESENTE",
-      "inicio": 10.75,
-      "fim": 11.24
+      "texto": "PLANETAS.",
+      "inicio": 10.45,
+      "fim": 10.97
     },
     {
-      "texto": "NO UNIVERSO",
-      "inicio": 11.54,
-      "fim": 11.9
+      "texto": "COMO ENXERGAR",
+      "inicio": 11.66,
+      "fim": 12.16
     },
     {
-      "texto": "BARIÔNICO.",
-      "inicio": 12.28,
-      "fim": 12.88
+      "texto": "MUNDOS INVISÍVEIS",
+      "inicio": 12.63,
+      "fim": 13.23
     },
     {
-      "texto": "ENQUANTO OS",
-      "inicio": 13.92,
-      "fim": 14.29
+      "texto": "ENGOLIDOS",
+      "inicio": 13.73,
+      "fim": 14.19
     },
     {
-      "texto": "PRÓTONS DETERMINAM",
-      "inicio": 14.68,
-      "fim": 15.23
+      "texto": "POR ESSE BRILHO",
+      "inicio": 14.52,
+      "fim": 14.88
     },
     {
-      "texto": "O ELEMENTO,",
-      "inicio": 15.54,
-      "fim": 16.04
+      "texto": "OFUSCANTE?",
+      "inicio": 15.22,
+      "fim": 15.84
     },
     {
-      "texto": "VARIAÇÕES",
-      "inicio": 16.4,
-      "fim": 16.93
+      "texto": "NA BUSCA",
+      "inicio": 16.71,
+      "fim": 17.15
     },
     {
-      "texto": "NOS NÊUTRONS",
-      "inicio": 17.27,
-      "fim": 17.66
+      "texto": "POR EXOPLANETAS,",
+      "inicio": 17.48,
+      "fim": 18.06
     },
     {
-      "texto": "CRIAM OS ISÓTOPOS.",
-      "inicio": 18.12,
-      "fim": 18.9
+      "texto": "OLHAR DIRETAMENTE",
+      "inicio": 18.77,
+      "fim": 19.34
     },
     {
-      "texto": "A MATÉRIA",
-      "inicio": 19.91,
-      "fim": 20.03
+      "texto": "PARA ELES",
+      "inicio": 19.74,
+      "fim": 20.08
     },
     {
-      "texto": "SE TRANSFORMA",
-      "inicio": 20.7,
-      "fim": 21.21
+      "texto": "É QUASE",
+      "inicio": 20.31,
+      "fim": 20.67
     },
     {
-      "texto": "CONSTANTEMENTE,",
-      "inicio": 21.91,
-      "fim": 22.57
+      "texto": "IMPOSSÍVEL.",
+      "inicio": 21.09,
+      "fim": 21.84
     },
     {
-      "texto": "ATRAVÉS DE",
-      "inicio": 22.85,
-      "fim": 23.17
+      "texto": "A LUZ",
+      "inicio": 22.45,
+      "fim": 22.75
     },
     {
-      "texto": "REAÇÕES NUCLEARES",
-      "inicio": 23.71,
-      "fim": 24.29
+      "texto": "DA ESTRELA",
+      "inicio": 23.01,
+      "fim": 23.36
     },
     {
-      "texto": "QUE ALTERAM",
-      "inicio": 24.63,
-      "fim": 25.03
+      "texto": "HOSPEDEIRA",
+      "inicio": 23.77,
+      "fim": 24.32
     },
     {
-      "texto": "ESSES NÚMEROS",
-      "inicio": 25.38,
-      "fim": 25.76
+      "texto": "APAGA",
+      "inicio": 24.75,
+      "fim": 25.13
     },
     {
-      "texto": "FUNDAMENTAIS.",
-      "inicio": 26.24,
-      "fim": 26.84
+      "texto": "QUALQUER",
+      "inicio": 25.42,
+      "fim": 25.79
     },
     {
-      "texto": "MAS A DINÂMICA",
-      "inicio": 28.11,
-      "fim": 28.54
+      "texto": "SINAL FRACO",
+      "inicio": 26.17,
+      "fim": 26.54
     },
     {
-      "texto": "DESSES ELEMENTOS",
-      "inicio": 28.99,
-      "fim": 29.51
+      "texto": "QUE VENHA",
+      "inicio": 26.82,
+      "fim": 27.12
     },
     {
-      "texto": "VAI MUITO ALÉM",
-      "inicio": 29.75,
-      "fim": 30.16
+      "texto": "DE ÓRBITAS",
+      "inicio": 27.42,
+      "fim": 27.76
     },
     {
-      "texto": "DOS ÁTOMOS ISOLADOS.",
-      "inicio": 30.74,
-      "fim": 31.58
+      "texto": "DISTANTES.",
+      "inicio": 28.16,
+      "fim": 28.44
     },
     {
-      "texto": "EM ECOSSISTEMAS",
-      "inicio": 32.73,
-      "fim": 33.33
+      "texto": "POR ISSO,",
+      "inicio": 29.23,
+      "fim": 29.58
     },
     {
-      "texto": "FLORESTAIS,",
-      "inicio": 33.68,
-      "fim": 34.2
+      "texto": "A ASTROFÍSICA",
+      "inicio": 30.13,
+      "fim": 30.63
     },
     {
-      "texto": "A DECOMPOSIÇÃO",
-      "inicio": 34.51,
-      "fim": 35.11
+      "texto": "PRECISOU ENCONTRAR",
+      "inicio": 31.02,
+      "fim": 31.52
     },
     {
-      "texto": "DE FOLHAS REVELA",
-      "inicio": 35.49,
-      "fim": 35.96
+      "texto": "CAMINHOS INDIRETOS",
+      "inicio": 32.0,
+      "fim": 32.55
     },
     {
-      "texto": "UMA MOBILIDADE",
-      "inicio": 36.43,
-      "fim": 36.97
+      "texto": "PARA DEDUZIR",
+      "inicio": 32.89,
+      "fim": 33.27
     },
     {
-      "texto": "SURPREENDENTE.",
-      "inicio": 37.63,
-      "fim": 38.31
+      "texto": "EXISTÊNCIAS OCULTAS",
+      "inicio": 33.72,
+      "fim": 34.25
     },
     {
-      "texto": "AO LONGO",
-      "inicio": 39.19,
-      "fim": 39.54
+      "texto": "NO ESPAÇO",
+      "inicio": 34.56,
+      "fim": 34.87
     },
     {
-      "texto": "DE SESSENTA MESES,",
-      "inicio": 40.0,
-      "fim": 40.6
+      "texto": "PROFUNDO.",
+      "inicio": 35.19,
+      "fim": 35.79
     },
     {
-      "texto": "ENQUANTO AS",
-      "inicio": 40.92,
-      "fim": 41.23
+      "texto": "CINCO MÉTODOS",
+      "inicio": 36.42,
+      "fim": 36.85
     },
     {
-      "texto": "CONCENTRAÇÕES",
-      "inicio": 41.74,
-      "fim": 42.35
+      "texto": "PRINCIPAIS",
+      "inicio": 37.36,
+      "fim": 37.77
     },
     {
-      "texto": "DE NITROGÊNIO,",
-      "inicio": 42.8,
-      "fim": 42.94
+      "texto": "REVELARAM MAIS",
+      "inicio": 38.07,
+      "fim": 38.45
     },
     {
-      "texto": "CÁLCIO, ZINCO,",
-      "inicio": 43.77,
-      "fim": 44.3
+      "texto": "DE CINQUENTA",
+      "inicio": 38.74,
+      "fim": 39.11
     },
     {
-      "texto": "MAGNÉSIO, FERRO,",
-      "inicio": 44.76,
-      "fim": 45.46
+      "texto": "MUNDOS",
+      "inicio": 39.31,
+      "fim": 39.63
     },
     {
-      "texto": "MANGANÊS,",
-      "inicio": 45.9,
-      "fim": 46.35
+      "texto": "CADA UM.",
+      "inicio": 39.95,
+      "fim": 40.23
     },
     {
-      "texto": "COBRE E SÓDIO",
-      "inicio": 46.86,
-      "fim": 47.22
+      "texto": "O TRÂNSITO",
+      "inicio": 41.02,
+      "fim": 41.48
     },
     {
-      "texto": "GERALMENTE AUMENTAM",
-      "inicio": 48.07,
-      "fim": 48.62
+      "texto": "MEDE PEQUENAS",
+      "inicio": 41.83,
+      "fim": 42.27
     },
     {
-      "texto": "COM O TEMPO,",
-      "inicio": 48.92,
-      "fim": 49.34
+      "texto": "QUEDAS",
+      "inicio": 42.53,
+      "fim": 42.84
     },
     {
-      "texto": "O FÓSFORO",
-      "inicio": 49.99,
-      "fim": 50.11
+      "texto": "NA LUZ ESTELAR,",
+      "inicio": 43.14,
+      "fim": 43.76
     },
     {
-      "texto": "E O POTÁSSIO",
-      "inicio": 50.73,
-      "fim": 51.14
+      "texto": "ENQUANTO",
+      "inicio": 44.15,
+      "fim": 44.47
     },
     {
-      "texto": "DIMINUEM,",
-      "inicio": 51.59,
-      "fim": 52.1
+      "texto": "A VELOCIDADE",
+      "inicio": 44.8,
+      "fim": 45.17
     },
     {
-      "texto": "MOSTRANDO QUE",
-      "inicio": 52.62,
-      "fim": 52.93
+      "texto": "RADIAL",
+      "inicio": 45.54,
+      "fim": 45.92
     },
     {
-      "texto": "A ALTERAÇÃO",
-      "inicio": 53.29,
-      "fim": 53.7
+      "texto": "RASTREIA",
+      "inicio": 46.29,
+      "fim": 46.68
     },
     {
-      "texto": "DE PESO",
-      "inicio": 53.98,
-      "fim": 54.27
+      "texto": "OSCILAÇÕES",
+      "inicio": 47.07,
+      "fim": 47.53
     },
     {
-      "texto": "E CONCENTRAÇÃO",
-      "inicio": 54.77,
-      "fim": 55.34
+      "texto": "GRAVITACIONAIS.",
+      "inicio": 47.92,
+      "fim": 48.35
     },
     {
-      "texto": "VARIA PARA CADA",
-      "inicio": 55.73,
-      "fim": 56.13
+      "texto": "JÁ O MICROLENTE",
+      "inicio": 49.19,
+      "fim": 49.77
     },
     {
-      "texto": "ELEMENTO DURANTE",
-      "inicio": 56.56,
-      "fim": 56.98
+      "texto": "GRAVITACIONAL",
+      "inicio": 50.29,
+      "fim": 50.41
     },
     {
-      "texto": "O PROCESSO.",
-      "inicio": 57.35,
-      "fim": 57.78
+      "texto": "CONSEGUE FLAGRAR",
+      "inicio": 51.35,
+      "fim": 51.75
     },
     {
-      "texto": "A QUÍMICA",
-      "inicio": 59.52,
-      "fim": 59.96
+      "texto": "PLANETAS ERRANTES",
+      "inicio": 52.13,
+      "fim": 52.54
     },
     {
-      "texto": "NÃO ESTÁ APENAS",
-      "inicio": 60.31,
-      "fim": 60.68
+      "texto": "NA ESCURIDÃO,",
+      "inicio": 52.92,
+      "fim": 53.47
     },
     {
-      "texto": "NOS LIVROS,",
-      "inicio": 61.05,
-      "fim": 61.55
+      "texto": "E A IMAGEM",
+      "inicio": 53.9,
+      "fim": 54.21
     },
     {
-      "texto": "ELA DITA",
-      "inicio": 61.86,
-      "fim": 62.16
+      "texto": "DIRETA",
+      "inicio": 54.55,
+      "fim": 54.91
     },
     {
-      "texto": "O RITMO INVISÍVEL",
-      "inicio": 62.63,
-      "fim": 63.23
+      "texto": "DESAFIA",
+      "inicio": 55.23,
+      "fim": 55.61
     },
     {
-      "texto": "DA DECOMPOSIÇÃO",
-      "inicio": 63.79,
-      "fim": 64.4
+      "texto": "O BRILHO ESTELAR,",
+      "inicio": 55.94,
+      "fim": 56.45
     },
     {
-      "texto": "E DA VIDA",
-      "inicio": 64.68,
-      "fim": 65.02
+      "texto": "CAPTURANDO",
+      "inicio": 56.76,
+      "fim": 57.17
     },
     {
-      "texto": "NA TERRA.",
-      "inicio": 65.35,
-      "fim": 65.75
+      "texto": "CALOR INFRAVERMELHO.",
+      "inicio": 57.65,
+      "fim": 58.33
     },
     {
-      "texto": "O QUE MAIS",
-      "inicio": 66.87,
-      "fim": 67.22
+      "texto": "DEIXE SUA",
+      "inicio": 58.82,
+      "fim": 59.18
     },
     {
-      "texto": "A MOVIMENTAÇÃO",
-      "inicio": 67.63,
-      "fim": 68.11
+      "texto": "OPINIÃO",
+      "inicio": 59.56,
+      "fim": 59.98
     },
     {
-      "texto": "SILENCIOSA",
-      "inicio": 68.62,
-      "fim": 69.12
-    },
-    {
-      "texto": "DOS ELEMENTOS",
-      "inicio": 69.47,
-      "fim": 69.88
-    },
-    {
-      "texto": "REVELA SOBRE",
-      "inicio": 70.22,
-      "fim": 70.58
-    },
-    {
-      "texto": "O NOSSO PLANETA?",
-      "inicio": 70.98,
-      "fim": 71.51
-    },
-    {
-      "texto": "COMENTE ABAIXO",
-      "inicio": 72.34,
-      "fim": 72.85
-    },
-    {
-      "texto": "E CONTINUE EXPLORANDO",
-      "inicio": 73.35,
-      "fim": 73.92
+      "texto": "E ACOMPANHE",
+      "inicio": 60.33,
+      "fim": 60.71
     },
     {
       "texto": "O CURIOBOT.",
-      "inicio": 74.33,
-      "fim": 74.78
+      "inicio": 61.08,
+      "fim": 61.56
+    },
+    {
+      "texto": "INCRÍVEL,",
+      "inicio": 61.94,
+      "fim": 62.29
+    },
+    {
+      "texto": "NÃO É?",
+      "inicio": 62.4,
+      "fim": 62.61
     }
   ],
   "cenas": {
@@ -388,22 +373,22 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Elemento (química)",
-        "url": "https://pixabay.com/get/g8a4d3bccffab89876335e2b1837d18d975cb9886a31b7b8806633ab54ff354949939c5b472fa3f96370ceb537a266f34eaef0033d31c84e1e8d6be662bea9b36_1280.jpg",
-        "rotulo": "Elemento (química)"
+        "termo": "Métodos de detecção de exoplanetas",
+        "url": "https://pixabay.com/get/gd40aca18caacd6d5361e117eda4fe3b265aca3e022b4bd14cdde493db7801e17c1c74ffaebabb35f6b09809f15c09616a118dd34854b9d41e0eac70203248ce3_1280.jpg",
+        "rotulo": "Métodos de detecção de exoplanetas"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "O Futuro Já Começou",
-        "url": "https://pixabay.com/get/gcd9d330026aad4759b9b6fe24db947ebafd1f458ee94992d0496f9f8d1be6c1cb229d18b55dc8a171f83db5532253fe47442396526e1647cfc3a2c1460d59677_1280.jpg",
+        "url": "https://pixabay.com/get/gda898b5f3108aac74df813d33cefe45d29e383ad163ac75c58e7cc624dcd7d66e0c2ae2c1c2f80d3cba20162780ec1dd745efe02a21df6397557570e1f8263dd_1280.jpg",
         "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g0eb032ee0bd0e1cd0de0b161d17037191a8273a291085ec06fbb44fc4592d4674d6fc63020c648f18be9b07635b2c4c8ad7c6f1ca3d06115e919cb1ad10cec12_1280.jpg",
+        "url": "https://pixabay.com/get/gd25e0fba14170f5b7358afe47e38a1f38b834a780dd9cee6bf64e42e15745cd32284fbd94e9189a2cd04879da3197978d5cc365aab076f00a8227e825a2e46bf_1280.jpg",
         "rotulo": "abstract dark background"
       }
     ],
@@ -412,61 +397,49 @@
         "numero": 1,
         "arquivo": "output\\temp_media\\overlay_01_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 0.0,
-        "fim_seg": 3.0,
+        "inicio_seg": 0.15,
+        "fim_seg": 3.15,
         "movimento_camera": "zoom_in",
-        "termo": "oxygen atom model",
-        "trecho_narracao": "O OXIGÊNIO",
-        "url": "https://pixabay.com/get/g8748330060f41299c36775fbb4a01782db6e76533d35638f5f2e32c5bb00932cb8ee5a4d8b008f82e6ba180f54bfc0f10a87470bfb8e521058434345e28ed29b_1280.jpg",
-        "rotulo": "oxygen atom model"
+        "termo": "explanet discovery space",
+        "trecho_narracao": "VOCÊ SABIA",
+        "url": "https://pixabay.com/get/g1fd9b152526e3ff511dbd52f2a4b6fa2321d86c13c70644f18f9c9186bf605b4d65190c2ae74ff5c74c47490f79d9c08_1280.jpg",
+        "rotulo": "explanet discovery space"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 17.81,
-        "fim_seg": 20.81,
+        "inicio_seg": 18.05,
+        "fim_seg": 21.05,
         "movimento_camera": "zoom_in",
-        "termo": "neutron isotope atom",
-        "trecho_narracao": "CRIAM",
-        "url": "https://pixabay.com/get/g1c13de7fc91bbe9c068c199cd275c2c084480f01ac77bf63db40cbaa1682c6a090c3e4552b4a9c5ee0e6b4199428db9e_1280.jpg",
-        "rotulo": "neutron isotope atom"
+        "termo": "blinded by light",
+        "trecho_narracao": "IMPOSSÍVEL .",
+        "url": "https://pixabay.com/get/g849a6677e8cf493a07eabcc736d5c552c06e39ead0e4b9d3e86688c33112f6ad564b5751ed67c87d794580e4fd216c901ce3348a38ec708919cab3fe70f3e624_1280.jpg",
+        "rotulo": "blinded by light"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 38.99,
-        "fim_seg": 41.99,
-        "movimento_camera": "pan_esquerda",
-        "termo": "soil nutrients minerals",
-        "trecho_narracao": "AO LONGO",
-        "url": "https://pixabay.com/get/gac834fa8c832a369160d9d0d2d5cd0052ffc94b57f4e7aa99604c55852e8a3f539f1478c140df0dfdb3ee898cd99c4e1ec6594a7eff9a0ddcd3175192ec29155_1280.jpg",
-        "rotulo": "soil nutrients minerals"
+        "inicio_seg": 40.09,
+        "fim_seg": 43.09,
+        "movimento_camera": "pan_direita",
+        "termo": "transit method exoplanet",
+        "trecho_narracao": "QUEDAS NA",
+        "url": "https://pixabay.com/get/g5c21041bc03e6c06e21b15c06bc4812fbd54e194ea06071d774241c8542a50dd81e7021882b2df99d227d41663a867957ffc1aafd0e65f6cd9022a6752e3d66d_1280.jpg",
+        "rotulo": "transit method exoplanet"
       },
       {
         "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
+        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 55.51,
-        "fim_seg": 58.51,
-        "movimento_camera": "pan_direita",
-        "termo": "forest floor roots",
-        "trecho_narracao": "VARIA",
-        "url": "https://pixabay.com/get/g653a969b2cb0d2fa3543ccca25301f51152b655660412f27c1a20124d4a77d94f8fe3e8157e0ff1f6052be6478fa51f2362c4f7ec302777d5e8df09ed536d395_1280.jpg",
-        "rotulo": "forest floor roots"
-      },
-      {
-        "numero": 5,
-        "arquivo": "output\\temp_media\\overlay_05_2.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 74.32,
-        "fim_seg": 77.32,
+        "inicio_seg": 62.24,
+        "fim_seg": 62.61,
         "movimento_camera": "zoom_in",
-        "termo": "oxygen atom model",
-        "trecho_narracao": "O CURIOBOT.",
-        "url": "https://pixabay.com/get/g9d7031a20d0dba267a83f6deffc69b37fe2cfb296791894bf8ea892fb631c9261efa0335efb84f6548d49d3c82297f14df7c7e8bd24e4b380201f4d54f85476b_1280.jpg",
-        "rotulo": "oxygen atom model"
+        "termo": "explanet discovery space",
+        "trecho_narracao": "É?",
+        "url": "https://pixabay.com/get/ga842de51d442224ce4dcca6536a4cba3b7790ef06203dda6930c7463f13a6deae335cdca7d753c951d2277e5be3e97827ff3fb21a2070af2c9d990e362eb6dfa_1280.jpg",
+        "rotulo": "explanet discovery space"
       }
     ]
   }

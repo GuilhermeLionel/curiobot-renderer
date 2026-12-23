@@ -9,13 +9,13 @@
     },
     {
       "texto": "QUE",
-      "inicio": 0.74,
-      "fim": 1.04
+      "inicio": 0.38,
+      "fim": 0.68
     },
     {
       "texto": "AVENTURESCÊNCIA?",
-      "inicio": 1.44,
-      "fim": 2.64
+      "inicio": 0.68,
+      "fim": 2.28
     },
     {
       "texto": "PEDRAS QUE",
@@ -23,299 +23,354 @@
       "fim": 4.67
     },
     {
-      "texto": "BRIHLAM POR DENTRO",
+      "texto": "BRILHAM POR DENTRO",
       "inicio": 4.67,
-      "fim": 5.49
+      "fim": 5.43
     },
     {
       "texto": "AO RECEBEREM",
-      "inicio": 5.67,
+      "inicio": 5.73,
       "fim": 6.13
     },
     {
       "texto": "LUZ DIRETA,",
-      "inicio": 6.45,
-      "fim": 7.02
+      "inicio": 6.43,
+      "fim": 7.15
     },
     {
       "texto": "REVELAM UM",
-      "inicio": 7.42,
+      "inicio": 7.65,
       "fim": 7.89
     },
     {
-      "texto": "FENÔMENO SINGULAR",
+      "texto": "FENÔMENO",
       "inicio": 8.35,
-      "fim": 9.17
-    },
-    {
-      "texto": "E CATIVANTE.",
-      "inicio": 9.38,
-      "fim": 10.37
-    },
-    {
-      "texto": "O QUARTZO",
-      "inicio": 11.16,
-      "fim": 11.37
-    },
-    {
-      "texto": "AVENTURINA",
-      "inicio": 11.97,
-      "fim": 12.63
-    },
-    {
-      "texto": "E A PEDRA",
-      "inicio": 12.91,
-      "fim": 13.27
-    },
-    {
-      "texto": "DO SOL",
-      "inicio": 13.56,
-      "fim": 14.13
-    },
-    {
-      "texto": "EXIBEM UM",
-      "inicio": 14.47,
-      "fim": 14.86
+      "fim": 8.79
     },
     {
       "texto": "SINGULAR",
-      "inicio": 15.22,
-      "fim": 15.65
+      "inicio": 9.27,
+      "fim": 9.77
     },
     {
-      "texto": "FENÔMENO ÓTICO",
-      "inicio": 16.14,
-      "fim": 16.64
+      "texto": "E CATIVANTE.",
+      "inicio": 10.15,
+      "fim": 10.87
     },
     {
-      "texto": "DE REFLETÂNCIA.",
-      "inicio": 17.06,
-      "fim": 18.06
+      "texto": "O QUARTZO",
+      "inicio": 11.53,
+      "fim": 12.01
+    },
+    {
+      "texto": "AVENTURINA",
+      "inicio": 12.51,
+      "fim": 12.9
+    },
+    {
+      "texto": "E A PEDRA",
+      "inicio": 13.31,
+      "fim": 13.73
+    },
+    {
+      "texto": "DO SOL",
+      "inicio": 13.99,
+      "fim": 14.33
+    },
+    {
+      "texto": "EXIBEM UM",
+      "inicio": 14.81,
+      "fim": 15.21
+    },
+    {
+      "texto": "SINGULAR",
+      "inicio": 15.65,
+      "fim": 16.03
+    },
+    {
+      "texto": "FENÔMENO",
+      "inicio": 16.39,
+      "fim": 16.79
+    },
+    {
+      "texto": "ÓTICO DE",
+      "inicio": 17.03,
+      "fim": 17.37
+    },
+    {
+      "texto": "REFLETÂNCIA.",
+      "inicio": 17.97,
+      "fim": 18.67
     },
     {
       "texto": "O EFEITO VISUAL",
-      "inicio": 19.34,
-      "fim": 20.01
+      "inicio": 19.57,
+      "fim": 20.31
     },
     {
-      "texto": "ASSEMELHA-SE",
-      "inicio": 20.35,
-      "fim": 20.81
+      "texto": "ASSEMELHA-SE A UMA",
+      "inicio": 20.61,
+      "fim": 21.13
     },
     {
-      "texto": "A UMA MIRÍADE",
-      "inicio": 21.05,
-      "fim": 21.65
+      "texto": "MIRÍADE DE",
+      "inicio": 21.61,
+      "fim": 22.09
     },
     {
-      "texto": "DE PEQUENAS",
-      "inicio": 22.11,
-      "fim": 22.56
+      "texto": "PEQUENAS",
+      "inicio": 22.45,
+      "fim": 22.89
     },
     {
       "texto": "LANTEJOULAS",
-      "inicio": 23.18,
-      "fim": 23.58
+      "inicio": 23.49,
+      "fim": 23.61
     },
     {
       "texto": "OU PARTÍCULAS",
-      "inicio": 24.18,
-      "fim": 24.69
+      "inicio": 24.63,
+      "fim": 25.07
     },
     {
-      "texto": "DE PURPURINA,",
-      "inicio": 24.97,
-      "fim": 25.37
+      "texto": "DE PURPURINA",
+      "inicio": 25.43,
+      "fim": 26.01
     },
     {
       "texto": "A FLUTUAR",
-      "inicio": 25.86,
-      "fim": 26.29
+      "inicio": 26.35,
+      "fim": 26.79
     },
     {
       "texto": "NO CORAÇÃO",
-      "inicio": 26.69,
-      "fim": 27.04
+      "inicio": 27.21,
+      "fim": 27.53
     },
     {
       "texto": "DA GEMA.",
-      "inicio": 27.35,
-      "fim": 27.87
+      "inicio": 27.87,
+      "fim": 28.29
     },
     {
-      "texto": "ESSE BRILHO METÁLICO",
-      "inicio": 28.98,
-      "fim": 29.69
+      "texto": "ESSE BRILHO",
+      "inicio": 29.07,
+      "fim": 29.43
+    },
+    {
+      "texto": "METÁLICO",
+      "inicio": 29.83,
+      "fim": 30.27
     },
     {
       "texto": "NÃO DECORRE",
-      "inicio": 29.98,
-      "fim": 30.34
+      "inicio": 30.63,
+      "fim": 30.95
     },
     {
       "texto": "DA DIFRAÇÃO",
-      "inicio": 30.73,
-      "fim": 31.43
+      "inicio": 31.57,
+      "fim": 32.17
     },
     {
       "texto": "OU DA INTERFERÊNCIA",
-      "inicio": 31.81,
-      "fim": 32.44
+      "inicio": 32.55,
+      "fim": 33.15
     },
     {
       "texto": "DA LUZ EM",
-      "inicio": 32.61,
-      "fim": 32.96
+      "inicio": 33.31,
+      "fim": 33.57
     },
     {
-      "texto": "CAMADAS ESTRUTURAIS,",
-      "inicio": 33.44,
-      "fim": 34.22
+      "texto": "CAMADAS",
+      "inicio": 33.91,
+      "fim": 34.23
+    },
+    {
+      "texto": "ESTRUTURAIS,",
+      "inicio": 34.73,
+      "fim": 35.31
     },
     {
       "texto": "MAS SIM",
-      "inicio": 34.42,
-      "fim": 34.54
+      "inicio": 35.61,
+      "fim": 35.83
     },
     {
       "texto": "DE UM PROCESSO",
-      "inicio": 35.16,
-      "fim": 35.62
+      "inicio": 36.19,
+      "fim": 36.65
     },
     {
-      "texto": "PURAMENTE MECÂNICO,",
-      "inicio": 36.19,
-      "fim": 37.0
+      "texto": "PURAMENTE",
+      "inicio": 37.11,
+      "fim": 37.57
+    },
+    {
+      "texto": "MECÂNICO,",
+      "inicio": 37.93,
+      "fim": 38.31
     },
     {
       "texto": "DE REFLEXÃO",
-      "inicio": 37.38,
-      "fim": 37.89
+      "inicio": 38.71,
+      "fim": 39.11
     },
     {
-      "texto": "ESPECULAR REPETIDA.",
-      "inicio": 38.38,
-      "fim": 39.27
+      "texto": "ESPECULAR",
+      "inicio": 39.51,
+      "fim": 39.93
     },
     {
-      "texto": "ELE É PROVOCADO",
-      "inicio": 40.54,
+      "texto": "REPETIDA.",
+      "inicio": 40.35,
       "fim": 40.68
     },
     {
-      "texto": "POR MINÚSCULAS",
-      "inicio": 41.52,
-      "fim": 42.19
+      "texto": "ELE É PROVOCADO",
+      "inicio": 41.51,
+      "fim": 42.09
     },
     {
-      "texto": "INCLUSÕES MINERAIS",
-      "inicio": 42.66,
-      "fim": 43.16
+      "texto": "POR MINÚSCULAS",
+      "inicio": 42.51,
+      "fim": 43.11
+    },
+    {
+      "texto": "INCLUSÕES",
+      "inicio": 43.51,
+      "fim": 43.83
+    },
+    {
+      "texto": "MINERAIS",
+      "inicio": 44.25,
+      "fim": 44.63
     },
     {
       "texto": "EXSOLVIDAS,",
-      "inicio": 43.68,
-      "fim": 44.27
+      "inicio": 45.13,
+      "fim": 45.69
     },
     {
       "texto": "COM MORFOLOGIA",
-      "inicio": 44.83,
-      "fim": 45.42
+      "inicio": 46.21,
+      "fim": 46.75
     },
     {
       "texto": "LAMELAR",
-      "inicio": 45.74,
-      "fim": 46.19
+      "inicio": 47.19,
+      "fim": 47.34
     },
     {
       "texto": "OU EM DISCO,",
-      "inicio": 46.52,
-      "fim": 47.02
+      "inicio": 47.89,
+      "fim": 48.33
     },
     {
       "texto": "RIGOROSAMENTE",
-      "inicio": 47.64,
-      "fim": 48.25
+      "inicio": 48.87,
+      "fim": 49.49
     },
     {
       "texto": "ALINHADAS",
-      "inicio": 48.65,
-      "fim": 49.03
+      "inicio": 49.91,
+      "fim": 50.31
     },
     {
-      "texto": "DE FORMA PARALELA.",
-      "inicio": 49.43,
-      "fim": 50.1
+      "texto": "DE FORMA",
+      "inicio": 50.53,
+      "fim": 50.77
     },
     {
-      "texto": "QUANDO A LUZ PENETRA,",
-      "inicio": 51.05,
-      "fim": 51.98
+      "texto": "PARALELA.",
+      "inicio": 51.15,
+      "fim": 51.65
+    },
+    {
+      "texto": "QUANDO A LUZ",
+      "inicio": 52.19,
+      "fim": 52.35
+    },
+    {
+      "texto": "PENETRA,",
+      "inicio": 52.93,
+      "fim": 53.41
     },
     {
       "texto": "CADA PLAQUETA",
-      "inicio": 52.48,
-      "fim": 52.95
+      "inicio": 53.83,
+      "fim": 54.31
     },
     {
       "texto": "ATUA DE FORMA",
-      "inicio": 53.37,
-      "fim": 53.79
-    },
-    {
-      "texto": "AUTÔNOMA,",
-      "inicio": 54.26,
+      "inicio": 54.63,
       "fim": 54.83
     },
     {
-      "texto": "COMO UM MINÚSCULO",
-      "inicio": 55.22,
-      "fim": 55.76
+      "texto": "AUTÔNOMA,",
+      "inicio": 55.45,
+      "fim": 55.93
+    },
+    {
+      "texto": "COMO UM",
+      "inicio": 56.17,
+      "fim": 56.35
+    },
+    {
+      "texto": "MINÚSCULO",
+      "inicio": 56.77,
+      "fim": 57.17
     },
     {
       "texto": "ESPELHO,",
-      "inicio": 56.09,
-      "fim": 56.49
+      "inicio": 57.51,
+      "fim": 57.87
     },
     {
-      "texto": "GERANDO UMA",
-      "inicio": 56.88,
-      "fim": 57.24
+      "texto": "GERANDO",
+      "inicio": 58.29,
+      "fim": 58.63
     },
     {
-      "texto": "CINTILAÇÃO",
-      "inicio": 57.65,
-      "fim": 58.12
+      "texto": "UMA SINTILAÇÃO",
+      "inicio": 59.05,
+      "fim": 59.57
     },
     {
       "texto": "DIFUSA.",
-      "inicio": 58.49,
-      "fim": 58.98
+      "inicio": 59.95,
+      "fim": 60.39
     },
     {
       "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 59.97,
-      "fim": 60.37
+      "inicio": 61.05,
+      "fim": 61.51
     },
     {
       "texto": "NOS COMENTÁRIOS",
-      "inicio": 60.91,
-      "fim": 61.31
+      "inicio": 61.91,
+      "fim": 62.03
     },
     {
-      "texto": "E SIGA O",
-      "inicio": 61.76,
-      "fim": 61.99
+      "texto": "E SIGA",
+      "inicio": 62.77,
+      "fim": 63.09
     },
     {
-      "texto": "CURIOBOT.",
-      "inicio": 62.47,
-      "fim": 62.87
+      "texto": "O CURIOBOT.",
+      "inicio": 63.53,
+      "fim": 64.03
     },
     {
-      "texto": "INCRÍVEL, NÃO É?",
-      "inicio": 63.81,
-      "fim": 64.21
+      "texto": "INCRÍVEL,",
+      "inicio": 64.63,
+      "fim": 65.01
+    },
+    {
+      "texto": "NÃO É?",
+      "inicio": 65.23,
+      "fim": 65.45
     }
   ],
   "cenas": {
@@ -324,21 +379,21 @@
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "O Lado Oculto",
-        "url": "https://pixabay.com/get/g9605da7f4dac38145f5921eb7a4f0177d1d9945a154718ee349eaa11e43d1881a897eee4dc3dd454ce5cd513481266f584b7d930c8f3d84fadff72394ae3a795_1280.jpg",
+        "url": "https://pixabay.com/get/g24cc32811f4e9f50c7796aad1967e09661272eb301b17204fae79360dd2c2e1bd27cbbeac2e69cdc714403edcc59101b26bd40048a354b7ebf4f48d319798307_1280.jpg",
         "rotulo": "O Lado Oculto"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g638066d027ca1328c3931653ae45a26d3463c8896b08a9acc58538699e2d3bfca8150b2a2bb3cd7fd1bf7a211a62f1724cb4f6ca73a60aee3a11b6f96adaaccd_1280.jpg",
+        "url": "https://pixabay.com/get/ga5d862da084afe2e7ac6c2d283f769935463686a02812fb21efc008df12353426dcb157899e0db5d792a88fa6254c8587d8ae18fb30a834ee0bdca877eaf6212_1280.jpg",
         "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "ancient history",
-        "url": "https://pixabay.com/get/g246b4db2da6fe369c1a1b30bb90935047c3dec3f220037b50a850926b9bec3135b56e83bdfe53e344b8a1edea62208dec1471bb1dc3117f35fec2ba2e2da5d44_1280.jpg",
+        "url": "https://pixabay.com/get/g9fabffd10eeef9462cd16cf19a4a43f2180440bb2ce5fd3c4298dfa3d0860e71f612d54511b5083c4fed5c592912de3bf90bf831488a22be7c3e6ea62491c67f_1280.jpg",
         "rotulo": "ancient history"
       }
     ],
@@ -352,7 +407,7 @@
         "movimento_camera": "zoom_in",
         "termo": "glowing crystal stone",
         "trecho_narracao": "VOCÊ SABIA",
-        "url": "https://pixabay.com/get/g200e0e2308d6745268f032644f437d81fa504e72f1218a4ea00e295e7b29cd87fca613a023ffba88234216e153cefd89f9aef910fa340cb812a69b025dbffa25_1280.jpg",
+        "url": "https://pixabay.com/get/g490918ad6617d27838e022c1d21118f8c2cc57412e917e5f245a052525835c50c4f7a67bb119b31615de843bcb9b040d24b8e94d2f3c58b59f5b8800207edb43_1280.jpg",
         "rotulo": "glowing crystal stone"
       },
       {
@@ -364,7 +419,7 @@
         "movimento_camera": "zoom_in",
         "termo": "glowing crystal stone",
         "trecho_narracao": "A UMA",
-        "url": "https://pixabay.com/get/g7464b79c727c90c3fb0e9cbf3aed0af0ec35aee147d2a4cda8ea7382f787364fc22285fe588c973d25eee91377fcce385a52fc45eae4df21e5668b666e1ac8a3_1280.jpg",
+        "url": "https://pixabay.com/get/g85dbbf27703261b4bfb7aa277cc5ac6a1d5f75b2821fb77163caad99145758a8c9b84815ee20250fc58da378e529445a08174ef021b56c7d33d50f38f4d64a5b_1280.jpg",
         "rotulo": "glowing crystal stone"
       },
       {
@@ -376,15 +431,15 @@
         "movimento_camera": "pan_esquerda",
         "termo": "mineral inclusions microscopic",
         "trecho_narracao": "INCLUSÕES",
-        "url": "https://pixabay.com/get/ga044b48d52ab6d000b0b066adab89ec345b20028652dcb326810474d100e1190a6c27d4492149be04cc26940655b3da1c425b16dd7132ad7b5f764ea97622cf3_1280.png",
+        "url": "https://pixabay.com/get/g2cc70413bd1702d1056676ee281625a3af6e8032c2b3908430cffe6edaed999c170c5853272c75cd28d9c65fb9b6ed2a892a874bb04671223e888514aa3604ca_1280.png",
         "rotulo": "mineral inclusions microscopic"
       },
       {
-        "url": "https://pixabay.com/get/g919199f8f81e2538ab219f0576c5c2cf5fb4a41d1f6758ab05758593c2beed2965603e54b5f4376cbb0b92da68a905842f94838c053be2360c794da0422b83a7_1280.jpg",
+        "url": "https://pixabay.com/get/gd123217150f803ccbde245e971aa734d9cde92d66dd194ea46da9187530a9c4421dbb57fb6161a9b6a40df9e52ee422b91fdfe31dea192194b061bd267a643f4_1280.jpg",
         "termo_busca": "microscopic structure",
         "rotulo": "microscopic structure",
-        "inicio_seg": 47.66,
-        "fim_seg": 52.16
+        "inicio_seg": 48.59,
+        "fim_seg": 53.09
       }
     ]
   }

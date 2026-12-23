@@ -1,371 +1,381 @@
 {
-  "quadroEditorial": "O Futuro Já Começou",
+  "quadroEditorial": "Sua Mente Te Engana",
   "audioFile": "narration.wav",
   "legendas": [
     {
       "texto": "VOCÊ SABIA",
       "inicio": 0.0,
-      "fim": 0.39
+      "fim": 0.34
     },
     {
-      "texto": "QUE MÉTODOS",
-      "inicio": 0.94,
-      "fim": 1.48
+      "texto": "QUE MENTE?",
+      "inicio": 1.15,
+      "fim": 1.93
     },
     {
-      "texto": "DE DETECÇÃO",
-      "inicio": 1.82,
-      "fim": 2.45
+      "texto": "VOCÊ PASSA",
+      "inicio": 2.53,
+      "fim": 2.67
     },
     {
-      "texto": "DE EXOPLANETAS?",
-      "inicio": 2.9,
-      "fim": 3.79
+      "texto": "UMA GRANDE",
+      "inicio": 3.44,
+      "fim": 3.84
     },
     {
-      "texto": "UMA ESTRELA",
-      "inicio": 5.16,
-      "fim": 5.76
+      "texto": "PARTE DO",
+      "inicio": 4.12,
+      "fim": 4.38
     },
     {
-      "texto": "PODE BRILHAR",
-      "inicio": 6.13,
-      "fim": 6.25
+      "texto": "SEU DIA",
+      "inicio": 4.67,
+      "fim": 5.0
     },
     {
-      "texto": "UM BILHÃO",
-      "inicio": 6.78,
-      "fim": 7.15
+      "texto": "PENSANDO EM",
+      "inicio": 5.25,
+      "fim": 5.59
     },
     {
-      "texto": "DE VEZES",
-      "inicio": 7.37,
-      "fim": 7.7
+      "texto": "ALGO QUE",
+      "inicio": 5.86,
+      "fim": 6.13
     },
     {
-      "texto": "MAIS FORTE",
-      "inicio": 8.13,
-      "fim": 8.52
+      "texto": "NÃO ESTÁ",
+      "inicio": 6.51,
+      "fim": 6.84
     },
     {
-      "texto": "QUE O REFLEXO",
-      "inicio": 8.94,
-      "fim": 9.4
+      "texto": "ACONTECENDO",
+      "inicio": 7.31,
+      "fim": 7.78
     },
     {
-      "texto": "DE SEUS PRÓPRIOS",
+      "texto": "AGORA.",
+      "inicio": 7.95,
+      "fim": 8.35
+    },
+    {
+      "texto": "A MENTE",
+      "inicio": 9.25,
+      "fim": 9.53
+    },
+    {
+      "texto": "É O CONJUNTO",
       "inicio": 9.77,
       "fim": 10.15
     },
     {
-      "texto": "PLANETAS.",
-      "inicio": 10.45,
-      "fim": 10.97
+      "texto": "DE FACULDADES",
+      "inicio": 10.66,
+      "fim": 11.23
     },
     {
-      "texto": "COMO ENXERGAR",
-      "inicio": 11.66,
-      "fim": 12.16
+      "texto": "E A ESTRUTURA",
+      "inicio": 11.47,
+      "fim": 11.96
     },
     {
-      "texto": "MUNDOS INVISÍVEIS",
-      "inicio": 12.63,
-      "fim": 13.23
+      "texto": "QUE PENSA,",
+      "inicio": 12.31,
+      "fim": 12.79
     },
     {
-      "texto": "ENGOLIDOS",
-      "inicio": 13.73,
-      "fim": 14.19
+      "texto": "SENTE,",
+      "inicio": 13.1,
+      "fim": 13.56
     },
     {
-      "texto": "POR ESSE BRILHO",
-      "inicio": 14.52,
-      "fim": 14.88
+      "texto": "PERCEBE,",
+      "inicio": 13.88,
+      "fim": 14.53
     },
     {
-      "texto": "OFUSCANTE?",
-      "inicio": 15.22,
-      "fim": 15.84
+      "texto": "IMAGINA,",
+      "inicio": 14.93,
+      "fim": 15.54
     },
     {
-      "texto": "NA BUSCA",
-      "inicio": 16.71,
-      "fim": 17.15
+      "texto": "LEMBRA",
+      "inicio": 15.93,
+      "fim": 16.27
     },
     {
-      "texto": "POR EXOPLANETAS,",
-      "inicio": 17.48,
-      "fim": 18.06
+      "texto": "E QUER,",
+      "inicio": 16.59,
+      "fim": 17.0
     },
     {
-      "texto": "OLHAR DIRETAMENTE",
-      "inicio": 18.77,
-      "fim": 19.34
+      "texto": "ABRANGENDO",
+      "inicio": 17.65,
+      "fim": 18.15
     },
     {
-      "texto": "PARA ELES",
-      "inicio": 19.74,
-      "fim": 20.08
+      "texto": "TANTO OS",
+      "inicio": 18.42,
+      "fim": 18.78
     },
     {
-      "texto": "É QUASE",
-      "inicio": 20.31,
-      "fim": 20.67
+      "texto": "PROCESSOS",
+      "inicio": 19.14,
+      "fim": 19.53
     },
     {
-      "texto": "IMPOSSÍVEL.",
-      "inicio": 21.09,
-      "fim": 21.84
+      "texto": "CONSCIENTES",
+      "inicio": 20.0,
+      "fim": 20.37
     },
     {
-      "texto": "A LUZ",
-      "inicio": 22.45,
-      "fim": 22.75
+      "texto": "QUANTO OS",
+      "inicio": 20.97,
+      "fim": 21.27
     },
     {
-      "texto": "DA ESTRELA",
-      "inicio": 23.01,
-      "fim": 23.36
+      "texto": "INCONSCIENTES,",
+      "inicio": 21.75,
+      "fim": 22.14
     },
     {
-      "texto": "HOSPEDEIRA",
-      "inicio": 23.77,
-      "fim": 24.32
+      "texto": "QUE PODEM",
+      "inicio": 22.75,
+      "fim": 23.01
     },
     {
-      "texto": "APAGA",
-      "inicio": 24.75,
-      "fim": 25.13
+      "texto": "INFLUENCIAR",
+      "inicio": 23.51,
+      "fim": 24.03
     },
     {
-      "texto": "QUALQUER",
-      "inicio": 25.42,
-      "fim": 25.79
+      "texto": "O INDIVÍDUO",
+      "inicio": 24.28,
+      "fim": 24.58
     },
     {
-      "texto": "SINAL FRACO",
-      "inicio": 26.17,
+      "texto": "SEM INTENÇÃO",
+      "inicio": 24.97,
+      "fim": 25.19
+    },
+    {
+      "texto": "OU CONSCIÊNCIA.",
+      "inicio": 25.86,
       "fim": 26.54
     },
     {
-      "texto": "QUE VENHA",
-      "inicio": 26.82,
-      "fim": 27.12
+      "texto": "UM ESTUDO",
+      "inicio": 27.27,
+      "fim": 27.57
     },
     {
-      "texto": "DE ÓRBITAS",
-      "inicio": 27.42,
-      "fim": 27.76
+      "texto": "PUBLICADO",
+      "inicio": 28.02,
+      "fim": 28.53
     },
     {
-      "texto": "DISTANTES.",
-      "inicio": 28.16,
-      "fim": 28.44
+      "texto": "EM 2010,",
+      "inicio": 28.87,
+      "fim": 29.4
     },
     {
-      "texto": "POR ISSO,",
-      "inicio": 29.23,
-      "fim": 29.58
+      "texto": "UTILIZANDO",
+      "inicio": 29.74,
+      "fim": 30.13
     },
     {
-      "texto": "A ASTROFÍSICA",
-      "inicio": 30.13,
-      "fim": 30.63
+      "texto": "TECNOLOGIA",
+      "inicio": 30.56,
+      "fim": 31.06
     },
     {
-      "texto": "PRECISOU ENCONTRAR",
-      "inicio": 31.02,
-      "fim": 31.52
+      "texto": "DE SMARTPHONES,",
+      "inicio": 31.42,
+      "fim": 31.95
     },
     {
-      "texto": "CAMINHOS INDIRETOS",
-      "inicio": 32.0,
-      "fim": 32.55
+      "texto": "REVELOU",
+      "inicio": 32.33,
+      "fim": 32.73
     },
     {
-      "texto": "PARA DEDUZIR",
-      "inicio": 32.89,
-      "fim": 33.27
+      "texto": "QUE AS PESSOAS",
+      "inicio": 33.02,
+      "fim": 33.36
     },
     {
-      "texto": "EXISTÊNCIAS OCULTAS",
-      "inicio": 33.72,
-      "fim": 34.25
+      "texto": "ESTÃO PENSANDO",
+      "inicio": 33.7,
+      "fim": 34.12
     },
     {
-      "texto": "NO ESPAÇO",
-      "inicio": 34.56,
-      "fim": 34.87
+      "texto": "NO QUE NÃO",
+      "inicio": 34.34,
+      "fim": 34.66
     },
     {
-      "texto": "PROFUNDO.",
-      "inicio": 35.19,
+      "texto": "ESTÁ ACONTECENDO",
+      "inicio": 35.1,
       "fim": 35.79
     },
     {
-      "texto": "CINCO MÉTODOS",
-      "inicio": 36.42,
-      "fim": 36.85
+      "texto": "QUASE TÃO",
+      "inicio": 36.14,
+      "fim": 36.43
     },
     {
-      "texto": "PRINCIPAIS",
-      "inicio": 37.36,
-      "fim": 37.77
+      "texto": "FREQUENTEMENTE",
+      "inicio": 36.93,
+      "fim": 37.52
     },
     {
-      "texto": "REVELARAM MAIS",
-      "inicio": 38.07,
-      "fim": 38.45
+      "texto": "QUANTO",
+      "inicio": 37.76,
+      "fim": 37.95
     },
     {
-      "texto": "DE CINQUENTA",
-      "inicio": 38.74,
-      "fim": 39.11
+      "texto": "NO QUE ESTÁ,",
+      "inicio": 38.31,
+      "fim": 38.57
     },
     {
-      "texto": "MUNDOS",
-      "inicio": 39.31,
-      "fim": 39.63
+      "texto": "E QUE",
+      "inicio": 39.11,
+      "fim": 39.29
     },
     {
-      "texto": "CADA UM.",
-      "inicio": 39.95,
-      "fim": 40.23
+      "texto": "FAZER ISSO",
+      "inicio": 39.54,
+      "fim": 39.92
     },
     {
-      "texto": "O TRÂNSITO",
-      "inicio": 41.02,
-      "fim": 41.48
+      "texto": "TIPICAMENTE",
+      "inicio": 40.35,
+      "fim": 40.86
     },
     {
-      "texto": "MEDE PEQUENAS",
-      "inicio": 41.83,
-      "fim": 42.27
+      "texto": "AS TORNA",
+      "inicio": 41.13,
+      "fim": 41.42
     },
     {
-      "texto": "QUEDAS",
-      "inicio": 42.53,
-      "fim": 42.84
+      "texto": "INFELIZES.",
+      "inicio": 41.87,
+      "fim": 42.36
     },
     {
-      "texto": "NA LUZ ESTELAR,",
-      "inicio": 43.14,
-      "fim": 43.76
+      "texto": "SUA MENTE",
+      "inicio": 42.9,
+      "fim": 43.18
     },
     {
-      "texto": "ENQUANTO",
-      "inicio": 44.15,
-      "fim": 44.47
+      "texto": "TE ENGANA",
+      "inicio": 43.59,
+      "fim": 44.0
     },
     {
-      "texto": "A VELOCIDADE",
-      "inicio": 44.8,
-      "fim": 45.17
+      "texto": "AO NOS AFASTAR",
+      "inicio": 44.33,
+      "fim": 44.82
     },
     {
-      "texto": "RADIAL",
-      "inicio": 45.54,
-      "fim": 45.92
+      "texto": "DO MOMENTO",
+      "inicio": 45.06,
+      "fim": 45.41
     },
     {
-      "texto": "RASTREIA",
-      "inicio": 46.29,
-      "fim": 46.68
+      "texto": "PRESENTE,",
+      "inicio": 45.79,
+      "fim": 46.12
     },
     {
-      "texto": "OSCILAÇÕES",
-      "inicio": 47.07,
-      "fim": 47.53
+      "texto": "REVELANDO",
+      "inicio": 46.74,
+      "fim": 47.16
     },
     {
-      "texto": "GRAVITACIONAIS.",
-      "inicio": 47.92,
-      "fim": 48.35
+      "texto": "COMO NOSSOS",
+      "inicio": 47.53,
+      "fim": 47.88
     },
     {
-      "texto": "JÁ O MICROLENTE",
-      "inicio": 49.19,
-      "fim": 49.77
+      "texto": "PRÓPRIOS",
+      "inicio": 48.16,
+      "fim": 48.51
     },
     {
-      "texto": "GRAVITACIONAL",
-      "inicio": 50.29,
-      "fim": 50.41
+      "texto": "PENSAMENTOS",
+      "inicio": 48.91,
+      "fim": 49.38
     },
     {
-      "texto": "CONSEGUE FLAGRAR",
-      "inicio": 51.35,
-      "fim": 51.75
+      "texto": "IMPACTAM",
+      "inicio": 49.69,
+      "fim": 50.11
     },
     {
-      "texto": "PLANETAS ERRANTES",
-      "inicio": 52.13,
-      "fim": 52.54
+      "texto": "NOSSO BEM-ESTAR",
+      "inicio": 50.4,
+      "fim": 50.81
     },
     {
-      "texto": "NA ESCURIDÃO,",
-      "inicio": 52.92,
-      "fim": 53.47
-    },
-    {
-      "texto": "E A IMAGEM",
-      "inicio": 53.9,
-      "fim": 54.21
-    },
-    {
-      "texto": "DIRETA",
-      "inicio": 54.55,
-      "fim": 54.91
-    },
-    {
-      "texto": "DESAFIA",
-      "inicio": 55.23,
-      "fim": 55.61
-    },
-    {
-      "texto": "O BRILHO ESTELAR,",
-      "inicio": 55.94,
-      "fim": 56.45
-    },
-    {
-      "texto": "CAPTURANDO",
-      "inicio": 56.76,
-      "fim": 57.17
-    },
-    {
-      "texto": "CALOR INFRAVERMELHO.",
-      "inicio": 57.65,
-      "fim": 58.33
+      "texto": "DIÁRIO.",
+      "inicio": 51.13,
+      "fim": 51.49
     },
     {
       "texto": "DEIXE SUA",
-      "inicio": 58.82,
-      "fim": 59.18
+      "inicio": 52.01,
+      "fim": 52.34
     },
     {
-      "texto": "OPINIÃO",
-      "inicio": 59.56,
-      "fim": 59.98
+      "texto": "IMPRESSÃO",
+      "inicio": 52.61,
+      "fim": 52.95
+    },
+    {
+      "texto": "NOS COMENTÁRIOS",
+      "inicio": 53.37,
+      "fim": 53.49
     },
     {
       "texto": "E ACOMPANHE",
-      "inicio": 60.33,
-      "fim": 60.71
+      "inicio": 54.34,
+      "fim": 54.67
     },
     {
-      "texto": "O CURIOBOT.",
-      "inicio": 61.08,
-      "fim": 61.56
+      "texto": "O CURIOBOT",
+      "inicio": 55.03,
+      "fim": 55.43
+    },
+    {
+      "texto": "PARA EXPLORAR",
+      "inicio": 55.77,
+      "fim": 56.12
+    },
+    {
+      "texto": "O MUNDO",
+      "inicio": 56.36,
+      "fim": 56.65
+    },
+    {
+      "texto": "ALÉM",
+      "inicio": 56.84,
+      "fim": 57.08
+    },
+    {
+      "texto": "DO ÓBVIO.",
+      "inicio": 57.37,
+      "fim": 57.64
     },
     {
       "texto": "INCRÍVEL,",
-      "inicio": 61.94,
-      "fim": 62.29
+      "inicio": 58.26,
+      "fim": 58.65
     },
     {
       "texto": "NÃO É?",
-      "inicio": 62.4,
-      "fim": 62.61
+      "inicio": 58.82,
+      "fim": 59.01
     }
   ],
   "cenas": {
@@ -373,22 +383,22 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Métodos de detecção de exoplanetas",
-        "url": "https://pixabay.com/get/gd40aca18caacd6d5361e117eda4fe3b265aca3e022b4bd14cdde493db7801e17c1c74ffaebabb35f6b09809f15c09616a118dd34854b9d41e0eac70203248ce3_1280.jpg",
-        "rotulo": "Métodos de detecção de exoplanetas"
+        "termo": "Mente",
+        "url": "https://pixabay.com/get/g5b3d2daf130af65031f28071168879a2988d9a3653a8c8c7f59d39c1e8ac15ec9c23e3971ed9c928cb491080f46fc5aa399210bf17ada3fb6b023cbbd87fc719_1280.jpg",
+        "rotulo": "Mente"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Futuro Já Começou",
-        "url": "https://pixabay.com/get/gda898b5f3108aac74df813d33cefe45d29e383ad163ac75c58e7cc624dcd7d66e0c2ae2c1c2f80d3cba20162780ec1dd745efe02a21df6397557570e1f8263dd_1280.jpg",
-        "rotulo": "O Futuro Já Começou"
+        "termo": "Sua Mente Te Engana",
+        "url": "https://pixabay.com/get/gd6c23137b909902abc9c06359656a32175270b509d3c2c624663a354f71e9a1121cac3c963509df36dae4e1314770a1ec0620341fa4041f44b956b41f0b3ac8f_1280.jpg",
+        "rotulo": "Sua Mente Te Engana"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/gd25e0fba14170f5b7358afe47e38a1f38b834a780dd9cee6bf64e42e15745cd32284fbd94e9189a2cd04879da3197978d5cc365aab076f00a8227e825a2e46bf_1280.jpg",
+        "url": "https://pixabay.com/get/g56119d0ca5381a5b52c5695e7ac75419942d1fe6d847edccd4ba0983bcbd374468ef018c950f13ed03f11869301b59df6c49e5ed09b9f28c05f36a18e0a56b6b_1280.jpg",
         "rotulo": "abstract dark background"
       }
     ],
@@ -400,46 +410,36 @@
         "inicio_seg": 0.15,
         "fim_seg": 3.15,
         "movimento_camera": "zoom_in",
-        "termo": "explanet discovery space",
+        "termo": "Mente",
         "trecho_narracao": "VOCÊ SABIA",
-        "url": "https://pixabay.com/get/g1fd9b152526e3ff511dbd52f2a4b6fa2321d86c13c70644f18f9c9186bf605b4d65190c2ae74ff5c74c47490f79d9c08_1280.jpg",
-        "rotulo": "explanet discovery space"
+        "url": "https://pixabay.com/get/gc630097fa99821cfb4b88beca5fb6b9f4d70eba27a5fb3162620edddc5d175264b43394fafca5abd2318e088668a26720ea96585e4d394005c9e9160fb293eda_1280.png",
+        "rotulo": "Mente"
       },
       {
         "numero": 2,
-        "arquivo": "output\\temp_media\\overlay_02_1.jpg",
+        "arquivo": "output\\temp_media\\overlay_02_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 18.05,
-        "fim_seg": 21.05,
+        "inicio_seg": 16.68,
+        "fim_seg": 19.68,
         "movimento_camera": "zoom_in",
-        "termo": "blinded by light",
-        "trecho_narracao": "IMPOSSÍVEL .",
-        "url": "https://pixabay.com/get/g849a6677e8cf493a07eabcc736d5c552c06e39ead0e4b9d3e86688c33112f6ad564b5751ed67c87d794580e4fd216c901ce3348a38ec708919cab3fe70f3e624_1280.jpg",
-        "rotulo": "blinded by light"
+        "termo": "Mente",
+        "trecho_narracao": "CONSCIENTES QUANTO",
+        "url": "https://pixabay.com/get/gcf46d4c5eeff93071883c141ef69d97bf2a50d45a4f11cb3f49bc2f75bd1018ff69db597124205180f6cb43cfb8c2fd52f7ccd42ac739f3e784ceda5d8423a4f_1280.jpg",
+        "rotulo": "Mente"
       },
       {
-        "numero": 3,
-        "arquivo": "output\\temp_media\\overlay_03_1.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 40.09,
-        "fim_seg": 43.09,
-        "movimento_camera": "pan_direita",
-        "termo": "transit method exoplanet",
-        "trecho_narracao": "QUEDAS NA",
-        "url": "https://pixabay.com/get/g5c21041bc03e6c06e21b15c06bc4812fbd54e194ea06071d774241c8542a50dd81e7021882b2df99d227d41663a867957ffc1aafd0e65f6cd9022a6752e3d66d_1280.jpg",
-        "rotulo": "transit method exoplanet"
+        "url": "https://pixabay.com/get/g989d030ec7564715d99ca1d799378f6aec85a8683a38e1a51c1f6b3fed34a29bde92dec13c4d5978ff82d43527742b3be214bef648faabc8dd869e27361ad9ee_1280.jpg",
+        "termo_busca": "microscopic structure science",
+        "rotulo": "microscopic structure science",
+        "inicio_seg": 30.0,
+        "fim_seg": 34.5
       },
       {
-        "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
-        "tipo": "imagem",
-        "inicio_seg": 62.24,
-        "fim_seg": 62.61,
-        "movimento_camera": "zoom_in",
-        "termo": "explanet discovery space",
-        "trecho_narracao": "É?",
-        "url": "https://pixabay.com/get/ga842de51d442224ce4dcca6536a4cba3b7790ef06203dda6930c7463f13a6deae335cdca7d753c951d2277e5be3e97827ff3fb21a2070af2c9d990e362eb6dfa_1280.jpg",
-        "rotulo": "explanet discovery space"
+        "url": "https://pixabay.com/get/gd9b2648ff9da47f971b9dabf8793756b69c4f8ce1a6bb082b7897d84a07a8ea06b635bf9755552186bf6331cdac59aa4e6d2a0a14035e4bcf317be52c788dfd9_1280.jpg",
+        "termo_busca": "chemistry molecule model",
+        "rotulo": "chemistry molecule model",
+        "inicio_seg": 43.76,
+        "fim_seg": 48.26
       }
     ]
   }

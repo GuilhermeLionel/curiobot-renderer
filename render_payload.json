@@ -4,453 +4,243 @@
   "legendas": [
     {
       "texto": "UMA CIVILIZAÇÃO",
-      "inicio": 0.42,
-      "fim": 1.04
+      "inicio": 0.15,
+      "fim": 2.12
     },
     {
-      "texto": "INTEIRA",
-      "inicio": 1.34,
-      "fim": 1.77
+      "texto": "APAGADA DO",
+      "inicio": 2.12,
+      "fim": 3.44
     },
     {
-      "texto": "APAGADA",
-      "inicio": 2.14,
-      "fim": 2.66
+      "texto": "COMERCIAL ANTIGO",
+      "inicio": 3.44,
+      "fim": 4.95
     },
     {
-      "texto": "DO MAPA",
-      "inicio": 2.92,
-      "fim": 3.25
+      "texto": "SEGREDOS QUE",
+      "inicio": 5.54,
+      "fim": 7.12
     },
     {
-      "texto": "COMERCIAL ANTIGO,",
-      "inicio": 3.73,
-      "fim": 4.41
-    },
-    {
-      "texto": "ESCONDE",
-      "inicio": 5.11,
-      "fim": 5.43
-    },
-    {
-      "texto": "SEGREDOS",
-      "inicio": 5.86,
-      "fim": 6.32
-    },
-    {
-      "texto": "QUE A",
-      "inicio": 6.46,
-      "fim": 6.64
-    },
-    {
-      "texto": "ARQUEOLOGIA",
-      "inicio": 7.07,
-      "fim": 7.57
-    },
-    {
-      "texto": "MODERNA",
-      "inicio": 7.97,
-      "fim": 8.44
-    },
-    {
-      "texto": "APENAS",
-      "inicio": 8.78,
-      "fim": 9.07
+      "texto": "ARQUEOLOGIA MODERNA",
+      "inicio": 7.12,
+      "fim": 9.62
     },
     {
       "texto": "COMEÇOU A",
-      "inicio": 9.38,
-      "fim": 9.69
+      "inicio": 9.62,
+      "fim": 10.8
     },
     {
-      "texto": "DESVENDAR.",
-      "inicio": 10.02,
-      "fim": 10.51
-    },
-    {
-      "texto": "SITUADA",
-      "inicio": 12.06,
-      "fim": 12.55
-    },
-    {
-      "texto": "AO SUL",
-      "inicio": 12.78,
-      "fim": 13.06
+      "texto": "SITUADA AO",
+      "inicio": 10.8,
+      "fim": 11.62
     },
     {
       "texto": "DA PENÍNSULA",
-      "inicio": 13.43,
-      "fim": 13.88
-    },
-    {
-      "texto": "IBÉRICA,",
-      "inicio": 14.18,
-      "fim": 14.62
+      "inicio": 12.11,
+      "fim": 13.69
     },
     {
       "texto": "DESDE O",
-      "inicio": 14.93,
-      "fim": 15.17
-    },
-    {
-      "texto": "FINAL",
-      "inicio": 15.42,
-      "fim": 15.65
+      "inicio": 13.69,
+      "fim": 14.61
     },
     {
       "texto": "DA IDADE",
-      "inicio": 15.86,
-      "fim": 16.08
+      "inicio": 14.61,
+      "fim": 15.67
     },
     {
-      "texto": "DO BRONZE,",
-      "inicio": 16.36,
-      "fim": 16.74
+      "texto": "BRONZE ATÉ",
+      "inicio": 15.67,
+      "fim": 16.98
     },
     {
-      "texto": "ATÉ O",
-      "inicio": 17.06,
-      "fim": 17.24
-    },
-    {
-      "texto": "SÉCULO",
-      "inicio": 17.48,
-      "fim": 17.76
-    },
-    {
-      "texto": "QUINTO",
-      "inicio": 18.15,
-      "fim": 18.57
-    },
-    {
-      "texto": "ANTES",
-      "inicio": 18.77,
-      "fim": 18.95
+      "texto": "SÉCULO QUINTO",
+      "inicio": 16.98,
+      "fim": 18.69
     },
     {
       "texto": "DE CRISTO,",
-      "inicio": 19.34,
-      "fim": 19.68
+      "inicio": 18.69,
+      "fim": 18.95
     },
     {
-      "texto": "TARTESSO",
-      "inicio": 20.25,
-      "fim": 20.67
-    },
-    {
-      "texto": "MANTINHA",
-      "inicio": 20.97,
-      "fim": 21.36
-    },
-    {
-      "texto": "ROTAS",
-      "inicio": 21.57,
+      "texto": "MANTINHA ROTAS",
+      "inicio": 20.0,
       "fim": 21.84
     },
     {
-      "texto": "COMERCIAIS",
-      "inicio": 22.25,
-      "fim": 22.75
+      "texto": "INTENSAS. O",
+      "inicio": 21.84,
+      "fim": 23.29
     },
     {
-      "texto": "INTENSAS.",
-      "inicio": 23.23,
-      "fim": 23.39
+      "texto": "URBANO DE",
+      "inicio": 23.29,
+      "fim": 23.41
     },
     {
-      "texto": "O CENTRO",
-      "inicio": 24.3,
-      "fim": 24.58
-    },
-    {
-      "texto": "URBANO",
-      "inicio": 24.9,
-      "fim": 25.17
-    },
-    {
-      "texto": "DE HUELVA",
-      "inicio": 25.47,
-      "fim": 25.93
-    },
-    {
-      "texto": "E O SÍTIO",
-      "inicio": 26.25,
-      "fim": 26.54
+      "texto": "E O",
+      "inicio": 24.47,
+      "fim": 24.87
     },
     {
       "texto": "DE EL",
-      "inicio": 26.79,
-      "fim": 26.98
+      "inicio": 24.87,
+      "fim": 25.53
     },
     {
-      "texto": "CARAMBOLO",
-      "inicio": 27.53,
-      "fim": 28.02
+      "texto": "REVELAM UMA",
+      "inicio": 25.53,
+      "fim": 26.97
     },
     {
-      "texto": "REVELAM",
-      "inicio": 28.32,
-      "fim": 28.7
+      "texto": "INTERAÇÃO E",
+      "inicio": 26.97,
+      "fim": 28.42
     },
     {
-      "texto": "UMA",
-      "inicio": 28.84,
-      "fim": 29.02
-    },
-    {
-      "texto": "PROFUNDA",
-      "inicio": 29.35,
-      "fim": 29.83
-    },
-    {
-      "texto": "INTERAÇÃO",
-      "inicio": 30.34,
-      "fim": 30.93
-    },
-    {
-      "texto": "E COABITAÇÃO",
-      "inicio": 31.55,
-      "fim": 32.22
-    },
-    {
-      "texto": "ENTRE",
-      "inicio": 32.61,
-      "fim": 32.88
-    },
-    {
-      "texto": "POPULAÇÕES",
-      "inicio": 33.31,
-      "fim": 33.74
-    },
-    {
-      "texto": "LOCAIS",
-      "inicio": 34.0,
-      "fim": 34.39
+      "texto": "ENTRE POPULAÇÕES",
+      "inicio": 28.42,
+      "fim": 30.52
     },
     {
       "texto": "E COLONIZADORES",
-      "inicio": 35.12,
-      "fim": 35.8
+      "inicio": 30.52,
+      "fim": 32.49
     },
     {
-      "texto": "DO MEDITERRÂNEO",
-      "inicio": 36.19,
-      "fim": 36.72
+      "texto": "MEDITERRÂNEO ORIENTAL.",
+      "inicio": 32.49,
+      "fim": 35.39
     },
     {
-      "texto": "ORIENTAL.",
-      "inicio": 37.12,
-      "fim": 37.58
+      "texto": "O QUE",
+      "inicio": 35.39,
+      "fim": 36.04
     },
     {
-      "texto": "MAS O QUE",
-      "inicio": 38.31,
-      "fim": 38.58
+      "texto": "APENAS UM",
+      "inicio": 36.04,
+      "fim": 36.78
     },
     {
-      "texto": "PARECIA",
-      "inicio": 38.93,
-      "fim": 39.29
-    },
-    {
-      "texto": "APENAS",
-      "inicio": 39.59,
-      "fim": 39.92
-    },
-    {
-      "texto": "UM PRÓSPERO",
-      "inicio": 40.35,
-      "fim": 40.75
-    },
-    {
-      "texto": "ENTREPOSTO",
-      "inicio": 41.22,
-      "fim": 41.67
-    },
-    {
-      "texto": "MINERADOR,",
-      "inicio": 41.97,
-      "fim": 42.49
-    },
-    {
-      "texto": "ESCONDEU",
-      "inicio": 43.12,
-      "fim": 43.51
+      "texto": "ENTREPOSTO MINERADOR",
+      "inicio": 37.23,
+      "fim": 39.86
     },
     {
       "texto": "POR SÉCULOS",
-      "inicio": 43.91,
-      "fim": 44.57
+      "inicio": 39.86,
+      "fim": 40.89
     },
     {
-      "texto": "UM SISTEMA",
-      "inicio": 45.0,
-      "fim": 45.33
+      "texto": "SISTEMA DE",
+      "inicio": 41.3,
+      "fim": 42.62
     },
     {
-      "texto": "DE ESCRITA",
-      "inicio": 45.69,
-      "fim": 45.81
-    },
-    {
-      "texto": "PRÓPRIO.",
-      "inicio": 46.54,
-      "fim": 46.99
-    },
-    {
-      "texto": "AS NOVENTA",
-      "inicio": 47.74,
-      "fim": 48.07
+      "texto": "PRÓPRIO. AS",
+      "inicio": 42.62,
+      "fim": 44.07
     },
     {
       "texto": "E SETE",
-      "inicio": 48.33,
-      "fim": 48.51
-    },
-    {
-      "texto": "INSCRIÇÕES",
-      "inicio": 49.03,
-      "fim": 49.52
+      "inicio": 44.07,
+      "fim": 44.85
     },
     {
       "texto": "NO IDIOMA",
-      "inicio": 49.88,
-      "fim": 50.21
+      "inicio": 44.85,
+      "fim": 45.8
     },
     {
-      "texto": "TARTESSIANO",
-      "inicio": 50.78,
-      "fim": 51.52
+      "texto": "PERTENCEM A",
+      "inicio": 46.04,
+      "fim": 47.48
     },
     {
-      "texto": "PERTENCEM",
-      "inicio": 52.01,
-      "fim": 52.41
-    },
-    {
-      "texto": "A UMA",
-      "inicio": 52.6,
-      "fim": 52.83
-    },
-    {
-      "texto": "LÍNGUA",
-      "inicio": 53.11,
-      "fim": 53.47
-    },
-    {
-      "texto": "NÃO CLASSIFICADA",
-      "inicio": 53.86,
-      "fim": 54.49
+      "texto": "LÍNGUA NÃO",
+      "inicio": 47.48,
+      "fim": 48.8
     },
     {
       "texto": "POR FALTA",
-      "inicio": 54.78,
-      "fim": 55.07
+      "inicio": 48.8,
+      "fim": 49.98
     },
     {
-      "texto": "DE DADOS,",
-      "inicio": 55.43,
-      "fim": 55.82
+      "texto": "DADOS, DESTACANDO",
+      "inicio": 49.98,
+      "fim": 52.22
     },
     {
-      "texto": "DESTACANDO",
-      "inicio": 56.45,
-      "fim": 56.97
+      "texto": "CIVILIZAÇÃO COMO",
+      "inicio": 52.22,
+      "fim": 54.32
     },
     {
-      "texto": "ESSA CIVILIZAÇÃO",
-      "inicio": 57.37,
-      "fim": 58.05
+      "texto": "PRIMEIRA ENTIDADE",
+      "inicio": 54.32,
+      "fim": 56.56
     },
     {
-      "texto": "COMO A",
-      "inicio": 58.33,
-      "fim": 58.55
-    },
-    {
-      "texto": "PRIMEIRA",
-      "inicio": 58.84,
-      "fim": 59.22
-    },
-    {
-      "texto": "ENTIDADE",
-      "inicio": 59.6,
-      "fim": 60.05
-    },
-    {
-      "texto": "DO SUDOESTE",
-      "inicio": 60.38,
-      "fim": 60.77
-    },
-    {
-      "texto": "IBÉRICO",
-      "inicio": 61.26,
-      "fim": 61.64
-    },
-    {
-      "texto": "RECONHECIDA",
-      "inicio": 62.13,
-      "fim": 62.73
+      "texto": "SUDOESTE IBÉRICO",
+      "inicio": 56.56,
+      "fim": 58.66
     },
     {
       "texto": "COMO REINO.",
-      "inicio": 63.09,
-      "fim": 63.53
+      "inicio": 58.66,
+      "fim": 60.11
     },
     {
-      "texto": "O PASSADO",
-      "inicio": 65.04,
-      "fim": 65.55
-    },
-    {
-      "texto": "GUARDA VOZES",
-      "inicio": 66.01,
-      "fim": 66.45
+      "texto": "PASSADO GUARDA",
+      "inicio": 60.11,
+      "fim": 61.18
     },
     {
       "texto": "QUE RESISTEM",
-      "inicio": 66.86,
-      "fim": 67.43
+      "inicio": 61.95,
+      "fim": 63.52
     },
     {
-      "texto": "AO TEMPO",
-      "inicio": 67.8,
-      "fim": 68.32
+      "texto": "TEMPO ATRAVÉS",
+      "inicio": 63.52,
+      "fim": 64.6
     },
     {
-      "texto": "ATRAVÉS DE",
-      "inicio": 68.84,
-      "fim": 69.19
+      "texto": "PEDRAS ESCULPIDAS.",
+      "inicio": 65.23,
+      "fim": 67.6
     },
     {
-      "texto": "PEDRAS",
-      "inicio": 69.57,
+      "texto": "SUA OPINIÃO",
+      "inicio": 67.6,
+      "fim": 67.72
+    },
+    {
+      "texto": "COMENTÁRIOS E",
+      "inicio": 69.05,
       "fim": 69.69
     },
     {
-      "texto": "ESCULPIDAS.",
-      "inicio": 70.43,
-      "fim": 71.02
+      "texto": "O CANAL",
+      "inicio": 70.76,
+      "fim": 71.68
     },
     {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 71.69,
-      "fim": 72.19
+      "texto": "DESVENDAR NOVOS",
+      "inicio": 71.68,
+      "fim": 73.65
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 72.64,
-      "fim": 73.18
-    },
-    {
-      "texto": "E SIGA O CANAL",
-      "inicio": 73.61,
-      "fim": 74.02
-    },
-    {
-      "texto": "PARA DESVENDAR",
-      "inicio": 74.34,
-      "fim": 74.77
+      "texto": "CONOSCO.",
+      "inicio": 73.65,
+      "fim": 74.7
     }
   ],
   "cenas": {
@@ -515,11 +305,11 @@
         "rotulo": "mysterious unknown language"
       },
       {
-        "url": "https://pixabay.com/get/g1eef1c3c8968d3775202d403780536f164d6f4572da56a844b5817fefd0bd47912c3afdbf4731bd5ed0e85e34e4762e0f2f2d7f565eeb7f74b9c4682988ca73a_1280.jpg",
-        "termo_busca": "microscopic structure science",
-        "rotulo": "microscopic structure science",
-        "inicio_seg": 55.58,
-        "fim_seg": 60.08
+        "url": "https://pixabay.com/get/g859c6e510108818408f1830bfa82b1e951c88f1fb31947bb609f2efcb9b53f5c54124a9ab3436fb39baffecac29e052effd1c74294d47cddae72874937f72cc5_1280.jpg",
+        "termo_busca": "microscopic structure",
+        "rotulo": "microscopic structure",
+        "inicio_seg": 55.53,
+        "fim_seg": 60.03
       }
     ]
   }

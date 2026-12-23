@@ -1,340 +1,225 @@
 {
-  "quadroEditorial": "O Lado Oculto",
+  "quadroEditorial": "O Futuro Já Começou",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "VOCÊ SABIA",
+      "texto": "ONDE VAI PARAR",
       "inicio": 0.0,
-      "fim": 0.31
+      "fim": 0.29
     },
     {
-      "texto": "QUE EM",
-      "inicio": 0.81,
-      "fim": 1.25
+      "texto": "TODA A INFORMAÇÃO",
+      "inicio": 1.22,
+      "fim": 2.21
     },
     {
-      "texto": "ENTOMOFAGIA?",
-      "inicio": 1.48,
-      "fim": 3.79
+      "texto": "ENGOLIDA POR UM",
+      "inicio": 2.45,
+      "fim": 3.19
     },
     {
-      "texto": "MILHÕES DE",
-      "inicio": 5.71,
-      "fim": 6.13
+      "texto": "BURACO NEGRO?",
+      "inicio": 3.42,
+      "fim": 4.19
     },
     {
-      "texto": "INSETOS",
-      "inicio": 6.45,
-      "fim": 6.88
+      "texto": "NA DÉCADA",
+      "inicio": 5.23,
+      "fim": 5.42
     },
     {
-      "texto": "CAMINHAM",
-      "inicio": 7.37,
-      "fim": 7.78
+      "texto": "DE SETENTA,",
+      "inicio": 6.03,
+      "fim": 6.55
     },
     {
-      "texto": "AO NOSSO REDOR,",
-      "inicio": 8.16,
-      "fim": 8.78
+      "texto": "STEPHEN HAWKING",
+      "inicio": 7.15,
+      "fim": 7.76
     },
     {
-      "texto": "ENQUANTO",
-      "inicio": 9.25,
-      "fim": 9.61
+      "texto": "APLICOU A",
+      "inicio": 8.04,
+      "fim": 8.44
     },
     {
-      "texto": "IGNORAMOS",
-      "inicio": 10.13,
-      "fim": 10.66
+      "texto": "MECÂNICA QUÂNTICA",
+      "inicio": 8.95,
+      "fim": 9.87
     },
     {
-      "texto": "A ENTOMOFAGIA,",
+      "texto": "E DEDUZIU QUE",
+      "inicio": 10.37,
+      "fim": 10.9
+    },
+    {
+      "texto": "ESSAS REGIÕES",
       "inicio": 11.23,
-      "fim": 11.83
+      "fim": 11.66
     },
     {
-      "texto": "O CONSUMO",
-      "inicio": 12.39,
-      "fim": 12.79
+      "texto": "EXTREMAS",
+      "inicio": 12.2,
+      "fim": 12.78
     },
     {
-      "texto": "DE INSETOS",
-      "inicio": 13.11,
-      "fim": 13.5
+      "texto": "EMITEM RADIAÇÃO",
+      "inicio": 13.34,
+      "fim": 13.97
     },
     {
-      "texto": "COMO FONTE ALIMENTAR,",
-      "inicio": 14.16,
-      "fim": 14.73
+      "texto": "TÉRMICA.",
+      "inicio": 14.37,
+      "fim": 14.86
     },
     {
-      "texto": "QUE DESAFIA",
-      "inicio": 15.22,
-      "fim": 15.65
+      "texto": "MAS HÁ UM",
+      "inicio": 15.54,
+      "fim": 16.02
     },
     {
-      "texto": "OS VELHOS HÁBITOS",
-      "inicio": 16.14,
-      "fim": 16.59
+      "texto": "PROBLEMA FUNDAMENTAL",
+      "inicio": 16.63,
+      "fim": 17.3
     },
     {
-      "texto": "OCIDENTAIS.",
-      "inicio": 17.06,
-      "fim": 17.65
+      "texto": "NAS LEIS DA FÍSICA.",
+      "inicio": 17.58,
+      "fim": 18.17
     },
     {
-      "texto": "A ENTOMOFAGIA,",
-      "inicio": 19.9,
-      "fim": 20.84
+      "texto": "ESSA RADIAÇÃO",
+      "inicio": 18.91,
+      "fim": 19.57
     },
     {
-      "texto": "TAMBÉM CHAMADA",
-      "inicio": 21.28,
-      "fim": 21.4
+      "texto": "APAGA QUALQUER",
+      "inicio": 20.0,
+      "fim": 20.52
     },
     {
-      "texto": "DE INSETIVORIA,",
-      "inicio": 22.56,
-      "fim": 23.36
+      "texto": "RASTRO DO ESTADO",
+      "inicio": 21.05,
+      "fim": 21.6
     },
     {
-      "texto": "É O CONSUMO",
-      "inicio": 23.95,
-      "fim": 24.36
+      "texto": "INICIAL DA MATÉRIA",
+      "inicio": 22.11,
+      "fim": 22.8
     },
     {
-      "texto": "DE INSETOS",
-      "inicio": 24.71,
-      "fim": 25.04
+      "texto": "CONSUMIDA.",
+      "inicio": 23.23,
+      "fim": 23.75
     },
     {
-      "texto": "COMO FONTE ALIMENTAR.",
-      "inicio": 25.54,
-      "fim": 26.24
+      "texto": "A INFORMAÇÃO",
+      "inicio": 24.3,
+      "fim": 24.87
     },
     {
-      "texto": "ALÉM DISSO,",
-      "inicio": 27.26,
-      "fim": 27.43
+      "texto": "SIMPLESMENTE",
+      "inicio": 25.56,
+      "fim": 26.23
     },
     {
-      "texto": "EXISTE A",
-      "inicio": 28.32,
-      "fim": 28.47
+      "texto": "DESAPARECE,",
+      "inicio": 26.75,
+      "fim": 27.12
     },
     {
-      "texto": "ANTROPOENTOMOFAGIA,",
-      "inicio": 30.56,
-      "fim": 31.06
+      "texto": "VIOLANDO UMA",
+      "inicio": 27.89,
+      "fim": 28.32
     },
     {
-      "texto": "TAMBÉM CHAMADA",
-      "inicio": 31.75,
-      "fim": 32.17
+      "texto": "REGRA BÁSICA",
+      "inicio": 28.79,
+      "fim": 29.21
     },
     {
-      "texto": "DE ANTROPOINSETIVORIA,",
-      "inicio": 33.72,
-      "fim": 34.62
+      "texto": "DO UNIVERSO.",
+      "inicio": 29.53,
+      "fim": 30.01
     },
     {
-      "texto": "QUE É O CONSUMO",
-      "inicio": 35.19,
-      "fim": 35.61
+      "texto": "PERDER DADOS",
+      "inicio": 30.7,
+      "fim": 31.18
     },
     {
-      "texto": "DIRETO DE INSETOS",
-      "inicio": 36.17,
-      "fim": 36.87
+      "texto": "FUNDAMENTAIS",
+      "inicio": 31.86,
+      "fim": 32.32
     },
     {
-      "texto": "OU DE SEUS PRODUTOS",
-      "inicio": 37.47,
-      "fim": 38.07
+      "texto": "QUEBRARIA A",
+      "inicio": 32.74,
+      "fim": 33.15
     },
     {
-      "texto": "POR HUMANOS.",
-      "inicio": 38.45,
-      "fim": 38.99
+      "texto": "PRÓPRIA ESTRUTURA",
+      "inicio": 33.64,
+      "fim": 34.18
     },
     {
-      "texto": "ESSA PRÁTICA",
-      "inicio": 41.52,
-      "fim": 42.13
+      "texto": "DA MECÂNICA QUÂNTICA.",
+      "inicio": 34.58,
+      "fim": 35.32
     },
     {
-      "texto": "ENVOLVE O CONSUMO",
-      "inicio": 42.66,
-      "fim": 43.15
+      "texto": "O QUE VOCÊ ACHA",
+      "inicio": 35.88,
+      "fim": 36.33
     },
     {
-      "texto": "DE INSETOS",
-      "inicio": 43.51,
-      "fim": 43.86
+      "texto": "QUE EXISTE DO",
+      "inicio": 36.68,
+      "fim": 37.07
     },
     {
-      "texto": "COMO FONTE ALIMENTAR",
-      "inicio": 44.38,
-      "fim": 45.05
+      "texto": "OUTRO LADO",
+      "inicio": 37.49,
+      "fim": 37.9
     },
     {
-      "texto": "E ABRANGE A",
-      "inicio": 45.69,
-      "fim": 45.9
+      "texto": "DESSA CONTRADIÇÃO?",
+      "inicio": 38.38,
+      "fim": 39.06
     },
     {
-      "texto": "ANTROPOENTOMOFAGIA,",
-      "inicio": 48.11,
-      "fim": 48.74
+      "texto": "COMENTE SUA TEORIA",
+      "inicio": 39.77,
+      "fim": 40.54
     },
     {
-      "texto": "QUE CONSISTE",
-      "inicio": 49.33,
-      "fim": 49.69
-    },
-    {
-      "texto": "NO CONSUMO",
-      "inicio": 50.04,
-      "fim": 50.41
-    },
-    {
-      "texto": "DIRETO DE INSETOS",
-      "inicio": 50.96,
-      "fim": 51.64
-    },
-    {
-      "texto": "OU DE SEUS PRODUTOS",
-      "inicio": 52.19,
-      "fim": 52.83
-    },
-    {
-      "texto": "POR HUMANOS.",
-      "inicio": 53.21,
-      "fim": 53.69
-    },
-    {
-      "texto": "O CONSUMO",
-      "inicio": 56.46,
-      "fim": 56.88
-    },
-    {
-      "texto": "DE INSETOS",
-      "inicio": 57.24,
-      "fim": 57.57
-    },
-    {
-      "texto": "COMO FONTE ALIMENTAR",
-      "inicio": 58.11,
-      "fim": 58.82
-    },
-    {
-      "texto": "E O CONSUMO",
-      "inicio": 59.4,
-      "fim": 59.78
-    },
-    {
-      "texto": "DIRETO DE INSETOS",
-      "inicio": 60.31,
-      "fim": 60.98
-    },
-    {
-      "texto": "OU DE SEUS PRODUTOS",
-      "inicio": 61.43,
-      "fim": 62.05
-    },
-    {
-      "texto": "POR HUMANOS,",
-      "inicio": 62.48,
-      "fim": 62.96
-    },
-    {
-      "texto": "DEFINEM",
-      "inicio": 63.63,
-      "fim": 64.08
-    },
-    {
-      "texto": "A ENTOMOFAGIA",
-      "inicio": 64.55,
-      "fim": 65.03
-    },
-    {
-      "texto": "E A ANTROPO",
-      "inicio": 65.73,
-      "fim": 66.08
-    },
-    {
-      "texto": "ENTOMOFAGIA.",
-      "inicio": 66.7,
-      "fim": 67.24
-    },
-    {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 67.92,
-      "fim": 68.32
-    },
-    {
-      "texto": "NOS COMENTÁRIOS,",
-      "inicio": 68.73,
-      "fim": 69.23
-    },
-    {
-      "texto": "E SIGA O",
-      "inicio": 69.8,
-      "fim": 70.19
-    },
-    {
-      "texto": "CURIOBOT",
-      "inicio": 70.52,
-      "fim": 71.05
-    },
-    {
-      "texto": "PARA EXPLORAR",
-      "inicio": 71.4,
-      "fim": 71.79
-    },
-    {
-      "texto": "O MUNDO ALÉM",
-      "inicio": 72.15,
-      "fim": 72.56
-    },
-    {
-      "texto": "DO ÓBVIO.",
-      "inicio": 72.84,
-      "fim": 73.23
-    },
-    {
-      "texto": "INCRÍVEL,",
-      "inicio": 73.9,
-      "fim": 74.34
-    },
-    {
-      "texto": "NÃO É?",
-      "inicio": 74.55,
-      "fim": 74.88
+      "texto": "E SIGA O CURIOBOT.",
+      "inicio": 41.04,
+      "fim": 41.77
     }
   ],
   "cenas": {
     "background_clips": [
       {
-        "arquivo": "output\\temp_media\\background_02.mp4",
+        "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "O Lado Oculto",
-        "url": "https://pixabay.com/get/g9e88f1622eba576c13760736ef1998f621e1d9e7e84b4cdd76622e65b10361e82abf293bcb2619bd2345a9cee391027cb75183cd26e93b38405393ff30f115a0_1280.jpg",
-        "rotulo": "O Lado Oculto"
+        "termo": "Paradoxo da informação em buracos negros",
+        "url": "https://pixabay.com/get/g740a6d9ab95b3e942bc462b4dd7b927f4ab01c9319c71e0d517bef4ece87c82457cb3f87afdddb77842aa4eb82b44607bae0ad9f4c0d7fe6e20e104b6c65d880_1280.jpg",
+        "rotulo": "Paradoxo da informação em buracos negros"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/ge4378627756f844bff1fa0020337e3f8b6212f78e8314f09a069de5297b5d12770f993a4ebb845ca5c8f82b26c91718ee71cd1003530b4194228da2451caeb57_1280.jpg",
-        "rotulo": "abstract dark background"
+        "termo": "O Futuro Já Começou",
+        "url": "https://pixabay.com/get/g319b78c56348bda9914789869636a707cf19135ed031fa51539b41d1093ecf10918862cefba4b9c84b48468bfdcb2575f62f60541881f2d3a263ce291bb455bb_1280.jpg",
+        "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
-        "termo": "ancient history",
-        "url": "https://pixabay.com/get/g83a17e83e1e1fb68894bb32ddd44a59b45383445a3bb03e2e5290b2f973ff51755ebefded8c73155d016322949a329b7930a6a3afde8a446148eee5830746a26_1280.jpg",
-        "rotulo": "ancient history"
+        "termo": "abstract dark background",
+        "url": "https://pixabay.com/get/g47952435bfe7fbcea0dbc547706d44f0f60de279838dba45c9ca2f3953ffb01cb009f64726ca63732e21a2ca059188b33e93cf6f5f72d08ea5fe3298e941c4da_1280.jpg",
+        "rotulo": "abstract dark background"
       }
     ],
     "overlays": [
@@ -345,46 +230,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "curious question mark",
-        "trecho_narracao": "VOCÊ SABIA",
-        "url": "https://pixabay.com/get/g0dab10f4a8258561bdbda8e8962a094fbfc2d8880d9be7a4c05f345abb3bb8d68d1170bdd6242bf9172a0d0ff32377adf0e34173a1895c74c94780a37cff309a_1280.jpg",
-        "rotulo": "curious question mark"
+        "termo": "black hole abyss",
+        "trecho_narracao": "ONDE VAI PARAR",
+        "url": "https://pixabay.com/get/g296e44cf945828eece9219c246a8286352f429bb5de2ad2fdbc6c6dc8da58e11e73eed2efd58bc8a46e11cd3adb77f2ac4f1cafd3aae8bb0c283488e763449ba_1280.jpg",
+        "rotulo": "black hole abyss"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 24.69,
-        "fim_seg": 27.69,
-        "movimento_camera": "pan_direita",
-        "termo": "ants crawling ground",
-        "trecho_narracao": "DE INSETOS",
-        "url": "https://pixabay.com/get/g84ed178f10f616bf185e0b3ac77f03a9139b918e7ec62550cd1f69e6565684dc3ef02bd772d72fc3f14a5750c8e95ed957a8ec1a20cced051f3fe3a870299fbc_1280.jpg",
-        "rotulo": "ants crawling ground"
+        "inicio_seg": 15.13,
+        "fim_seg": 18.13,
+        "movimento_camera": "pan_esquerda",
+        "termo": "cosmic warning",
+        "trecho_narracao": "MAS HÁ UM PROBLEMA",
+        "url": "https://pixabay.com/get/g4fcf34c0d8c9276812feeec9c3a1244ecbd202777f1c8e2b26aa5b65a4ea12378fe48b159b44ec4dba75102db5ca776dc97c4f2759f54818a0f471a8b5788e94_1280.jpg",
+        "rotulo": "cosmic warning"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 51.05,
-        "fim_seg": 54.05,
-        "movimento_camera": "pan_direita",
-        "termo": "honey and larvae",
-        "trecho_narracao": "DIRETO DE INSETOS",
-        "url": "https://pixabay.com/get/g9c0be72c1402da800fa75812eba4d6224b00a0edef331e79e6060cc5306d7bca4312dcc9c1c1d37108bd87a80d28f3b53fd3b3b13a522ff73ebc6a6ef90a794b_1280.jpg",
-        "rotulo": "honey and larvae"
+        "inicio_seg": 29.17,
+        "fim_seg": 32.17,
+        "movimento_camera": "zoom_in",
+        "termo": "broken universe",
+        "trecho_narracao": "DO UNIVERSO.",
+        "url": "https://pixabay.com/get/gf2c8c2bb3320b231971016c341b61cd1386680cbb0b874ea2440ae78c930e4611e247021163a7c3517bda264648a63d1d4714a7aa0cc9baa27ce80957596ffee_1280.jpg",
+        "rotulo": "broken universe"
       },
       {
         "numero": 4,
         "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 74.52,
-        "fim_seg": 75.01,
+        "inicio_seg": 40.83,
+        "fim_seg": 42.45,
         "movimento_camera": "zoom_in",
-        "termo": "curious question mark",
-        "trecho_narracao": "NÃO É?",
-        "url": "https://pixabay.com/get/g7899fb2cb0da1b973d0a1b620296c4d42180c355ce1862867cadad1e472678da129543fd8326d8cb39ac5d3247f637cd62dc735800f65aa8ca3db5abb26a5960_1280.jpg",
-        "rotulo": "curious question mark"
+        "termo": "black hole abyss",
+        "trecho_narracao": "E SIGA O CURIOBOT.",
+        "url": "https://pixabay.com/get/gc24ad6d436b8e0a766577684802b8dfb62be729a1130dee13abd1d90ef17712f80134274b15f9cf4e6e1def216c511fa353079b8bf65049973a75d60b0a3ed0b_1280.jpg",
+        "rotulo": "black hole abyss"
       }
     ]
   }

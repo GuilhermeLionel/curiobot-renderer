@@ -1,296 +1,241 @@
 {
-  "quadroEditorial": "O Futuro Já Começou",
+  "quadroEditorial": "Isso Realmente Aconteceu?",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "ONDE VAI",
+      "texto": "EM TRÊS",
       "inicio": 0.0,
-      "fim": 0.29
+      "fim": 0.25
     },
     {
-      "texto": "PARAR TODA",
-      "inicio": 0.78,
-      "fim": 1.49
+      "texto": "DE NOVEMBRO",
+      "inicio": 0.87,
+      "fim": 1.41
     },
     {
-      "texto": "A INFORMAÇÃO",
-      "inicio": 1.49,
-      "fim": 2.23
+      "texto": "DE MIL",
+      "inicio": 1.64,
+      "fim": 2.06
     },
     {
-      "texto": "ENGOLIDA POR",
-      "inicio": 2.53,
-      "fim": 3.02
+      "texto": "NOVECENTOS E",
+      "inicio": 2.06,
+      "fim": 2.66
     },
     {
-      "texto": "UM BURACO",
-      "inicio": 3.02,
-      "fim": 3.5
+      "texto": "CINQUENTA E SETE,",
+      "inicio": 2.66,
+      "fim": 3.49
     },
     {
-      "texto": "NEGRO?",
-      "inicio": 3.5,
-      "fim": 3.97
+      "texto": "UMA PEQUENA",
+      "inicio": 4.15,
+      "fim": 4.27
     },
     {
-      "texto": "NA DÉCADA",
-      "inicio": 5.07,
-      "fim": 5.42
+      "texto": "PASSAGEIRA",
+      "inicio": 5.16,
+      "fim": 5.77
     },
     {
-      "texto": "DE SETENTA,",
-      "inicio": 5.48,
-      "fim": 6.14
+      "texto": "ORBITAVA",
+      "inicio": 6.28,
+      "fim": 6.79
     },
     {
-      "texto": "STEPHEN HAWKING",
-      "inicio": 6.71,
-      "fim": 7.03
+      "texto": "A TERRA",
+      "inicio": 7.03,
+      "fim": 7.51
     },
     {
-      "texto": "APLICOU A",
-      "inicio": 7.38,
-      "fim": 7.85
+      "texto": "SEM QUALQUER",
+      "inicio": 7.75,
+      "fim": 8.09
     },
     {
-      "texto": "MECÂNICA",
-      "inicio": 7.85,
-      "fim": 8.36
+      "texto": "PLANO DE RETORNO.",
+      "inicio": 8.29,
+      "fim": 9.18
     },
     {
-      "texto": "QUÂNTICA",
-      "inicio": 8.79,
-      "fim": 9.48
+      "texto": "RETIRADA",
+      "inicio": 11.24,
+      "fim": 11.84
     },
     {
-      "texto": "E DEDUZIU",
-      "inicio": 9.78,
-      "fim": 10.15
+      "texto": "DIRETAMENTE",
+      "inicio": 12.34,
+      "fim": 12.93
     },
     {
-      "texto": "QUE ESSAS",
-      "inicio": 10.36,
-      "fim": 10.74
+      "texto": "DAS RUAS DE MOSCOU,",
+      "inicio": 13.02,
+      "fim": 13.83
     },
     {
-      "texto": "REGIÕES",
-      "inicio": 10.74,
-      "fim": 11.17
+      "texto": "AQUELA CADELA",
+      "inicio": 14.4,
+      "fim": 14.89
     },
     {
-      "texto": "EXTREMAS",
-      "inicio": 11.67,
-      "fim": 12.36
-    },
-    {
-      "texto": "EMITEM",
-      "inicio": 12.64,
-      "fim": 13.07
-    },
-    {
-      "texto": "RADIACÃO",
-      "inicio": 13.34,
-      "fim": 13.89
-    },
-    {
-      "texto": "TÉRMICA.",
-      "inicio": 13.89,
-      "fim": 14.48
-    },
-    {
-      "texto": "MAS HÁ",
-      "inicio": 15.2,
-      "fim": 15.53
-    },
-    {
-      "texto": "UM PROBLEMA",
-      "inicio": 15.53,
+      "texto": "SEM RAÇA DEFINIDA,",
+      "inicio": 15.01,
       "fim": 16.04
     },
     {
-      "texto": "FUNDAMENTAL",
-      "inicio": 16.64,
-      "fim": 17.28
+      "texto": "FOI ESCOLHIDA",
+      "inicio": 16.32,
+      "fim": 16.74
     },
     {
-      "texto": "NAS LEIS",
-      "inicio": 17.28,
-      "fim": 17.59
+      "texto": "PARA A MISSÃO HISTÓRICA",
+      "inicio": 17.21,
+      "fim": 17.97
     },
     {
-      "texto": "DA FÍSICA.",
-      "inicio": 17.59,
-      "fim": 18.18
+      "texto": "DA NAVE SOVIÉTICA",
+      "inicio": 18.53,
+      "fim": 19.12
     },
     {
-      "texto": "ESSA",
-      "inicio": 18.67,
-      "fim": 18.9
+      "texto": "SPUTNIK DOIS.",
+      "inicio": 19.54,
+      "fim": 20.32
     },
     {
-      "texto": "RADIAÇÃO",
-      "inicio": 19.34,
-      "fim": 20.0
-    },
-    {
-      "texto": "APAGA",
-      "inicio": 20.34,
-      "fim": 20.68
-    },
-    {
-      "texto": "QUALQUER",
-      "inicio": 20.68,
-      "fim": 21.06
-    },
-    {
-      "texto": "RASTRO",
-      "inicio": 21.31,
-      "fim": 21.66
-    },
-    {
-      "texto": "DO ESTADO",
-      "inicio": 21.66,
-      "fim": 22.05
-    },
-    {
-      "texto": "INICIAL",
-      "inicio": 22.43,
-      "fim": 22.85
-    },
-    {
-      "texto": "DA MATÉRIA",
+      "texto": "COMO A TECNOLOGIA",
       "inicio": 22.85,
-      "fim": 23.24
+      "fim": 23.52
     },
     {
-      "texto": "CONSUMIDA.",
-      "inicio": 23.24,
-      "fim": 23.83
+      "texto": "DE REENTRADA",
+      "inicio": 23.96,
+      "fim": 24.5
     },
     {
-      "texto": "A INFORMAÇÃO",
-      "inicio": 24.33,
-      "fim": 25.11
+      "texto": "ATMOSFÉRICA",
+      "inicio": 25.05,
+      "fim": 25.55
     },
     {
-      "texto": "SIMPLESMENTE",
-      "inicio": 25.69,
-      "fim": 26.34
+      "texto": "AINDA NÃO EXISTIA,",
+      "inicio": 26.12,
+      "fim": 26.69
     },
     {
-      "texto": "DESAPARECE,",
-      "inicio": 26.34,
-      "fim": 27.06
+      "texto": "A SOBREVIVÊNCIA DELA",
+      "inicio": 27.36,
+      "fim": 28.1
     },
     {
-      "texto": "VIOLANDO",
-      "inicio": 27.57,
-      "fim": 28.17
+      "texto": "NUNCA ESTEVE",
+      "inicio": 28.45,
+      "fim": 28.81
     },
     {
-      "texto": "UMA REGRA",
-      "inicio": 28.17,
-      "fim": 28.54
+      "texto": "NOS PLANOS",
+      "inicio": 29.14,
+      "fim": 29.44
     },
     {
-      "texto": "BÁSICA",
-      "inicio": 28.92,
-      "fim": 29.36
+      "texto": "DO PROGRAMA ESPACIAL.",
+      "inicio": 29.84,
+      "fim": 30.66
     },
     {
-      "texto": "DO UNIVERSO.",
-      "inicio": 29.36,
-      "fim": 29.99
+      "texto": "O CALOR",
+      "inicio": 32.19,
+      "fim": 32.56
     },
     {
-      "texto": "PERDER",
-      "inicio": 30.52,
-      "fim": 30.94
+      "texto": "ACUMULADO",
+      "inicio": 33.01,
+      "fim": 33.46
     },
     {
-      "texto": "DADOS",
-      "inicio": 30.94,
-      "fim": 31.34
+      "texto": "NA CABINE,",
+      "inicio": 33.73,
+      "fim": 34.11
     },
     {
-      "texto": "FUNDAMENTAIS",
-      "inicio": 31.68,
-      "fim": 32.49
+      "texto": "ENCERROU",
+      "inicio": 34.59,
+      "fim": 35.04
     },
     {
-      "texto": "QUEBRARIA",
-      "inicio": 32.75,
-      "fim": 33.16
+      "texto": "A JORNADA",
+      "inicio": 35.34,
+      "fim": 35.7
     },
     {
-      "texto": "A PRÓPRIA",
-      "inicio": 33.16,
-      "fim": 33.57
+      "texto": "NA QUARTA VOLTA",
+      "inicio": 36.09,
+      "fim": 36.64
     },
     {
-      "texto": "ESTRUTURA",
-      "inicio": 33.92,
-      "fim": 34.34
-    },
-    {
-      "texto": "DA MECÂNICA",
-      "inicio": 34.34,
-      "fim": 34.8
-    },
-    {
-      "texto": "QUÂNTICA.",
-      "inicio": 34.8,
-      "fim": 35.35
-    },
-    {
-      "texto": "O QUE",
-      "inicio": 35.74,
-      "fim": 35.92
-    },
-    {
-      "texto": "VOCÊ ACHA",
-      "inicio": 35.92,
-      "fim": 36.33
-    },
-    {
-      "texto": "QUE EXISTE",
-      "inicio": 36.61,
-      "fim": 37.04
-    },
-    {
-      "texto": "DO OUTRO",
+      "texto": "AO REDOR DO PLANETA.",
       "inicio": 37.04,
-      "fim": 37.39
+      "fim": 37.78
     },
     {
-      "texto": "LADO",
-      "inicio": 37.7,
-      "fim": 38.02
+      "texto": "O PROGRESSO",
+      "inicio": 39.74,
+      "fim": 40.24
     },
     {
-      "texto": "DESSA CONTRADIÇÃO?",
-      "inicio": 38.02,
-      "fim": 38.93
+      "texto": "CIENTÍFICO",
+      "inicio": 40.76,
+      "fim": 41.29
     },
     {
-      "texto": "COMENTE",
-      "inicio": 39.47,
-      "fim": 39.87
+      "texto": "FREQUENTEMENTE",
+      "inicio": 41.75,
+      "fim": 42.23
     },
     {
-      "texto": "SUA TEORIA",
-      "inicio": 40.24,
-      "fim": 40.84
+      "texto": "COBRA PREÇOS",
+      "inicio": 42.61,
+      "fim": 43.15
     },
     {
-      "texto": "E SIGA",
-      "inicio": 41.14,
-      "fim": 41.49
+      "texto": "IRREVERSÍVEIS",
+      "inicio": 43.44,
+      "fim": 44.16
     },
     {
-      "texto": "O CURIOBOT.",
-      "inicio": 41.49,
-      "fim": 42.15
+      "texto": "QUE MOLDAM O FUTURO.",
+      "inicio": 44.52,
+      "fim": 45.25
+    },
+    {
+      "texto": "DEIXE SUA OPINIÃO",
+      "inicio": 46.13,
+      "fim": 46.57
+    },
+    {
+      "texto": "NOS COMENTÁRIOS",
+      "inicio": 47.0,
+      "fim": 47.47
+    },
+    {
+      "texto": "E ACOMPANHE O CURIOT,",
+      "inicio": 47.79,
+      "fim": 48.46
+    },
+    {
+      "texto": "BOT",
+      "inicio": 48.46,
+      "fim": 48.66
+    },
+    {
+      "texto": "PARA MAIS",
+      "inicio": 48.97,
+      "fim": 49.34
+    },
+    {
+      "texto": "HISTÓRIAS REAIS.",
+      "inicio": 49.78,
+      "fim": 50.32
     }
   ],
   "cenas": {
@@ -298,23 +243,23 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Paradoxo da informação em buracos negros",
-        "url": "https://pixabay.com/get/g740a6d9ab95b3e942bc462b4dd7b927f4ab01c9319c71e0d517bef4ece87c82457cb3f87afdddb77842aa4eb82b44607bae0ad9f4c0d7fe6e20e104b6c65d880_1280.jpg",
-        "rotulo": "Paradoxo da informação em buracos negros"
+        "termo": "abstract dark background",
+        "url": "https://pixabay.com/get/g44f5a154364cb8ebfb3b73e2a3acd3a3fdaf61f978be76cea3e8a3ff1bbc9df1b0477dd311e2d1f1e09b1fdd44f7b1eaaed2fbf64f4ac90240d90f6fa4325e4d_1280.jpg",
+        "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Futuro Já Começou",
-        "url": "https://pixabay.com/get/g319b78c56348bda9914789869636a707cf19135ed031fa51539b41d1093ecf10918862cefba4b9c84b48468bfdcb2575f62f60541881f2d3a263ce291bb455bb_1280.jpg",
-        "rotulo": "O Futuro Já Começou"
+        "termo": "ancient history",
+        "url": "https://pixabay.com/get/g310c7d3c552bbb8ba64d361a6b37b5a0b4a79fa2d077c77960fc7557bad97c2fad49d1597ce0ad021245f7f82590416be269c2f7e439ccd0e50f2835a9083145_1280.jpg",
+        "rotulo": "ancient history"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
-        "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g47952435bfe7fbcea0dbc547706d44f0f60de279838dba45c9ca2f3953ffb01cb009f64726ca63732e21a2ca059188b33e93cf6f5f72d08ea5fe3298e941c4da_1280.jpg",
-        "rotulo": "abstract dark background"
+        "termo": "earth nature",
+        "url": "https://pixabay.com/get/geb5e276fa9f6dc4355f1acb24fc7440378f2dbe1a65567efa53ade2df1c68c3b4fd2673bc13e9f77a05947d5b4798b48fdb3e2622bf67c2d9acc55f01ffb19ee_1280.jpg",
+        "rotulo": "earth nature"
       }
     ],
     "overlays": [
@@ -325,46 +270,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "black hole abyss",
-        "trecho_narracao": "ONDE VAI PARAR",
-        "url": "https://pixabay.com/get/g296e44cf945828eece9219c246a8286352f429bb5de2ad2fdbc6c6dc8da58e11e73eed2efd58bc8a46e11cd3adb77f2ac4f1cafd3aae8bb0c283488e763449ba_1280.jpg",
-        "rotulo": "black hole abyss"
+        "termo": "november calendar date",
+        "trecho_narracao": "EM TRÊS",
+        "url": "https://pixabay.com/get/g6324926f18255fdd9add513c8b4a40c1c1c98d5a712616d31622929a22b4137dd107a96b7772b90660f9a2a73c3b381c45c304072fbbbac970d20437b6c3d052_1280.jpg",
+        "rotulo": "november calendar date"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 15.13,
-        "fim_seg": 18.13,
-        "movimento_camera": "pan_esquerda",
-        "termo": "cosmic warning",
-        "trecho_narracao": "MAS HÁ UM PROBLEMA",
-        "url": "https://pixabay.com/get/g4fcf34c0d8c9276812feeec9c3a1244ecbd202777f1c8e2b26aa5b65a4ea12378fe48b159b44ec4dba75102db5ca776dc97c4f2759f54818a0f471a8b5788e94_1280.jpg",
-        "rotulo": "cosmic warning"
+        "inicio_seg": 15.94,
+        "fim_seg": 18.94,
+        "movimento_camera": "zoom_out",
+        "termo": "mixed breed dog",
+        "trecho_narracao": "DEFINIDA,",
+        "url": "https://pixabay.com/get/g458b7622b18f4ed58b83f185b2f3123cba35b8b352ee4da3cf7f03bb0c888a21818dd1b47b8bf1fbf275f9584c20b95012849c2d4653a8845b3dcbaa3afe3b3e_1280.jpg",
+        "rotulo": "mixed breed dog"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 29.17,
-        "fim_seg": 32.17,
+        "inicio_seg": 33.11,
+        "fim_seg": 36.11,
         "movimento_camera": "zoom_in",
-        "termo": "broken universe",
-        "trecho_narracao": "DO UNIVERSO.",
-        "url": "https://pixabay.com/get/gf2c8c2bb3320b231971016c341b61cd1386680cbb0b874ea2440ae78c930e4611e247021163a7c3517bda264648a63d1d4714a7aa0cc9baa27ce80957596ffee_1280.jpg",
-        "rotulo": "broken universe"
+        "termo": "heat fire flames",
+        "trecho_narracao": "ACUMULADO",
+        "url": "https://pixabay.com/get/g98995866581354c39183cbd0f2921dfefda05de3dbfdb98c74c301c381636717a8bfd2b394d9ee058d89d006cebbc3e2862fde7d330d76fec6e2e32e8b98006b_1280.jpg",
+        "rotulo": "heat fire flames"
       },
       {
         "numero": 4,
         "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 40.83,
-        "fim_seg": 42.45,
+        "inicio_seg": 50.0,
+        "fim_seg": 50.73,
         "movimento_camera": "zoom_in",
-        "termo": "black hole abyss",
-        "trecho_narracao": "E SIGA O CURIOBOT.",
-        "url": "https://pixabay.com/get/gc24ad6d436b8e0a766577684802b8dfb62be729a1130dee13abd1d90ef17712f80134274b15f9cf4e6e1def216c511fa353079b8bf65049973a75d60b0a3ed0b_1280.jpg",
-        "rotulo": "black hole abyss"
+        "termo": "november calendar date",
+        "trecho_narracao": "HISTÓRIAS REAIS.",
+        "url": "https://pixabay.com/get/gbca8d2e3bf64d78c2358438b2d9ff3e078c10170254f03687b782cb28536b172aed90cfde7004045d7c01d9ec9e7dacb9dcb14ce7d4861ab282e0ddc99ee315c_1280.jpg",
+        "rotulo": "november calendar date"
       }
     ]
   }

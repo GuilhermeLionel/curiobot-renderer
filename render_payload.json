@@ -4,233 +4,303 @@
   "legendas": [
     {
       "texto": "VOCÊ SABIA",
-      "inicio": 0.15,
-      "fim": 0.27
+      "inicio": 0.35,
+      "fim": 0.81
     },
     {
-      "texto": "ÖTZI? UM",
-      "inicio": 1.29,
+      "texto": "QUE ÖTZI,",
+      "inicio": 1.05,
       "fim": 2.06
     },
     {
-      "texto": "DE ALPINISTAS",
-      "inicio": 2.2,
+      "texto": "UM CASAL",
+      "inicio": 3.0,
       "fim": 3.17
     },
     {
-      "texto": "EM UMA",
-      "inicio": 3.68,
-      "fim": 4.36
+      "texto": "DE ALPINISTAS",
+      "inicio": 3.75,
+      "fim": 4.2
     },
     {
-      "texto": "CONGELADA NOS",
-      "inicio": 4.36,
-      "fim": 5.84
+      "texto": "TROPEÇOU EM",
+      "inicio": 4.54,
+      "fim": 4.91
     },
     {
-      "texto": "EM MIL",
-      "inicio": 5.84,
-      "fim": 6.52
+      "texto": "UMA SILHUETA",
+      "inicio": 5.38,
+      "fim": 5.92
     },
     {
-      "texto": "E NOVENTA",
-      "inicio": 6.52,
+      "texto": "CONGELADA",
+      "inicio": 6.41,
+      "fim": 6.95
+    },
+    {
+      "texto": "NOS ALPES",
+      "inicio": 7.24,
       "fim": 7.55
     },
     {
-      "texto": "UM. O",
-      "inicio": 7.55,
-      "fim": 8.12
+      "texto": "EM 1991?",
+      "inicio": 7.92,
+      "fim": 9.48
     },
     {
-      "texto": "PARECIA SER",
-      "inicio": 8.12,
-      "fim": 9.37
+      "texto": "O QUE PARECIA",
+      "inicio": 9.78,
+      "fim": 10.38
     },
     {
-      "texto": "MAIS UMA",
-      "inicio": 9.37,
-      "fim": 9.61
+      "texto": "SER APENAS",
+      "inicio": 10.74,
+      "fim": 11.05
     },
     {
-      "texto": "RECENTE DO",
-      "inicio": 10.28,
-      "fim": 11.42
+      "texto": "MAIS UMA VÍTIMA",
+      "inicio": 11.46,
+      "fim": 11.84
+    },
+    {
+      "texto": "RECENTE DO GELO,",
+      "inicio": 12.23,
+      "fim": 12.79
     },
     {
       "texto": "REVELOU SER",
-      "inicio": 11.42,
-      "fim": 12.67
+      "inicio": 13.12,
+      "fim": 13.56
     },
     {
-      "texto": "DESCOBERTA EXTRAORDINÁRIA",
-      "inicio": 12.67,
-      "fim": 15.52
+      "texto": "UMA DESCOBERTA",
+      "inicio": 14.11,
+      "fim": 14.65
     },
     {
-      "texto": "CINCO MIL",
-      "inicio": 15.52,
-      "fim": 16.54
+      "texto": "EXTRAORDINÁRIA",
+      "inicio": 15.36,
+      "fim": 16.04
     },
     {
-      "texto": "ATRÁS. BATIZADO",
-      "inicio": 16.54,
-      "fim": 17.73
+      "texto": "DE 5 MIL ANOS",
+      "inicio": 16.34,
+      "fim": 17.16
     },
     {
-      "texto": "ÖTZI, O",
-      "inicio": 18.25,
-      "fim": 19.04
+      "texto": "ATRÁS.",
+      "inicio": 17.39,
+      "fim": 17.7
     },
     {
-      "texto": "DOS GELOS",
-      "inicio": 19.04,
-      "fim": 19.35
+      "texto": "BATIZADO DE ÖTZI,",
+      "inicio": 18.29,
+      "fim": 19.11
+    },
+    {
+      "texto": "O HOMEM DOS",
+      "inicio": 19.46,
+      "fim": 19.8
+    },
+    {
+      "texto": "GELOS PRESERVOU",
+      "inicio": 20.21,
+      "fim": 20.8
     },
     {
       "texto": "ROUPAS COMPLEXAS",
-      "inicio": 20.07,
-      "fim": 21.89
+      "inicio": 21.36,
+      "fim": 21.95
     },
     {
-      "texto": "COM COURO",
-      "inicio": 21.89,
-      "fim": 22.91
+      "texto": "FEITAS COM",
+      "inicio": 22.25,
+      "fim": 22.57
     },
     {
-      "texto": "OVELHA, CABRA,",
-      "inicio": 22.91,
-      "fim": 23.7
+      "texto": "COURO DE OVELHA,",
+      "inicio": 23.0,
+      "fim": 23.59
     },
     {
-      "texto": "E ATÉ",
-      "inicio": 24.51,
-      "fim": 25.08
+      "texto": "CABRA,",
+      "inicio": 23.95,
+      "fim": 24.32
+    },
+    {
+      "texto": "URSO",
+      "inicio": 24.7,
+      "fim": 25.05
+    },
+    {
+      "texto": "E ATÉ CORDÕES",
+      "inicio": 25.39,
+      "fim": 25.82
     },
     {
       "texto": "DE AUROQUE.",
-      "inicio": 25.08,
-      "fim": 26.33
+      "inicio": 26.18,
+      "fim": 26.68
     },
     {
-      "texto": "DETALHES REVELAM",
-      "inicio": 26.33,
-      "fim": 26.91
+      "texto": "ESTES DETALHES",
+      "inicio": 27.27,
+      "fim": 27.75
     },
     {
-      "texto": "TECNOLOGIA SOFISTICADA",
-      "inicio": 28.15,
-      "fim": 30.65
+      "texto": "REVELAM UMA",
+      "inicio": 28.09,
+      "fim": 28.43
     },
     {
-      "texto": "IDADE DO",
-      "inicio": 30.65,
-      "fim": 31.56
+      "texto": "TECNOLOGIA",
+      "inicio": 28.89,
+      "fim": 29.36
     },
     {
-      "texto": "NA EUROPA",
-      "inicio": 31.56,
-      "fim": 32.44
+      "texto": "SOFISTICADA",
+      "inicio": 29.95,
+      "fim": 30.45
     },
     {
-      "texto": "ESCONDIDA E",
-      "inicio": 32.59,
-      "fim": 33.84
+      "texto": "DA IDADE DO COBRE",
+      "inicio": 30.75,
+      "fim": 31.29
     },
     {
-      "texto": "SOB O",
-      "inicio": 33.84,
-      "fim": 34.41
+      "texto": "NA EUROPA ANTIGA,",
+      "inicio": 31.68,
+      "fim": 32.33
     },
     {
-      "texto": "POR MILÊNIOS",
-      "inicio": 34.41,
-      "fim": 35.77
+      "texto": "ESCONDIDA",
+      "inicio": 32.9,
+      "fim": 33.44
     },
     {
-      "texto": "QUE O",
-      "inicio": 35.77,
+      "texto": "E INTACTA",
+      "inicio": 33.8,
+      "fim": 34.2
+    },
+    {
+      "texto": "SOBRE O GLACIAR",
+      "inicio": 34.56,
+      "fim": 34.98
+    },
+    {
+      "texto": "POR MILÊNIOS,",
+      "inicio": 35.45,
       "fim": 36.0
     },
     {
-      "texto": "PERMITISSE O",
-      "inicio": 36.34,
-      "fim": 37.71
+      "texto": "ATÉ QUE O DEGELO",
+      "inicio": 36.48,
+      "fim": 36.99
     },
     {
-      "texto": "RESGATE CIENTÍFICO.",
-      "inicio": 37.71,
+      "texto": "PERMITISSE",
+      "inicio": 37.49,
+      "fim": 38.02
+    },
+    {
+      "texto": "O SEU RESGATE",
+      "inicio": 38.38,
+      "fim": 38.73
+    },
+    {
+      "texto": "CIENTÍFICO.",
+      "inicio": 39.27,
       "fim": 39.76
     },
     {
-      "texto": "O PASSADO",
-      "inicio": 39.87,
-      "fim": 40.9
+      "texto": "O PASSADO REMOTO",
+      "inicio": 40.38,
+      "fim": 41.13
     },
     {
       "texto": "CONTINUA GUARDADO",
-      "inicio": 40.9,
-      "fim": 42.83
+      "inicio": 41.67,
+      "fim": 42.17
     },
     {
-      "texto": "O GELO,",
-      "inicio": 42.83,
-      "fim": 43.27
+      "texto": "SOBRE O GELO,",
+      "inicio": 42.55,
+      "fim": 42.92
     },
     {
-      "texto": "APENAS O",
-      "inicio": 43.63,
-      "fim": 44.54
+      "texto": "ESPERANDO APENAS",
+      "inicio": 43.52,
+      "fim": 43.99
     },
     {
-      "texto": "CERTO PARA",
-      "inicio": 44.54,
-      "fim": 45.68
+      "texto": "O MOMENTO CERTO",
+      "inicio": 44.42,
+      "fim": 44.9
+    },
+    {
+      "texto": "PARA REESCREVER",
+      "inicio": 45.48,
+      "fim": 46.06
     },
     {
       "texto": "NOSSA PRÓPRIA",
-      "inicio": 45.68,
-      "fim": 47.16
+      "inicio": 46.48,
+      "fim": 46.85
+    },
+    {
+      "texto": "HISTÓRIA.",
+      "inicio": 47.28,
+      "fim": 47.78
     },
     {
       "texto": "CONTE NOS",
-      "inicio": 47.16,
-      "fim": 47.92
+      "inicio": 48.06,
+      "fim": 48.34
+    },
+    {
+      "texto": "COMENTÁRIOS",
+      "inicio": 48.81,
+      "fim": 49.34
     },
     {
       "texto": "QUAL DETALHE",
-      "inicio": 48.18,
-      "fim": 49.55
+      "inicio": 49.7,
+      "fim": 50.05
     },
     {
-      "texto": "DESCOBERTA MAIS",
-      "inicio": 49.55,
-      "fim": 51.25
+      "texto": "DESTA DESCOBERTA",
+      "inicio": 50.53,
+      "fim": 51.05
     },
     {
-      "texto": "A SUA",
-      "inicio": 51.25,
-      "fim": 51.82
+      "texto": "MAIS CHAMOU",
+      "inicio": 51.38,
+      "fim": 51.73
     },
     {
-      "texto": "E SIGA",
-      "inicio": 51.82,
-      "fim": 52.51
+      "texto": "A SUA ATENÇÃO,",
+      "inicio": 52.06,
+      "fim": 52.55
     },
     {
-      "texto": "CANAL PARA",
-      "inicio": 52.51,
-      "fim": 52.69
+      "texto": "E SIGA O CANAL",
+      "inicio": 53.02,
+      "fim": 53.48
     },
     {
-      "texto": "REVELAÇÕES. INCRÍVEL,",
-      "inicio": 53.64,
-      "fim": 55.3
+      "texto": "PARA MAIS",
+      "inicio": 53.8,
+      "fim": 54.05
     },
     {
-      "texto": "É?",
-      "inicio": 56.03,
-      "fim": 56.26
+      "texto": "REVELAÇÕES.",
+      "inicio": 54.52,
+      "fim": 55.16
+    },
+    {
+      "texto": "INCRÍVEL, NÃO É?",
+      "inicio": 55.52,
+      "fim": 56.2
     }
   ],
   "cenas": {

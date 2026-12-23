@@ -1,306 +1,266 @@
 {
-  "quadroEditorial": "isso_realmente_aconteceu",
+  "quadroEditorial": "Isso Realmente Aconteceu?",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "VOCÊ SABIA",
-      "inicio": 0.35,
-      "fim": 0.81
+      "texto": "CINCO COBAIAS",
+      "inicio": 0.15,
+      "fim": 0.27
     },
     {
-      "texto": "QUE ÖTZI,",
-      "inicio": 1.05,
-      "fim": 2.06
+      "texto": "TRANCADAS EM",
+      "inicio": 1.78,
+      "fim": 3.28
     },
     {
-      "texto": "UM CASAL",
-      "inicio": 3.0,
-      "fim": 3.17
+      "texto": "SALA HERMÉTICA,",
+      "inicio": 3.28,
+      "fim": 4.37
     },
     {
-      "texto": "DE ALPINISTAS",
-      "inicio": 3.75,
-      "fim": 4.2
+      "texto": "A UM",
+      "inicio": 5.15,
+      "fim": 5.65
     },
     {
-      "texto": "TROPEÇOU EM",
-      "inicio": 4.54,
-      "fim": 4.91
+      "texto": "INIBIDOR DO",
+      "inicio": 5.65,
+      "fim": 7.03
     },
     {
-      "texto": "UMA SILHUETA",
-      "inicio": 5.38,
-      "fim": 5.92
+      "texto": "EM UM",
+      "inicio": 7.03,
+      "fim": 7.53
     },
     {
-      "texto": "CONGELADA",
-      "inicio": 6.41,
-      "fim": 6.95
+      "texto": "EXPERIMENTO CIENTÍFICO",
+      "inicio": 7.65,
+      "fim": 10.4
     },
     {
-      "texto": "NOS ALPES",
-      "inicio": 7.24,
-      "fim": 7.55
+      "texto": "ERA SOVIÉTICA.",
+      "inicio": 10.4,
+      "fim": 12.15
     },
     {
-      "texto": "EM 1991?",
-      "inicio": 7.92,
-      "fim": 9.48
+      "texto": "NARRATIVA SOMBRIA",
+      "inicio": 12.15,
+      "fim": 14.28
     },
     {
-      "texto": "O QUE PARECIA",
-      "inicio": 9.78,
-      "fim": 10.38
-    },
-    {
-      "texto": "SER APENAS",
-      "inicio": 10.74,
-      "fim": 11.05
-    },
-    {
-      "texto": "MAIS UMA VÍTIMA",
-      "inicio": 11.46,
-      "fim": 11.84
-    },
-    {
-      "texto": "RECENTE DO GELO,",
-      "inicio": 12.23,
-      "fim": 12.79
-    },
-    {
-      "texto": "REVELOU SER",
-      "inicio": 13.12,
-      "fim": 13.56
-    },
-    {
-      "texto": "UMA DESCOBERTA",
-      "inicio": 14.11,
+      "texto": "A BASE",
+      "inicio": 14.28,
       "fim": 14.65
     },
     {
-      "texto": "EXTRAORDINÁRIA",
-      "inicio": 15.36,
-      "fim": 16.04
+      "texto": "UMA LENDA",
+      "inicio": 15.03,
+      "fim": 16.15
     },
     {
-      "texto": "DE 5 MIL ANOS",
-      "inicio": 16.34,
-      "fim": 17.16
+      "texto": "DIFUNDIDA NA",
+      "inicio": 16.15,
+      "fim": 17.65
     },
     {
-      "texto": "ATRÁS.",
-      "inicio": 17.39,
-      "fim": 17.7
+      "texto": "SENDO POSTADA",
+      "inicio": 17.65,
+      "fim": 19.28
     },
     {
-      "texto": "BATIZADO DE ÖTZI,",
-      "inicio": 18.29,
-      "fim": 19.11
+      "texto": "16 DE",
+      "inicio": 19.28,
+      "fim": 19.9
     },
     {
-      "texto": "O HOMEM DOS",
-      "inicio": 19.46,
-      "fim": 19.8
+      "texto": "DE 2010",
+      "inicio": 19.9,
+      "fim": 20.11
     },
     {
-      "texto": "GELOS PRESERVOU",
-      "inicio": 20.21,
-      "fim": 20.8
+      "texto": "UM USUÁRIO",
+      "inicio": 20.78,
+      "fim": 22.03
     },
     {
-      "texto": "ROUPAS COMPLEXAS",
-      "inicio": 21.36,
-      "fim": 21.95
+      "texto": "NA CREEPYPASTA",
+      "inicio": 22.03,
+      "fim": 23.7
     },
     {
-      "texto": "FEITAS COM",
-      "inicio": 22.25,
-      "fim": 22.57
+      "texto": "EMBORA OS",
+      "inicio": 23.78,
+      "fim": 24.9
     },
     {
-      "texto": "COURO DE OVELHA,",
-      "inicio": 23.0,
-      "fim": 23.59
+      "texto": "DE REVISÃO",
+      "inicio": 24.9,
+      "fim": 26.15
     },
     {
-      "texto": "CABRA,",
-      "inicio": 23.95,
-      "fim": 24.32
+      "texto": "POSTAGEM PRÉVIA",
+      "inicio": 26.15,
+      "fim": 26.74
     },
     {
-      "texto": "URSO",
-      "inicio": 24.7,
-      "fim": 25.05
+      "texto": "FÓRUM 4CHAN.",
+      "inicio": 28.03,
+      "fim": 29.53
     },
     {
-      "texto": "E ATÉ CORDÕES",
-      "inicio": 25.39,
-      "fim": 25.82
+      "texto": "ENTANTO, ANÁLISES",
+      "inicio": 29.53,
+      "fim": 31.65
     },
     {
-      "texto": "DE AUROQUE.",
-      "inicio": 26.18,
-      "fim": 26.68
+      "texto": "CONFIRMAM UMA",
+      "inicio": 31.65,
+      "fim": 33.28
     },
     {
-      "texto": "ESTES DETALHES",
-      "inicio": 27.27,
-      "fim": 27.75
+      "texto": "DIFERENTE: A",
+      "inicio": 33.28,
+      "fim": 34.78
     },
     {
-      "texto": "REVELAM UMA",
-      "inicio": 28.09,
-      "fim": 28.43
+      "texto": "TRATA-SE DE",
+      "inicio": 34.78,
+      "fim": 35.13
     },
     {
-      "texto": "TECNOLOGIA",
-      "inicio": 28.89,
-      "fim": 29.36
+      "texto": "CREEPYPASTA QUE",
+      "inicio": 36.15,
+      "fim": 38.03
     },
     {
-      "texto": "SOFISTICADA",
-      "inicio": 29.95,
-      "fim": 30.45
+      "texto": "APOIA FORTEMENTE",
+      "inicio": 38.03,
+      "fim": 40.03
     },
     {
-      "texto": "DA IDADE DO COBRE",
-      "inicio": 30.75,
-      "fim": 31.29
+      "texto": "UMA FALSA",
+      "inicio": 40.03,
+      "fim": 40.15
     },
     {
-      "texto": "NA EUROPA ANTIGA,",
-      "inicio": 31.68,
-      "fim": 32.33
+      "texto": "DE AUTENTICIDADE,",
+      "inicio": 41.15,
+      "fim": 43.28
     },
     {
-      "texto": "ESCONDIDA",
-      "inicio": 32.9,
-      "fim": 33.44
+      "texto": "MÉTODOS SEMELHANTES",
+      "inicio": 43.28,
+      "fim": 45.65
     },
     {
-      "texto": "E INTACTA",
-      "inicio": 33.8,
-      "fim": 34.2
+      "texto": "DA LITERATURA",
+      "inicio": 45.65,
+      "fim": 46.42
     },
     {
-      "texto": "SOBRE O GLACIAR",
-      "inicio": 34.56,
-      "fim": 34.98
-    },
-    {
-      "texto": "POR MILÊNIOS,",
-      "inicio": 35.45,
-      "fim": 36.0
-    },
-    {
-      "texto": "ATÉ QUE O DEGELO",
-      "inicio": 36.48,
-      "fim": 36.99
-    },
-    {
-      "texto": "PERMITISSE",
-      "inicio": 37.49,
-      "fim": 38.02
-    },
-    {
-      "texto": "O SEU RESGATE",
-      "inicio": 38.38,
-      "fim": 38.73
-    },
-    {
-      "texto": "CIENTÍFICO.",
-      "inicio": 39.27,
-      "fim": 39.76
-    },
-    {
-      "texto": "O PASSADO REMOTO",
-      "inicio": 40.38,
-      "fim": 41.13
-    },
-    {
-      "texto": "CONTINUA GUARDADO",
-      "inicio": 41.67,
-      "fim": 42.17
-    },
-    {
-      "texto": "SOBRE O GELO,",
-      "inicio": 42.55,
-      "fim": 42.92
-    },
-    {
-      "texto": "ESPERANDO APENAS",
-      "inicio": 43.52,
-      "fim": 43.99
-    },
-    {
-      "texto": "O MOMENTO CERTO",
-      "inicio": 44.42,
-      "fim": 44.9
-    },
-    {
-      "texto": "PARA REESCREVER",
-      "inicio": 45.48,
-      "fim": 46.06
-    },
-    {
-      "texto": "NOSSA PRÓPRIA",
-      "inicio": 46.48,
-      "fim": 46.85
-    },
-    {
-      "texto": "HISTÓRIA.",
+      "texto": "HORROR CLÁSSICA",
       "inicio": 47.28,
-      "fim": 47.78
+      "fim": 49.15
     },
     {
-      "texto": "CONTE NOS",
-      "inicio": 48.06,
-      "fim": 48.34
+      "texto": "VEZ DE",
+      "inicio": 49.15,
+      "fim": 49.9
     },
     {
-      "texto": "COMENTÁRIOS",
-      "inicio": 48.81,
-      "fim": 49.34
+      "texto": "GOVERNAMENTAIS REAIS.",
+      "inicio": 49.9,
+      "fim": 52.53
     },
     {
-      "texto": "QUAL DETALHE",
-      "inicio": 49.7,
-      "fim": 50.05
+      "texto": "INTERNET TRANSFORMOU",
+      "inicio": 52.53,
+      "fim": 55.03
     },
     {
-      "texto": "DESTA DESCOBERTA",
-      "inicio": 50.53,
-      "fim": 51.05
+      "texto": "MEDO COLETIVO",
+      "inicio": 55.03,
+      "fim": 56.65
     },
     {
-      "texto": "MAIS CHAMOU",
-      "inicio": 51.38,
-      "fim": 51.73
+      "texto": "FOLCLORE MODERNO,",
+      "inicio": 56.65,
+      "fim": 56.77
     },
     {
-      "texto": "A SUA ATENÇÃO,",
-      "inicio": 52.06,
-      "fim": 52.55
+      "texto": "QUE AS",
+      "inicio": 58.78,
+      "fim": 59.53
     },
     {
-      "texto": "E SIGA O CANAL",
-      "inicio": 53.02,
-      "fim": 53.48
+      "texto": "MAIORES FOBIAS",
+      "inicio": 59.53,
+      "fim": 60.82
     },
     {
-      "texto": "PARA MAIS",
-      "inicio": 53.8,
-      "fim": 54.05
+      "texto": "A IMAGINAÇÃO.",
+      "inicio": 61.28,
+      "fim": 62.9
     },
     {
-      "texto": "REVELAÇÕES.",
-      "inicio": 54.52,
-      "fim": 55.16
+      "texto": "QUE A",
+      "inicio": 62.9,
+      "fim": 63.53
     },
     {
-      "texto": "INCRÍVEL, NÃO É?",
-      "inicio": 55.52,
-      "fim": 56.2
+      "texto": "MENTE É",
+      "inicio": 63.53,
+      "fim": 64.41
+    },
+    {
+      "texto": "DE CRIAR",
+      "inicio": 64.41,
+      "fim": 65.08
+    },
+    {
+      "texto": "LÊ UMA",
+      "inicio": 65.41,
+      "fim": 66.16
+    },
+    {
+      "texto": "QUE PARECE",
+      "inicio": 66.16,
+      "fim": 67.41
+    },
+    {
+      "texto": "DEIXE SUA",
+      "inicio": 67.41,
+      "fim": 68.53
+    },
+    {
+      "texto": "NOS COMENTÁRIOS",
+      "inicio": 68.53,
+      "fim": 69.43
+    },
+    {
+      "texto": "SIGA O",
+      "inicio": 70.41,
+      "fim": 71.16
+    },
+    {
+      "texto": "PARA EXPLORAR",
+      "inicio": 71.16,
+      "fim": 71.55
+    },
+    {
+      "texto": "LIMITES ENTRE",
+      "inicio": 72.78,
+      "fim": 74.41
+    },
+    {
+      "texto": "MITO E",
+      "inicio": 74.41,
+      "fim": 75.16
+    },
+    {
+      "texto": "FATO.",
+      "inicio": 75.16,
+      "fim": 75.78
     }
   ],
   "cenas": {
@@ -308,23 +268,23 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/gd19509a09d4053c0ec253c0d1ffbaeea1c5576f46da4f83c649a7311377d729aec29e1b7e20f4c3a117ed2be4a1ff6bc5c1e0a124055d13ac62e2aaaa07de976_1280.jpg",
-        "rotulo": "abstract dark background"
+        "termo": "Experimento russo do sono",
+        "url": "https://pixabay.com/get/g9ba134cae2bc30e56b5d9be31bd99ceb49d924a89794a1d7c5db5bea8d4e1c5ef4a865574c1903463956f78c4d8f69cf454adddc66c202fe332e5d6dc49d9cc2_1280.jpg",
+        "rotulo": "Experimento russo do sono"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "ancient history",
-        "url": "https://pixabay.com/get/gb744d2c890b1b8f3056d6afb8699d1bed941907275e9645acac247649a1d0c1d5b066cf2904428d35d7dd4ce8599d71513a0305912bb20a52cce9b8f7e42a97f_1280.jpg",
-        "rotulo": "ancient history"
+        "termo": "abstract dark background",
+        "url": "https://pixabay.com/get/g311886d83f2eb6afb1f6f4749cead65f0c7e14e42263217ea3be1fb4e5b9d4b7db4205f6dfd84ac43d7d73654de8881e891adcee4f80e4796877015197aa6b84_1280.jpg",
+        "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
-        "termo": "earth nature",
-        "url": "https://pixabay.com/get/g67e28086f51e6a49b6c314c437ac1a14ddf5fc578b2d451ad03282c7bbc4dc4c67774515948248e7da37cabd5496a64e1be4a50e6a46cb254d4ad18e24298bd7_1280.jpg",
-        "rotulo": "earth nature"
+        "termo": "ancient history",
+        "url": "https://pixabay.com/get/gc9708a23b2f4085741856c2aecf4d8476058285458f3e84429f183cb8760fe5bf7c162eae0343ae6cdb6b9072b16b107e907c2fe9205609343384db2f197447a_1280.jpg",
+        "rotulo": "ancient history"
       }
     ],
     "overlays": [
@@ -335,46 +295,58 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "iceman mummy face",
-        "trecho_narracao": "VOCÊ SABIA QUE",
-        "url": "https://pixabay.com/get/gb58bb09679456e5e9b60129a28afcf362bdd3bf7470797d22f8a6f8a805d6f80dfe13f6eb08063b6585414819ae8d2ef6d4a8a9a84d59f8b1076169b5b917058_1280.jpg",
-        "rotulo": "iceman mummy face"
+        "termo": "human test subjects",
+        "trecho_narracao": "CINCO COBAIAS",
+        "url": "https://pixabay.com/get/g29407b1821a92a595f71788a6128c2fc2df9ac0d9b8f5db14f922bc5e330b9e9ee3bcb5eaaf748a777f4f365200541146e823d9bb5b93ffac7daec426a746660_1280.jpg",
+        "rotulo": "human test subjects"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 21.87,
-        "fim_seg": 24.87,
-        "movimento_camera": "pan_esquerda",
-        "termo": "ancient leather clothing",
-        "trecho_narracao": "FEITAS COM COURO",
-        "url": "https://pixabay.com/get/g6681e9df5f08d2a1155804b48f22dc73c64f714078b5a135be8c630be935cdbf645b517bd281b0e3ac5fc69e9393191706ef2f2136906232be6c91bd82599e44_1280.jpg",
-        "rotulo": "ancient leather clothing"
+        "inicio_seg": 18.66,
+        "fim_seg": 21.66,
+        "movimento_camera": "pan_direita",
+        "termo": "internet creepypasta",
+        "trecho_narracao": "LENDA URBANA",
+        "url": "https://pixabay.com/get/g0b7e400ac9b19ebd033bb292a91c837f4e3fc624f08bdabf384ccfd24142cf274954d96e8969df4aa1c432696bf4982d730c7460466c554ed23ec37df07b34e2_1280.jpg",
+        "rotulo": "internet creepypasta"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 37.33,
-        "fim_seg": 40.33,
-        "movimento_camera": "zoom_in",
-        "termo": "melting glacier ice",
-        "trecho_narracao": "PERMITISSE O SEU RESGATE",
-        "url": "https://pixabay.com/get/gb507a6dc9c06a6a1d94be0df6d7ed79b251d5c725e67a6b9980bcedb76101a009c83343f606a4a0666bc1bcc6ff4effa503bddf93f17c4345253a6935670bff7_1280.jpg",
-        "rotulo": "melting glacier ice"
+        "inicio_seg": 36.78,
+        "fim_seg": 39.78,
+        "movimento_camera": "pan_direita",
+        "termo": "truth revealed",
+        "trecho_narracao": "ANÁLISES",
+        "url": "https://pixabay.com/get/g8799828bfb72b5cb5c451207e386f68f3b71ee65c74d1ef6302339b5a962d7d075a0af86067b5bed8c4efbeb11fce981699932903fa848e85d2d26b366f07ca8_1280.jpg",
+        "rotulo": "truth revealed"
       },
       {
         "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
+        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 55.43,
-        "fim_seg": 56.41,
+        "inicio_seg": 56.28,
+        "fim_seg": 59.28,
         "movimento_camera": "zoom_in",
-        "termo": "iceman mummy face",
-        "trecho_narracao": "NÃO É?",
-        "url": "https://pixabay.com/get/g928c40f0b7489c8bcf429a16dca8864fd0611cca14113ccdf9c9fe82f5e793105221185cc0c5e4eed05f81bf962ab78ac188a91c382a16a4e83884a03ba99d7b_1280.jpg",
-        "rotulo": "iceman mummy face"
+        "termo": "classified files",
+        "trecho_narracao": "GOVERNAMENTAIS",
+        "url": "https://pixabay.com/get/ga0cec1065bc977707b30229fb482f957fdc8ecfb8dc855a59f702dfc64f8d515f434afd787f770b252acbc77d2d05cdb78635034a9c9cab56b1f06cb515e8246_1280.jpg",
+        "rotulo": "classified files"
+      },
+      {
+        "numero": 5,
+        "arquivo": "output\\temp_media\\overlay_05_2.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 75.14,
+        "fim_seg": 75.93,
+        "movimento_camera": "zoom_in",
+        "termo": "human test subjects",
+        "trecho_narracao": "E SIGA O CURIOBOT",
+        "url": "https://pixabay.com/get/g0df748be34908cf98be0a9d221a6f46d27e586b4db3795c43e42596a89334dac1512eeb7b4495a0ef012ac49ed583e0c884c0f3e03c0ed23045db79ea0a20f0e_1280.jpg",
+        "rotulo": "human test subjects"
       }
     ]
   }

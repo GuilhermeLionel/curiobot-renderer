@@ -4,263 +4,428 @@
   "legendas": [
     {
       "texto": "CINCO COBAIAS",
-      "inicio": 0.15,
+      "inicio": 0.0,
       "fim": 0.27
     },
     {
-      "texto": "TRANCADAS EM",
-      "inicio": 1.78,
-      "fim": 3.28
+      "texto": "HUMANAS",
+      "inicio": 0.85,
+      "fim": 1.5
     },
     {
-      "texto": "SALA HERMÉTICA,",
-      "inicio": 3.28,
+      "texto": "TRANCADAS EM",
+      "inicio": 1.5,
+      "fim": 2.15
+    },
+    {
+      "texto": "UMA SALA",
+      "inicio": 2.15,
+      "fim": 2.77
+    },
+    {
+      "texto": "HERMÉTICA,",
+      "inicio": 2.77,
+      "fim": 3.74
+    },
+    {
+      "texto": "EXPOSTAS",
+      "inicio": 4.2,
       "fim": 4.37
     },
     {
-      "texto": "A UM",
-      "inicio": 5.15,
-      "fim": 5.65
+      "texto": "A UM ESTIMULANTE",
+      "inicio": 4.8,
+      "fim": 5.76
     },
     {
-      "texto": "INIBIDOR DO",
-      "inicio": 5.65,
-      "fim": 7.03
+      "texto": "INIBIDOR DO SONO,",
+      "inicio": 5.76,
+      "fim": 6.79
     },
     {
-      "texto": "EM UM",
-      "inicio": 7.03,
+      "texto": "EM UM SUPOSTO",
+      "inicio": 7.38,
       "fim": 7.53
     },
     {
-      "texto": "EXPERIMENTO CIENTÍFICO",
-      "inicio": 7.65,
-      "fim": 10.4
+      "texto": "EXPERIMENTO",
+      "inicio": 8.02,
+      "fim": 8.67
     },
     {
-      "texto": "ERA SOVIÉTICA.",
-      "inicio": 10.4,
-      "fim": 12.15
+      "texto": "CIENTÍFICO",
+      "inicio": 8.67,
+      "fim": 9.28
     },
     {
-      "texto": "NARRATIVA SOMBRIA",
-      "inicio": 12.15,
-      "fim": 14.28
+      "texto": "DA ERA",
+      "inicio": 9.28,
+      "fim": 9.62
     },
     {
-      "texto": "A BASE",
-      "inicio": 14.28,
+      "texto": "SOVIÉTICA.",
+      "inicio": 9.62,
+      "fim": 10.46
+    },
+    {
+      "texto": "ESSA NARRATIVA",
+      "inicio": 14.47,
       "fim": 14.65
     },
     {
-      "texto": "UMA LENDA",
-      "inicio": 15.03,
-      "fim": 16.15
+      "texto": "SOMBRIA",
+      "inicio": 15.06,
+      "fim": 15.82
     },
     {
-      "texto": "DIFUNDIDA NA",
-      "inicio": 16.15,
+      "texto": "TORNOU-SE",
+      "inicio": 15.82,
+      "fim": 16.2
+    },
+    {
+      "texto": "A BASE",
+      "inicio": 16.2,
+      "fim": 16.71
+    },
+    {
+      "texto": "DE UMA LENDA",
+      "inicio": 16.71,
+      "fim": 17.13
+    },
+    {
+      "texto": "URBANA",
+      "inicio": 17.13,
       "fim": 17.65
     },
     {
-      "texto": "SENDO POSTADA",
+      "texto": "DIFUNDIDA",
       "inicio": 17.65,
-      "fim": 19.28
+      "fim": 18.23
     },
     {
-      "texto": "16 DE",
-      "inicio": 19.28,
-      "fim": 19.9
+      "texto": "NA INTERNET,",
+      "inicio": 18.23,
+      "fim": 19.06
     },
     {
-      "texto": "DE 2010",
-      "inicio": 19.9,
+      "texto": "SENDO POSTADA",
+      "inicio": 19.74,
       "fim": 20.11
     },
     {
-      "texto": "UM USUÁRIO",
-      "inicio": 20.78,
-      "fim": 22.03
+      "texto": "EM 16 DE",
+      "inicio": 20.35,
+      "fim": 20.84
     },
     {
-      "texto": "NA CREEPYPASTA",
-      "inicio": 22.03,
+      "texto": "AGOSTO",
+      "inicio": 20.84,
+      "fim": 21.37
+    },
+    {
+      "texto": "DE 2010,",
+      "inicio": 21.37,
+      "fim": 22.75
+    },
+    {
+      "texto": "POR UM USUÁRIO",
+      "inicio": 23.36,
       "fim": 23.7
     },
     {
-      "texto": "EMBORA OS",
-      "inicio": 23.78,
-      "fim": 24.9
+      "texto": "ANÔNIMO",
+      "inicio": 23.85,
+      "fim": 24.38
+    },
+    {
+      "texto": "NA CREEPYPASTA",
+      "inicio": 24.38,
+      "fim": 25.1
+    },
+    {
+      "texto": "WIKI,",
+      "inicio": 25.1,
+      "fim": 26.04
+    },
+    {
+      "texto": "EMBORA OS REGISTROS",
+      "inicio": 26.7,
+      "fim": 26.82
     },
     {
       "texto": "DE REVISÃO",
-      "inicio": 24.9,
-      "fim": 26.15
+      "inicio": 27.35,
+      "fim": 28.09
+    },
+    {
+      "texto": "INDIQUEM",
+      "inicio": 28.09,
+      "fim": 28.53
     },
     {
       "texto": "POSTAGEM PRÉVIA",
-      "inicio": 26.15,
-      "fim": 26.74
+      "inicio": 28.53,
+      "fim": 29.47
     },
     {
-      "texto": "FÓRUM 4CHAN.",
-      "inicio": 28.03,
-      "fim": 29.53
+      "texto": "NO FÓRUM",
+      "inicio": 29.47,
+      "fim": 29.83
     },
     {
-      "texto": "ENTANTO, ANÁLISES",
-      "inicio": 29.53,
-      "fim": 31.65
+      "texto": "4CHAN.",
+      "inicio": 29.83,
+      "fim": 30.65
     },
     {
-      "texto": "CONFIRMAM UMA",
-      "inicio": 31.65,
-      "fim": 33.28
+      "texto": "NO ENTANTO,",
+      "inicio": 35.34,
+      "fim": 35.88
     },
     {
-      "texto": "DIFERENTE: A",
-      "inicio": 33.28,
-      "fim": 34.78
+      "texto": "ANÁLISES",
+      "inicio": 36.31,
+      "fim": 36.78
+    },
+    {
+      "texto": "DETALHADAS",
+      "inicio": 36.78,
+      "fim": 37.52
+    },
+    {
+      "texto": "CONFIRMAM",
+      "inicio": 37.52,
+      "fim": 38.01
+    },
+    {
+      "texto": "UMA REALIDADE",
+      "inicio": 38.01,
+      "fim": 38.64
+    },
+    {
+      "texto": "DIFERENTE.",
+      "inicio": 38.64,
+      "fim": 39.54
+    },
+    {
+      "texto": "A HISTÓRIA",
+      "inicio": 39.95,
+      "fim": 40.14
     },
     {
       "texto": "TRATA-SE DE",
-      "inicio": 34.78,
-      "fim": 35.13
+      "inicio": 40.54,
+      "fim": 40.85
     },
     {
-      "texto": "CREEPYPASTA QUE",
-      "inicio": 36.15,
-      "fim": 38.03
+      "texto": "UMA CREEPYPASTA",
+      "inicio": 40.85,
+      "fim": 41.74
     },
     {
-      "texto": "APOIA FORTEMENTE",
-      "inicio": 38.03,
-      "fim": 40.03
+      "texto": "QUE SE APOIA",
+      "inicio": 41.74,
+      "fim": 42.27
     },
     {
-      "texto": "UMA FALSA",
-      "inicio": 40.03,
-      "fim": 40.15
+      "texto": "FORTEMENTE",
+      "inicio": 42.27,
+      "fim": 42.99
+    },
+    {
+      "texto": "EM UMA FALSA",
+      "inicio": 42.99,
+      "fim": 43.6
+    },
+    {
+      "texto": "SENSAÇÃO",
+      "inicio": 43.6,
+      "fim": 44.13
     },
     {
       "texto": "DE AUTENTICIDADE,",
-      "inicio": 41.15,
-      "fim": 43.28
+      "inicio": 44.13,
+      "fim": 45.45
     },
     {
-      "texto": "MÉTODOS SEMELHANTES",
-      "inicio": 43.28,
-      "fim": 45.65
-    },
-    {
-      "texto": "DA LITERATURA",
-      "inicio": 45.65,
+      "texto": "UTILIZANDO",
+      "inicio": 45.89,
       "fim": 46.42
     },
     {
-      "texto": "HORROR CLÁSSICA",
-      "inicio": 47.28,
-      "fim": 49.15
+      "texto": "MÉTODOS",
+      "inicio": 46.47,
+      "fim": 46.9
     },
     {
-      "texto": "VEZ DE",
-      "inicio": 49.15,
-      "fim": 49.9
+      "texto": "SEMELHANTES",
+      "inicio": 46.9,
+      "fim": 47.78
     },
     {
-      "texto": "GOVERNAMENTAIS REAIS.",
-      "inicio": 49.9,
-      "fim": 52.53
+      "texto": "AOS DA LITERATURA",
+      "inicio": 47.78,
+      "fim": 48.6
     },
     {
-      "texto": "INTERNET TRANSFORMOU",
-      "inicio": 52.53,
-      "fim": 55.03
+      "texto": "DE HORROR",
+      "inicio": 48.6,
+      "fim": 49.03
     },
     {
-      "texto": "MEDO COLETIVO",
-      "inicio": 55.03,
-      "fim": 56.65
+      "texto": "CLÁSSICA,",
+      "inicio": 49.03,
+      "fim": 49.91
     },
     {
-      "texto": "FOLCLORE MODERNO,",
-      "inicio": 56.65,
-      "fim": 56.77
+      "texto": "EM VEZ DE",
+      "inicio": 50.11,
+      "fim": 50.59
     },
     {
-      "texto": "QUE AS",
-      "inicio": 58.78,
-      "fim": 59.53
+      "texto": "RELATÓRIOS",
+      "inicio": 50.59,
+      "fim": 51.17
     },
     {
-      "texto": "MAIORES FOBIAS",
-      "inicio": 59.53,
-      "fim": 60.82
+      "texto": "GOVERNAMENTAIS",
+      "inicio": 51.17,
+      "fim": 52.01
+    },
+    {
+      "texto": "REAIS.",
+      "inicio": 52.01,
+      "fim": 52.61
+    },
+    {
+      "texto": "A INTERNET",
+      "inicio": 56.96,
+      "fim": 57.51
+    },
+    {
+      "texto": "TRANSFORMOU",
+      "inicio": 57.51,
+      "fim": 58.11
+    },
+    {
+      "texto": "O MEDO",
+      "inicio": 58.11,
+      "fim": 58.55
+    },
+    {
+      "texto": "COLETIVO",
+      "inicio": 58.55,
+      "fim": 59.18
+    },
+    {
+      "texto": "EM FOLCLORE",
+      "inicio": 59.18,
+      "fim": 59.68
+    },
+    {
+      "texto": "MODERNO,",
+      "inicio": 59.68,
+      "fim": 60.42
+    },
+    {
+      "texto": "PROVANDO",
+      "inicio": 60.84,
+      "fim": 61.35
+    },
+    {
+      "texto": "QUE AS NOSSAS",
+      "inicio": 61.35,
+      "fim": 61.71
+    },
+    {
+      "texto": "MAIORES",
+      "inicio": 61.71,
+      "fim": 62.15
+    },
+    {
+      "texto": "FOBIAS",
+      "inicio": 62.15,
+      "fim": 62.92
+    },
+    {
+      "texto": "HABITAM",
+      "inicio": 62.92,
+      "fim": 63.45
     },
     {
       "texto": "A IMAGINAÇÃO.",
-      "inicio": 61.28,
-      "fim": 62.9
+      "inicio": 63.45,
+      "fim": 64.38
     },
     {
-      "texto": "QUE A",
-      "inicio": 62.9,
-      "fim": 63.53
-    },
-    {
-      "texto": "MENTE É",
-      "inicio": 63.53,
-      "fim": 64.41
-    },
-    {
-      "texto": "DE CRIAR",
-      "inicio": 64.41,
+      "texto": "O QUE A SUA MENTE",
+      "inicio": 64.91,
       "fim": 65.08
     },
     {
-      "texto": "LÊ UMA",
-      "inicio": 65.41,
-      "fim": 66.16
+      "texto": "É CAPAZ",
+      "inicio": 65.5,
+      "fim": 65.8
     },
     {
-      "texto": "QUE PARECE",
-      "inicio": 66.16,
-      "fim": 67.41
+      "texto": "DE CRIAR",
+      "inicio": 65.8,
+      "fim": 66.24
     },
     {
-      "texto": "DEIXE SUA",
-      "inicio": 67.41,
-      "fim": 68.53
+      "texto": "QUANDO LÊ",
+      "inicio": 66.24,
+      "fim": 66.57
+    },
+    {
+      "texto": "UMA HISTÓRIA",
+      "inicio": 66.57,
+      "fim": 67.01
+    },
+    {
+      "texto": "QUE PARECE REAL?",
+      "inicio": 67.01,
+      "fim": 67.87
+    },
+    {
+      "texto": "DEIXE SUA OPINIÃO",
+      "inicio": 68.61,
+      "fim": 69.23
     },
     {
       "texto": "NOS COMENTÁRIOS",
-      "inicio": 68.53,
+      "inicio": 69.23,
       "fim": 69.43
     },
     {
-      "texto": "SIGA O",
-      "inicio": 70.41,
-      "fim": 71.16
+      "texto": "E SIGA",
+      "inicio": 70.52,
+      "fim": 70.81
+    },
+    {
+      "texto": "O CURIOBOT",
+      "inicio": 70.81,
+      "fim": 71.49
     },
     {
       "texto": "PARA EXPLORAR",
-      "inicio": 71.16,
-      "fim": 71.55
+      "inicio": 71.49,
+      "fim": 71.61
     },
     {
-      "texto": "LIMITES ENTRE",
-      "inicio": 72.78,
-      "fim": 74.41
+      "texto": "OS LIMITES",
+      "inicio": 72.03,
+      "fim": 72.53
     },
     {
-      "texto": "MITO E",
-      "inicio": 74.41,
-      "fim": 75.16
+      "texto": "ENTRE O MITO",
+      "inicio": 72.53,
+      "fim": 73.12
     },
     {
-      "texto": "FATO.",
-      "inicio": 75.16,
-      "fim": 75.78
+      "texto": "E O FATO.",
+      "inicio": 73.12,
+      "fim": 73.68
     }
   ],
   "cenas": {
@@ -269,21 +434,21 @@
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
         "termo": "Experimento russo do sono",
-        "url": "https://pixabay.com/get/g9ba134cae2bc30e56b5d9be31bd99ceb49d924a89794a1d7c5db5bea8d4e1c5ef4a865574c1903463956f78c4d8f69cf454adddc66c202fe332e5d6dc49d9cc2_1280.jpg",
+        "url": "https://pixabay.com/get/g4448e3264bb5abcf4c23b2894901deaacfc19f9388570d3b0a88247085db379362e2ca8378e672b19c157dea9e6f80bb69890ba15d82250ecfec597f2285673d_1280.jpg",
         "rotulo": "Experimento russo do sono"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g311886d83f2eb6afb1f6f4749cead65f0c7e14e42263217ea3be1fb4e5b9d4b7db4205f6dfd84ac43d7d73654de8881e891adcee4f80e4796877015197aa6b84_1280.jpg",
+        "url": "https://pixabay.com/get/gd4a2e54a74f2dbf6b25040fcc6a968d2cb4beb4e2003d1e2d4c47e1e1124c44d96f818fae57e22da081b2c5588bc757ee0282fb064158c1e26f4252fd936321d_1280.jpg",
         "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "ancient history",
-        "url": "https://pixabay.com/get/gc9708a23b2f4085741856c2aecf4d8476058285458f3e84429f183cb8760fe5bf7c162eae0343ae6cdb6b9072b16b107e907c2fe9205609343384db2f197447a_1280.jpg",
+        "url": "https://pixabay.com/get/g37224980408406929aa60d1a944873ef387764004b4d6b2799fc1f58920b9f7d9b956544f1795211b5a49edd9af1d449679f3ecb19ccee9160f00e0398695ab0_1280.jpg",
         "rotulo": "ancient history"
       }
     ],
@@ -297,7 +462,7 @@
         "movimento_camera": "zoom_in",
         "termo": "human test subjects",
         "trecho_narracao": "CINCO COBAIAS",
-        "url": "https://pixabay.com/get/g29407b1821a92a595f71788a6128c2fc2df9ac0d9b8f5db14f922bc5e330b9e9ee3bcb5eaaf748a777f4f365200541146e823d9bb5b93ffac7daec426a746660_1280.jpg",
+        "url": "https://pixabay.com/get/g9cd8ebabb4e927dc693938f662528d6a0613a07ae4d6a67fa7715cd4a2b9227320cc8d38a69e4be4e5dccfb11d7b93a57a8bb7b70f0d8b9ee8e31265c9693206_1280.jpg",
         "rotulo": "human test subjects"
       },
       {
@@ -309,7 +474,7 @@
         "movimento_camera": "pan_direita",
         "termo": "internet creepypasta",
         "trecho_narracao": "LENDA URBANA",
-        "url": "https://pixabay.com/get/g0b7e400ac9b19ebd033bb292a91c837f4e3fc624f08bdabf384ccfd24142cf274954d96e8969df4aa1c432696bf4982d730c7460466c554ed23ec37df07b34e2_1280.jpg",
+        "url": "https://pixabay.com/get/g0141dc11b5f51ae9f17baf9b3b40158464268bb6b7fe33c17620cb437f65b785a43b9f34b077a1848058b87b4eacb1c18f3ac8302529e3a220a37602614dcbf2_1280.jpg",
         "rotulo": "internet creepypasta"
       },
       {
@@ -321,7 +486,7 @@
         "movimento_camera": "pan_direita",
         "termo": "truth revealed",
         "trecho_narracao": "ANÁLISES",
-        "url": "https://pixabay.com/get/g8799828bfb72b5cb5c451207e386f68f3b71ee65c74d1ef6302339b5a962d7d075a0af86067b5bed8c4efbeb11fce981699932903fa848e85d2d26b366f07ca8_1280.jpg",
+        "url": "https://pixabay.com/get/g74f2e0d55914543072c80d87dc49bb20cb954ea53199cb2c2200f48e2c72ac3a4f1639066423468f197f939bba7b151bced62ac69f005d3f3dd89c29a8c06988_1280.jpg",
         "rotulo": "truth revealed"
       },
       {
@@ -333,7 +498,7 @@
         "movimento_camera": "zoom_in",
         "termo": "classified files",
         "trecho_narracao": "GOVERNAMENTAIS",
-        "url": "https://pixabay.com/get/ga0cec1065bc977707b30229fb482f957fdc8ecfb8dc855a59f702dfc64f8d515f434afd787f770b252acbc77d2d05cdb78635034a9c9cab56b1f06cb515e8246_1280.jpg",
+        "url": "https://pixabay.com/get/ga2a9c7caadb87a8942602cabf9434b6aed0fee1e7e13e1b6fa8bd62959e63a7f16b0d10a92a1faadc7f9312d36c0cc2d8880845717c42f18b9247146315fb914_1280.jpg",
         "rotulo": "classified files"
       },
       {
@@ -345,7 +510,7 @@
         "movimento_camera": "zoom_in",
         "termo": "human test subjects",
         "trecho_narracao": "E SIGA O CURIOBOT",
-        "url": "https://pixabay.com/get/g0df748be34908cf98be0a9d221a6f46d27e586b4db3795c43e42596a89334dac1512eeb7b4495a0ef012ac49ed583e0c884c0f3e03c0ed23045db79ea0a20f0e_1280.jpg",
+        "url": "https://pixabay.com/get/g5f70be1ed5674ab3c9f1f63bceca09fe3778a817f73cd0b2baf8547fb3e8504875abc79d756261be6697931912c5d6a9d785158209f593c2fd9df6c3186dd63b_1280.jpg",
         "rotulo": "human test subjects"
       }
     ]

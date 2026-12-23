@@ -3,379 +3,279 @@
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "E SE A",
-      "inicio": 0.1,
-      "fim": 0.26
+      "texto": "E SE",
+      "inicio": 0.15,
+      "fim": 0.27
     },
     {
       "texto": "FÍSICA FUNDAMENTAL",
-      "inicio": 0.94,
-      "fim": 2.12
+      "inicio": 0.61,
+      "fim": 2.47
     },
     {
-      "texto": "ESTIVESSE",
-      "inicio": 2.45,
-      "fim": 2.57
-    },
-    {
-      "texto": "PRÉSTES A ENTRAR",
-      "inicio": 3.25,
-      "fim": 3.99
+      "texto": "PRESTES A",
+      "inicio": 2.67,
+      "fim": 3.71
     },
     {
       "texto": "EM COLAPSO",
-      "inicio": 4.41,
-      "fim": 4.96
+      "inicio": 3.71,
+      "fim": 4.85
     },
     {
-      "texto": "DEFINITIVO",
-      "inicio": 5.48,
-      "fim": 6.08
-    },
-    {
-      "texto": "POR CAUSA DE",
-      "inicio": 6.36,
-      "fim": 6.72
+      "texto": "POR CAUSA",
+      "inicio": 4.85,
+      "fim": 5.89
     },
     {
       "texto": "UMA ÚNICA",
-      "inicio": 7.02,
-      "fim": 7.37
+      "inicio": 5.89,
+      "fim": 6.08
     },
     {
-      "texto": "INFORMAÇÃO PERDIDA?",
-      "inicio": 7.91,
-      "fim": 8.54
-    },
-    {
-      "texto": "NA DÉCADA",
-      "inicio": 9.47,
-      "fim": 9.8
+      "texto": "PERDIDA? NA",
+      "inicio": 6.92,
+      "fim": 8.18
     },
     {
       "texto": "DE SETENTA,",
-      "inicio": 10.14,
-      "fim": 10.6
+      "inicio": 8.18,
+      "fim": 9.27
     },
     {
-      "texto": "STEPHEN HAWKING",
-      "inicio": 11.02,
-      "fim": 11.49
+      "texto": "HAWKING APLICOU",
+      "inicio": 9.44,
+      "fim": 10.8
     },
     {
-      "texto": "APLICOU A",
-      "inicio": 11.83,
-      "fim": 12.16
+      "texto": "ABORDAGEM SEMICLÁSSICA",
+      "inicio": 11.16,
+      "fim": 13.69
     },
     {
-      "texto": "ABORDAGEM",
-      "inicio": 12.49,
-      "fim": 12.9
+      "texto": "TEORIA QUÂNTICA",
+      "inicio": 13.69,
+      "fim": 15.41
     },
     {
-      "texto": "SEMICLÁSSICA",
-      "inicio": 13.43,
-      "fim": 14.0
-    },
-    {
-      "texto": "DA TEORIA",
-      "inicio": 14.28,
-      "fim": 14.65
-    },
-    {
-      "texto": "QUÂNTICA DE",
-      "inicio": 15.02,
-      "fim": 15.35
-    },
-    {
-      "texto": "CAMPOS,",
-      "inicio": 15.75,
-      "fim": 15.87
-    },
-    {
-      "texto": "NO ESPAÇO TEMPO",
-      "inicio": 16.48,
-      "fim": 17.03
+      "texto": "CAMPOS NO",
+      "inicio": 15.41,
+      "fim": 15.85
     },
     {
       "texto": "CURVO A",
-      "inicio": 17.33,
-      "fim": 17.58
+      "inicio": 16.44,
+      "fim": 17.24
     },
     {
-      "texto": "ESSE SISTEMAS",
-      "inicio": 18.06,
-      "fim": 18.73
-    },
-    {
-      "texto": "E DESCOBRIU",
-      "inicio": 19.34,
-      "fim": 19.82
+      "texto": "SISTEMAS E",
+      "inicio": 17.24,
+      "fim": 18.39
     },
     {
       "texto": "QUE UM",
-      "inicio": 20.03,
-      "fim": 20.21
+      "inicio": 18.39,
+      "fim": 18.8
     },
     {
-      "texto": "BURACO NEGRO",
-      "inicio": 20.61,
-      "fim": 20.95
-    },
-    {
-      "texto": "ISOLADO",
-      "inicio": 21.36,
-      "fim": 21.68
-    },
-    {
-      "texto": "EMITIRIA",
-      "inicio": 22.1,
-      "fim": 22.45
+      "texto": "NEGRO ISOLADO",
+      "inicio": 19.08,
+      "fim": 20.57
     },
     {
       "texto": "UMA FORMA",
-      "inicio": 22.75,
-      "fim": 23.01
+      "inicio": 20.57,
+      "fim": 21.36
     },
     {
-      "texto": "DE RADIAÇÃO.",
-      "inicio": 23.4,
-      "fim": 23.94
+      "texto": "RADIAÇÃO. ELE",
+      "inicio": 21.6,
+      "fim": 23.09
     },
     {
-      "texto": "ELE TAMBÉM",
-      "inicio": 24.63,
-      "fim": 24.96
+      "texto": "ARGUMENTOU QUE",
+      "inicio": 23.09,
+      "fim": 24.18
     },
     {
-      "texto": "ARGUMENTOU",
-      "inicio": 25.43,
-      "fim": 25.85
+      "texto": "FORMA DETALHADA",
+      "inicio": 24.7,
+      "fim": 26.42
     },
     {
-      "texto": "QUE A FORMA",
-      "inicio": 26.13,
-      "fim": 26.4
+      "texto": "RADIAÇÃO SERIA",
+      "inicio": 26.42,
+      "fim": 27.49
     },
     {
-      "texto": "DETALHADA",
-      "inicio": 26.85,
-      "fim": 27.28
+      "texto": "DO ESTADO",
+      "inicio": 28.02,
+      "fim": 29.06
     },
     {
-      "texto": "DA RADIAÇÃO",
-      "inicio": 27.69,
-      "fim": 28.18
-    },
-    {
-      "texto": "SERIA INDEPENDENTE",
-      "inicio": 28.69,
-      "fim": 29.35
-    },
-    {
-      "texto": "DO ESTADO INICIAL",
-      "inicio": 29.83,
-      "fim": 30.29
-    },
-    {
-      "texto": "DO BURACO NEGRO,",
-      "inicio": 30.68,
-      "fim": 30.86
+      "texto": "DO BURACO",
+      "inicio": 29.06,
+      "fim": 30.09
     },
     {
       "texto": "DEPENDENDO APENAS",
-      "inicio": 31.69,
-      "fim": 32.11
+      "inicio": 30.09,
+      "fim": 30.86
     },
     {
-      "texto": "DE SUA MASSA,",
-      "inicio": 32.55,
+      "texto": "SUA MASSA,",
+      "inicio": 32.04,
       "fim": 32.92
     },
     {
-      "texto": "CARGA ELÉTRICA",
-      "inicio": 33.51,
+      "texto": "ELÉTRICA E",
+      "inicio": 33.19,
       "fim": 34.01
     },
     {
-      "texto": "E MOMENTO ANGULAR.",
-      "inicio": 34.45,
-      "fim": 35.16
+      "texto": "ANGULAR. ISSO",
+      "inicio": 34.33,
+      "fim": 35.82
     },
     {
-      "texto": "ISSO GERA",
-      "inicio": 36.1,
-      "fim": 36.43
+      "texto": "UM CONFLITO",
+      "inicio": 35.82,
+      "fim": 35.94
     },
     {
-      "texto": "UM CONFLITO DIRETO",
-      "inicio": 36.87,
-      "fim": 37.49
+      "texto": "ENTRE A",
+      "inicio": 37.09,
+      "fim": 37.89
     },
     {
-      "texto": "ENTRE A RELATIVIDADE",
-      "inicio": 37.9,
-      "fim": 38.45
-    },
-    {
-      "texto": "GERAL E A",
-      "inicio": 38.79,
-      "fim": 39.11
+      "texto": "GERAL E",
+      "inicio": 37.89,
+      "fim": 38.69
     },
     {
       "texto": "MECÂNICA QUÂNTICA,",
-      "inicio": 39.69,
-      "fim": 40.23
+      "inicio": 38.69,
+      "fim": 39.38
     },
     {
-      "texto": "CRIANDO UM",
-      "inicio": 40.91,
+      "texto": "UM PROBLEMA",
+      "inicio": 40.76,
       "fim": 41.14
     },
     {
-      "texto": "PROBLEMA NÃO",
-      "inicio": 41.56,
-      "fim": 41.97
-    },
-    {
-      "texto": "RESOLVIDO NA FÍSICA.",
-      "inicio": 42.44,
-      "fim": 43.12
+      "texto": "RESOLVIDO NA",
+      "inicio": 42.02,
+      "fim": 43.4
     },
     {
       "texto": "A RELATIVIDADE",
-      "inicio": 43.99,
+      "inicio": 43.4,
       "fim": 44.41
     },
     {
-      "texto": "GERAL PREVÊ",
-      "inicio": 44.82,
-      "fim": 45.28
+      "texto": "PREVÊ A",
+      "inicio": 45.0,
+      "fim": 45.8
     },
     {
-      "texto": "A EXISTÊNCIA",
-      "inicio": 45.69,
-      "fim": 46.16
-    },
-    {
-      "texto": "DE BURACOS NEGROS",
-      "inicio": 46.65,
-      "fim": 47.16
+      "texto": "DE BURACOS",
+      "inicio": 45.8,
+      "fim": 46.95
     },
     {
       "texto": "COMO REGIÕES",
-      "inicio": 47.53,
-      "fim": 47.96
+      "inicio": 46.95,
+      "fim": 48.33
     },
     {
-      "texto": "DO ESPAÇO TEMPO,",
+      "texto": "ESPAÇO-TEMPO DE",
       "inicio": 48.33,
-      "fim": 48.98
+      "fim": 50.05
     },
     {
-      "texto": "DE ONDE NADA,",
-      "inicio": 49.52,
-      "fim": 50.15
+      "texto": "NADA, NEM",
+      "inicio": 50.05,
+      "fim": 51.08
     },
     {
-      "texto": "NEM MESMO A LUZ,",
-      "inicio": 50.64,
-      "fim": 51.27
+      "texto": "A LUZ,",
+      "inicio": 51.08,
+      "fim": 51.77
     },
     {
-      "texto": "PODE ESCAPAR,",
-      "inicio": 51.68,
-      "fim": 52.23
-    },
-    {
-      "texto": "ENQUANTO AS",
-      "inicio": 52.92,
+      "texto": "ESCAPAR, ENQUANTO",
+      "inicio": 51.77,
       "fim": 53.13
     },
     {
       "texto": "LEIS COMBINADAS",
-      "inicio": 53.69,
-      "fim": 54.34
+      "inicio": 53.72,
+      "fim": 55.44
     },
     {
-      "texto": "GERAM ESSE",
-      "inicio": 54.67,
-      "fim": 55.03
+      "texto": "ESSE PROFUNDO",
+      "inicio": 55.44,
+      "fim": 56.93
     },
     {
-      "texto": "PROFUNDO PARADOXO.",
-      "inicio": 55.51,
-      "fim": 56.23
-    },
-    {
-      "texto": "AINDA NÃO SABEMOS",
-      "inicio": 58.21,
-      "fim": 58.82
+      "texto": "AINDA NÃO",
+      "inicio": 56.93,
+      "fim": 57.84
     },
     {
       "texto": "COMO RESOLVER",
-      "inicio": 59.21,
-      "fim": 59.57
+      "inicio": 57.96,
+      "fim": 59.45
     },
     {
-      "texto": "ESSA FALHA",
-      "inicio": 59.88,
-      "fim": 60.19
+      "texto": "FALHA MONUMENTAL",
+      "inicio": 59.45,
+      "fim": 61.29
     },
     {
-      "texto": "MONUMENTAL ENTRE",
-      "inicio": 60.67,
-      "fim": 61.16
+      "texto": "O MUITO",
+      "inicio": 61.29,
+      "fim": 62.09
     },
     {
-      "texto": "O MUITO GRANDE",
-      "inicio": 61.64,
-      "fim": 62.13
+      "texto": "E O",
+      "inicio": 62.09,
+      "fim": 62.44
     },
     {
-      "texto": "E O MUITO PEQUENO.",
-      "inicio": 62.59,
-      "fim": 63.15
+      "texto": "PEQUENO. DEIXE",
+      "inicio": 62.44,
+      "fim": 64.04
     },
     {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 64.21,
+      "texto": "OPINIÃO NOS",
+      "inicio": 64.04,
       "fim": 64.57
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 65.04,
-      "fim": 65.65
+      "texto": "E SIGA",
+      "inicio": 65.3,
+      "fim": 65.99
     },
     {
-      "texto": "E SIGA O",
-      "inicio": 66.01,
-      "fim": 66.27
-    },
-    {
-      "texto": "CURIOBOT",
-      "inicio": 66.7,
-      "fim": 67.24
-    },
-    {
-      "texto": "PARA EXPLORAR",
-      "inicio": 67.72,
-      "fim": 68.13
+      "texto": "CURIOBOT PARA",
+      "inicio": 65.99,
+      "fim": 66.5
     },
     {
       "texto": "OS LIMITES",
-      "inicio": 68.49,
-      "fim": 68.83
+      "inicio": 67.48,
+      "fim": 68.63
     },
     {
-      "texto": "DA CIÊNCIA",
-      "inicio": 69.17,
-      "fim": 69.51
+      "texto": "CIÊNCIA COM",
+      "inicio": 68.63,
+      "fim": 69.89
     },
     {
-      "texto": "COM A GENTE.",
-      "inicio": 69.87,
-      "fim": 70.36
+      "texto": "GENTE.",
+      "inicio": 69.89,
+      "fim": 70.58
     }
   ],
   "cenas": {
@@ -384,21 +284,21 @@
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
         "termo": "Paradoxo da informação em buracos negros",
-        "url": "https://pixabay.com/get/g587649c5ee3ddd4896afbe99e06e47c2db1985ddb5b41cb593e059a4711bf2cedc98bc250d2705dfa7b464982d4191dc5a8f26be0fd1d0bcdab65503a30da707_1280.jpg",
+        "url": "https://pixabay.com/get/g2800170f2458776fd5b4f43c29f4a1520f7d7d71fb8d0adea248e8f4b7efed80ed0f3b9136bbbe73f2bdf0b0baf456a6125f3961fbf2de2c25390103c86f624a_1280.jpg",
         "rotulo": "Paradoxo da informação em buracos negros"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "O Futuro Já Começou",
-        "url": "https://pixabay.com/get/g42813f64f48c3e2d5487d66535b665b5341bdc95f027557edcdac57a59d8570813b79d3fae3e81fc13b26f481116bf2ed0b745c5d63e629f02bb6b4788191261_1280.jpg",
+        "url": "https://pixabay.com/get/g8ae13484772f720e00ae7e1b6b494564e59c75bbac8afd588b127d5f27c3435f68f88d49a74be7f8c4664319b705e854c9d215481514e134750e42f1da65fb1e_1280.jpg",
         "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g2552a2478b0f7225ef7232dd1f5cfbc3386405f868146c62069aac831fb739099c9314941f539bdbbbc59bc3e9ef00a4b6f978017f024f1975a510dad49047c5_1280.jpg",
+        "url": "https://pixabay.com/get/gc4b10a112c3903acdad227836e4333b6c9f39f215b0d406128e0a0dcf4fbc9dca52b9a006e3a97ddb1557e1f85aba5c35f141d6b9a70eb500e8b74618f5c5de2_1280.jpg",
         "rotulo": "abstract dark background"
       }
     ],
@@ -412,7 +312,7 @@
         "movimento_camera": "zoom_in",
         "termo": "physics formulas chalkboard",
         "trecho_narracao": "E SE A",
-        "url": "https://pixabay.com/get/g515da938d4a05315e4b489b2ce185278bad5d163c363739cfc1bd7c910cc0042b5f8b1262440a9cbb099776644fe4583dd68bce09389b280b7d0d2bc4b4c74d5_1280.jpg",
+        "url": "https://pixabay.com/get/gf4889893d142323a60dcf10ab2fcea7a90ae518aa7ab044920772c78de01cbf44e38f3b4866059f1d0c944ab1f40432c114cc6eb08c6eeb824bc5d6e252254f6_1280.jpg",
         "rotulo": "physics formulas chalkboard"
       },
       {
@@ -424,7 +324,7 @@
         "movimento_camera": "pan_esquerda",
         "termo": "particle emission space",
         "trecho_narracao": "ELE TAMBÉM",
-        "url": "https://pixabay.com/get/gaf4a621d3983182310c48436c9136e6439528c8f93af11862d4c30aa3278fb4c0de0b476444cdb52a035eba8a2415eba_1280.jpg",
+        "url": "https://pixabay.com/get/g2050ee51136ba7b0bbf604e7a5d63705f99d952fd39826e95593b2ed50b6c4f70c24c020dcf6dad39bd13ba62b4b3c8f_1280.jpg",
         "rotulo": "particle emission space"
       },
       {
@@ -436,7 +336,7 @@
         "movimento_camera": "pan_esquerda",
         "termo": "light trapped gravity",
         "trecho_narracao": "COMO REGIÕES",
-        "url": "https://pixabay.com/get/g596d07df38213950eced7adf0c4966c9d08cf7eae9a4400317a7c6895dafddb33e0fbf2d7982dd7bbab9c5e92c24452a_1280.jpg",
+        "url": "https://pixabay.com/get/g39342f1f892bac495d07dbfa9f57e622b1c650d25fbcaea0ec63025418d4324da71ff59a8bc86b2a954fcf77adc4bf71_1280.jpg",
         "rotulo": "light trapped gravity"
       },
       {
@@ -448,7 +348,7 @@
         "movimento_camera": "zoom_in",
         "termo": "physics formulas chalkboard",
         "trecho_narracao": "COM A GENTE.",
-        "url": "https://pixabay.com/get/g7751179a1189f4a9b29ebd9a19ba3ebb4278c33f1d92d6bbab8c61263f58ab05131cf57493b5b15fe613f3de2bf051d0509d9e2848cbad48e60afe23a3569533_1280.jpg",
+        "url": "https://pixabay.com/get/g58261e6a07963df2d23a200ac099d0f77a233acde2b3f7054afa319c618170e4b2663af817b0ab11c498b5cdf07f41479e6a9696d3ac1902f79a93f56eb92efc_1280.jpg",
         "rotulo": "physics formulas chalkboard"
       }
     ]

@@ -1,281 +1,201 @@
 {
-  "quadroEditorial": "O Futuro Já Começou",
+  "quadroEditorial": "O Lado Oculto",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "E SE",
+      "texto": "ELES PARECEM",
       "inicio": 0.15,
-      "fim": 0.27
+      "fim": 0.32
     },
     {
-      "texto": "FÍSICA FUNDAMENTAL",
-      "inicio": 0.61,
-      "fim": 2.47
+      "texto": "INOFENSIVAS ANCORADAS",
+      "inicio": 1.67,
+      "fim": 3.16
     },
     {
-      "texto": "PRESTES A",
-      "inicio": 2.67,
-      "fim": 3.71
+      "texto": "FUNDO DO",
+      "inicio": 4.32,
+      "fim": 5.34
     },
     {
-      "texto": "EM COLAPSO",
-      "inicio": 3.71,
-      "fim": 4.85
+      "texto": "MAS GUARDAM",
+      "inicio": 5.34,
+      "fim": 5.46
     },
     {
-      "texto": "POR CAUSA",
-      "inicio": 4.85,
-      "fim": 5.89
+      "texto": "SEGREDO GENÉTICO",
+      "inicio": 6.73,
+      "fim": 8.75
     },
     {
-      "texto": "UMA ÚNICA",
-      "inicio": 5.89,
-      "fim": 6.08
+      "texto": "PRÓXIMO DA",
+      "inicio": 8.75,
+      "fim": 10.01
     },
     {
-      "texto": "PERDIDA? NA",
-      "inicio": 6.92,
-      "fim": 8.18
+      "texto": "PRÓPRIA EVOLUÇÃO.",
+      "inicio": 10.01,
+      "fim": 11.35
     },
     {
-      "texto": "DE SETENTA,",
-      "inicio": 8.18,
-      "fim": 9.27
+      "texto": "COMO TUNICADOS,",
+      "inicio": 12.16,
+      "fim": 13.56
     },
     {
-      "texto": "HAWKING APLICOU",
-      "inicio": 9.44,
-      "fim": 10.8
+      "texto": "ANIMAIS MARINHOS",
+      "inicio": 14.06,
+      "fim": 16.09
     },
     {
-      "texto": "ABORDAGEM SEMICLÁSSICA",
-      "inicio": 11.16,
-      "fim": 13.69
+      "texto": "DO SUBFILO",
+      "inicio": 16.09,
+      "fim": 17.35
     },
     {
-      "texto": "TEORIA QUÂNTICA",
-      "inicio": 13.69,
-      "fim": 15.41
+      "texto": "HABITAM OS",
+      "inicio": 17.35,
+      "fim": 17.59
     },
     {
-      "texto": "CAMPOS NO",
-      "inicio": 15.41,
-      "fim": 15.85
+      "texto": "EM CERCA",
+      "inicio": 18.61,
+      "fim": 19.63
     },
     {
-      "texto": "CURVO A",
-      "inicio": 16.44,
-      "fim": 17.24
+      "texto": "TRÊS MIL",
+      "inicio": 19.63,
+      "fim": 20.64
     },
     {
-      "texto": "SISTEMAS E",
-      "inicio": 17.24,
-      "fim": 18.39
+      "texto": "INCLUINDO FORMAS",
+      "inicio": 20.64,
+      "fim": 21.23
     },
     {
-      "texto": "QUE UM",
-      "inicio": 18.39,
-      "fim": 18.8
+      "texto": "E PLANCTÔNICAS,",
+      "inicio": 22.66,
+      "fim": 23.23
     },
     {
-      "texto": "NEGRO ISOLADO",
-      "inicio": 19.08,
-      "fim": 20.57
+      "texto": "OU COLONIAIS.",
+      "inicio": 24.56,
+      "fim": 25.54
     },
     {
-      "texto": "UMA FORMA",
-      "inicio": 20.57,
-      "fim": 21.36
+      "texto": "ENTANTO, ANÁLISES",
+      "inicio": 26.2,
+      "fim": 27.33
     },
     {
-      "texto": "RADIAÇÃO. ELE",
-      "inicio": 21.6,
-      "fim": 23.09
+      "texto": "QUE ELES",
+      "inicio": 28.35,
+      "fim": 29.36
     },
     {
-      "texto": "ARGUMENTOU QUE",
-      "inicio": 23.09,
-      "fim": 24.18
+      "texto": "O GRUPO-IRMÃO",
+      "inicio": 29.36,
+      "fim": 31.01
     },
     {
-      "texto": "FORMA DETALHADA",
-      "inicio": 24.7,
-      "fim": 26.42
+      "texto": "VERTEBRADOS. MAIS",
+      "inicio": 31.01,
+      "fim": 32.35
     },
     {
-      "texto": "RADIAÇÃO SERIA",
-      "inicio": 26.42,
-      "fim": 27.49
+      "texto": "QUE ISSO:",
+      "inicio": 33.16,
+      "fim": 33.46
     },
     {
-      "texto": "DO ESTADO",
-      "inicio": 28.02,
-      "fim": 29.06
+      "texto": "EXTRAÍDOS DE",
+      "inicio": 34.3,
+      "fim": 35.81
     },
     {
-      "texto": "DO BURACO",
-      "inicio": 29.06,
-      "fim": 30.09
+      "texto": "JÁ CHEGARAM",
+      "inicio": 35.81,
+      "fim": 37.21
     },
     {
-      "texto": "DEPENDENDO APENAS",
-      "inicio": 30.09,
-      "fim": 30.86
+      "texto": "ENSAIOS CLÍNICOS",
+      "inicio": 37.21,
+      "fim": 39.23
     },
     {
-      "texto": "SUA MASSA,",
-      "inicio": 32.04,
-      "fim": 32.92
+      "texto": "AGENTES ANTITUMORAIS,",
+      "inicio": 39.23,
+      "fim": 39.48
     },
     {
-      "texto": "ELÉTRICA E",
-      "inicio": 33.19,
-      "fim": 34.01
+      "texto": "EXEMPLO DO",
+      "inicio": 41.88,
+      "fim": 42.71
     },
     {
-      "texto": "ANGULAR. ISSO",
-      "inicio": 34.33,
-      "fim": 35.82
+      "texto": "B, DO",
+      "inicio": 43.15,
+      "fim": 43.78
     },
     {
-      "texto": "UM CONFLITO",
-      "inicio": 35.82,
-      "fim": 35.94
+      "texto": "E DA",
+      "inicio": 43.78,
+      "fim": 44.29
     },
     {
-      "texto": "ENTRE A",
-      "inicio": 37.09,
-      "fim": 37.89
+      "texto": "743. O",
+      "inicio": 44.29,
+      "fim": 45.05
     },
     {
-      "texto": "GERAL E",
-      "inicio": 37.89,
-      "fim": 38.69
+      "texto": "PARECE UM",
+      "inicio": 45.05,
+      "fim": 46.17
     },
     {
-      "texto": "MECÂNICA QUÂNTICA,",
-      "inicio": 38.69,
-      "fim": 39.38
+      "texto": "FILTRO DO",
+      "inicio": 46.18,
+      "fim": 47.32
     },
     {
-      "texto": "UM PROBLEMA",
-      "inicio": 40.76,
-      "fim": 41.14
-    },
-    {
-      "texto": "RESOLVIDO NA",
-      "inicio": 42.02,
-      "fim": 43.4
-    },
-    {
-      "texto": "A RELATIVIDADE",
-      "inicio": 43.4,
-      "fim": 44.41
-    },
-    {
-      "texto": "PREVÊ A",
-      "inicio": 45.0,
-      "fim": 45.8
-    },
-    {
-      "texto": "DE BURACOS",
-      "inicio": 45.8,
-      "fim": 46.95
-    },
-    {
-      "texto": "COMO REGIÕES",
-      "inicio": 46.95,
+      "texto": "ABRIGA A",
+      "inicio": 47.32,
       "fim": 48.33
     },
     {
-      "texto": "ESPAÇO-TEMPO DE",
+      "texto": "PARA O",
       "inicio": 48.33,
-      "fim": 50.05
+      "fim": 49.09
     },
     {
-      "texto": "NADA, NEM",
-      "inicio": 50.05,
-      "fim": 51.08
+      "texto": "DA MEDICINA.",
+      "inicio": 49.09,
+      "fim": 50.61
     },
     {
-      "texto": "A LUZ,",
-      "inicio": 51.08,
-      "fim": 51.77
+      "texto": "SUA OPINIÃO",
+      "inicio": 50.61,
+      "fim": 51.73
     },
     {
-      "texto": "ESCAPAR, ENQUANTO",
-      "inicio": 51.77,
-      "fim": 53.13
+      "texto": "COMENTÁRIOS E",
+      "inicio": 52.0,
+      "fim": 53.65
     },
     {
-      "texto": "LEIS COMBINADAS",
-      "inicio": 53.72,
-      "fim": 55.44
+      "texto": "O CURIOBOT",
+      "inicio": 53.65,
+      "fim": 54.91
     },
     {
-      "texto": "ESSE PROFUNDO",
-      "inicio": 55.44,
-      "fim": 56.93
+      "texto": "EXPLORAR O",
+      "inicio": 54.91,
+      "fim": 55.13
     },
     {
-      "texto": "AINDA NÃO",
-      "inicio": 56.93,
-      "fim": 57.84
-    },
-    {
-      "texto": "COMO RESOLVER",
-      "inicio": 57.96,
-      "fim": 59.45
-    },
-    {
-      "texto": "FALHA MONUMENTAL",
-      "inicio": 59.45,
-      "fim": 61.29
-    },
-    {
-      "texto": "O MUITO",
-      "inicio": 61.29,
-      "fim": 62.09
-    },
-    {
-      "texto": "E O",
-      "inicio": 62.09,
-      "fim": 62.44
-    },
-    {
-      "texto": "PEQUENO. DEIXE",
-      "inicio": 62.44,
-      "fim": 64.04
-    },
-    {
-      "texto": "OPINIÃO NOS",
-      "inicio": 64.04,
-      "fim": 64.57
-    },
-    {
-      "texto": "E SIGA",
-      "inicio": 65.3,
-      "fim": 65.99
-    },
-    {
-      "texto": "CURIOBOT PARA",
-      "inicio": 65.99,
-      "fim": 66.5
-    },
-    {
-      "texto": "OS LIMITES",
-      "inicio": 67.48,
-      "fim": 68.63
-    },
-    {
-      "texto": "CIÊNCIA COM",
-      "inicio": 68.63,
-      "fim": 69.89
-    },
-    {
-      "texto": "GENTE.",
-      "inicio": 69.89,
-      "fim": 70.58
+      "texto": "ALÉM DO",
+      "inicio": 56.18,
+      "fim": 57.06
     }
   ],
   "cenas": {
@@ -283,16 +203,16 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Paradoxo da informação em buracos negros",
-        "url": "https://pixabay.com/get/g2800170f2458776fd5b4f43c29f4a1520f7d7d71fb8d0adea248e8f4b7efed80ed0f3b9136bbbe73f2bdf0b0baf456a6125f3961fbf2de2c25390103c86f624a_1280.jpg",
-        "rotulo": "Paradoxo da informação em buracos negros"
+        "termo": "Tunicados",
+        "url": "https://pixabay.com/get/ga8d418fd5d83a64284c43682b77ef1b304d282b67ddeb8d4e81635930391784302b765ac76717652dee45f4fe262e7b39c9af7a5f966abc2e0992fecede2fb68_1280.jpg",
+        "rotulo": "Tunicados"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Futuro Já Começou",
-        "url": "https://pixabay.com/get/g8ae13484772f720e00ae7e1b6b494564e59c75bbac8afd588b127d5f27c3435f68f88d49a74be7f8c4664319b705e854c9d215481514e134750e42f1da65fb1e_1280.jpg",
-        "rotulo": "O Futuro Já Começou"
+        "termo": "O Lado Oculto",
+        "url": "https://pixabay.com/get/g5734fea8689ea721afcb9676e42c239171800628e26c8750e37426e189cda9bf4c8712e8571d13b4224fb4b13dcb5446b824231e6b136c994da5177b11e69fcc_1280.jpg",
+        "rotulo": "O Lado Oculto"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
@@ -310,46 +230,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "physics formulas chalkboard",
-        "trecho_narracao": "E SE A",
-        "url": "https://pixabay.com/get/gf4889893d142323a60dcf10ab2fcea7a90ae518aa7ab044920772c78de01cbf44e38f3b4866059f1d0c944ab1f40432c114cc6eb08c6eeb824bc5d6e252254f6_1280.jpg",
-        "rotulo": "physics formulas chalkboard"
+        "termo": "sea squirt plant",
+        "trecho_narracao": "ELES PARECEM",
+        "url": "https://pixabay.com/get/gfbffc41272f9c29e754a2f9472173f574f0a0ac44a0b8ab0eb023a83c528721d4bf096477216c21ff2c28b143fd057de58942c26b03b336a9660576a536578f4_1280.jpg",
+        "rotulo": "sea squirt plant"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 24.23,
-        "fim_seg": 27.23,
-        "movimento_camera": "pan_esquerda",
-        "termo": "particle emission space",
-        "trecho_narracao": "ELE TAMBÉM",
-        "url": "https://pixabay.com/get/g2050ee51136ba7b0bbf604e7a5d63705f99d952fd39826e95593b2ed50b6c4f70c24c020dcf6dad39bd13ba62b4b3c8f_1280.jpg",
-        "rotulo": "particle emission space"
+        "inicio_seg": 19.96,
+        "fim_seg": 22.96,
+        "movimento_camera": "zoom_out",
+        "termo": "underwater ocean diversity",
+        "trecho_narracao": "TRÊS MIL ESPÉCIES,",
+        "url": "https://pixabay.com/get/gc7d928bc99596b5279621a3dc8da08db19d86110345d2aa1383905314874b4ea3c26cc2eb039b527e6e70fad230b84076d3ba49f548468bbaa9ff87ce089ff82_1280.jpg",
+        "rotulo": "underwater ocean diversity"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 47.78,
-        "fim_seg": 50.78,
-        "movimento_camera": "pan_esquerda",
-        "termo": "light trapped gravity",
-        "trecho_narracao": "COMO REGIÕES",
-        "url": "https://pixabay.com/get/g39342f1f892bac495d07dbfa9f57e622b1c650d25fbcaea0ec63025418d4324da71ff59a8bc86b2a954fcf77adc4bf71_1280.jpg",
-        "rotulo": "light trapped gravity"
+        "inicio_seg": 38.65,
+        "fim_seg": 41.65,
+        "movimento_camera": "zoom_in",
+        "termo": "cancer research cells",
+        "trecho_narracao": "ANTITUMORAIS,",
+        "url": "https://pixabay.com/get/ge5ce46a578557e42e80f87ba21cae8a6b7ee5e2715fe9184f979a27b40c693e3467016cbbbc21c4a734234d83df6a8267ece3d32941b37d6e2ed369b2665cad1_1280.jpg",
+        "rotulo": "cancer research cells"
       },
       {
         "numero": 4,
         "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 70.16,
-        "fim_seg": 70.73,
+        "inicio_seg": 56.99,
+        "fim_seg": 57.21,
         "movimento_camera": "zoom_in",
-        "termo": "physics formulas chalkboard",
-        "trecho_narracao": "COM A GENTE.",
-        "url": "https://pixabay.com/get/g58261e6a07963df2d23a200ac099d0f77a233acde2b3f7054afa319c618170e4b2663af817b0ab11c498b5cdf07f41479e6a9696d3ac1902f79a93f56eb92efc_1280.jpg",
-        "rotulo": "physics formulas chalkboard"
+        "termo": "sea squirt plant",
+        "trecho_narracao": "DO ÓBVIO.",
+        "url": "https://pixabay.com/get/g402789eb3e6a3d7373c3c198ef05ad3a2016ed08f65a29c94e0796b59d69e66b3cb27d583d5c707cf8b2b96c5280ab9c84190eb2732cb900fab8fdb8d9882372_1280.jpg",
+        "rotulo": "sea squirt plant"
       }
     ]
   }

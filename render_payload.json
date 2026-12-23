@@ -1,381 +1,191 @@
 {
-  "quadroEditorial": "Sua Mente Te Engana",
+  "quadroEditorial": "O Lado Oculto",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "VOCÊ SABIA",
+      "texto": "15 CENTÍMETROS DE",
       "inicio": 0.0,
-      "fim": 0.34
+      "fim": 0.26
     },
     {
-      "texto": "QUE MENTE?",
-      "inicio": 1.15,
-      "fim": 1.93
+      "texto": "ARMADURA VIVA E",
+      "inicio": 1.14,
+      "fim": 2.25
     },
     {
-      "texto": "VOCÊ PASSA",
-      "inicio": 2.53,
-      "fim": 2.67
+      "texto": "MANDÍBULAS PODEROSAS,",
+      "inicio": 2.25,
+      "fim": 3.0
     },
     {
-      "texto": "UMA GRANDE",
-      "inicio": 3.44,
-      "fim": 3.84
+      "texto": "REVELAM UM BESOURO",
+      "inicio": 4.55,
+      "fim": 5.02
     },
     {
-      "texto": "PARTE DO",
-      "inicio": 4.12,
-      "fim": 4.38
+      "texto": "QUE, QUANDO AMEAÇADO,",
+      "inicio": 5.93,
+      "fim": 6.85
     },
     {
-      "texto": "SEU DIA",
-      "inicio": 4.67,
-      "fim": 5.0
+      "texto": "PRODUZ UM FORTE",
+      "inicio": 7.83,
+      "fim": 8.21
     },
     {
-      "texto": "PENSANDO EM",
-      "inicio": 5.25,
-      "fim": 5.59
+      "texto": "SOM DE SIBILO,",
+      "inicio": 9.18,
+      "fim": 10.38
     },
     {
-      "texto": "ALGO QUE",
-      "inicio": 5.86,
-      "fim": 6.13
+      "texto": "ESPREMENDO AR POR",
+      "inicio": 10.88,
+      "fim": 11.67
     },
     {
-      "texto": "NÃO ESTÁ",
-      "inicio": 6.51,
-      "fim": 6.84
+      "texto": "DEBAIXO DOS ÉLITROS.",
+      "inicio": 11.67,
+      "fim": 12.84
     },
     {
-      "texto": "ACONTECENDO",
-      "inicio": 7.31,
-      "fim": 7.78
+      "texto": "DESCRITO EM 1868",
+      "inicio": 14.55,
+      "fim": 17.16
     },
     {
-      "texto": "AGORA.",
-      "inicio": 7.95,
-      "fim": 8.35
+      "texto": "PELO PESQUISADOR",
+      "inicio": 17.52,
+      "fim": 18.07
     },
     {
-      "texto": "A MENTE",
-      "inicio": 9.25,
-      "fim": 9.53
+      "texto": "EDUARD GRÄFFE",
+      "inicio": 18.4,
+      "fim": 19.13
     },
     {
-      "texto": "É O CONJUNTO",
-      "inicio": 9.77,
-      "fim": 10.15
+      "texto": "NA ILHA DE VITI",
+      "inicio": 19.13,
+      "fim": 19.83
     },
     {
-      "texto": "DE FACULDADES",
-      "inicio": 10.66,
-      "fim": 11.23
+      "texto": "LEVU, EM FIJI,",
+      "inicio": 20.09,
+      "fim": 21.06
     },
     {
-      "texto": "E A ESTRUTURA",
-      "inicio": 11.47,
-      "fim": 11.96
+      "texto": "O XIXUTHRUS HEROS",
+      "inicio": 21.64,
+      "fim": 22.85
     },
     {
-      "texto": "QUE PENSA,",
-      "inicio": 12.31,
-      "fim": 12.79
+      "texto": "JÁ FOI CONSIDERADO",
+      "inicio": 23.1,
+      "fim": 23.83
     },
     {
-      "texto": "SENTE,",
-      "inicio": 13.1,
-      "fim": 13.56
+      "texto": "EXTINTO NO PASSADO.",
+      "inicio": 24.12,
+      "fim": 25.11
     },
     {
-      "texto": "PERCEBE,",
-      "inicio": 13.88,
-      "fim": 14.53
+      "texto": "O DESMATAMENTO,",
+      "inicio": 26.64,
+      "fim": 27.38
     },
     {
-      "texto": "IMAGINA,",
-      "inicio": 14.93,
-      "fim": 15.54
+      "texto": "PREDADORES INVASORES",
+      "inicio": 27.92,
+      "fim": 28.76
     },
     {
-      "texto": "LEMBRA",
-      "inicio": 15.93,
-      "fim": 16.27
+      "texto": "COMO O MANGUSTO",
+      "inicio": 29.14,
+      "fim": 29.84
     },
     {
-      "texto": "E QUER,",
-      "inicio": 16.59,
-      "fim": 17.0
+      "texto": "INDIANO E CICLONES,",
+      "inicio": 30.57,
+      "fim": 30.79
     },
     {
-      "texto": "ABRANGENDO",
-      "inicio": 17.65,
-      "fim": 18.15
+      "texto": "REDUZIRAM DRASTICAMENTE",
+      "inicio": 32.45,
+      "fim": 33.38
     },
     {
-      "texto": "TANTO OS",
-      "inicio": 18.42,
-      "fim": 18.78
+      "texto": "SEU HABITAT,",
+      "inicio": 33.73,
+      "fim": 34.26
     },
     {
-      "texto": "PROCESSOS",
-      "inicio": 19.14,
-      "fim": 19.53
+      "texto": "TORNANDO ESTE GIGANTE",
+      "inicio": 34.83,
+      "fim": 35.54
     },
     {
-      "texto": "CONSCIENTES",
-      "inicio": 20.0,
-      "fim": 20.37
+      "texto": "DA SUBFAMÍLIA PRINIONÉ,",
+      "inicio": 35.54,
+      "fim": 37.72
     },
     {
-      "texto": "QUANTO OS",
-      "inicio": 20.97,
-      "fim": 21.27
+      "texto": "UM ANIMAL RARO",
+      "inicio": 38.08,
+      "fim": 38.65
     },
     {
-      "texto": "INCONSCIENTES,",
-      "inicio": 21.75,
-      "fim": 22.14
+      "texto": "DE SE ENCONTRAR.",
+      "inicio": 38.9,
+      "fim": 39.47
     },
     {
-      "texto": "QUE PODEM",
-      "inicio": 22.75,
-      "fim": 23.01
+      "texto": "O LADO OCULTO",
+      "inicio": 41.06,
+      "fim": 41.57
     },
     {
-      "texto": "INFLUENCIAR",
-      "inicio": 23.51,
-      "fim": 24.03
+      "texto": "REVELA QUE A RARIDADE",
+      "inicio": 42.13,
+      "fim": 42.85
     },
     {
-      "texto": "O INDIVÍDUO",
-      "inicio": 24.28,
-      "fim": 24.58
+      "texto": "DESTAS ESPÉCIES",
+      "inicio": 43.15,
+      "fim": 43.77
     },
     {
-      "texto": "SEM INTENÇÃO",
-      "inicio": 24.97,
-      "fim": 25.19
+      "texto": "NAS FLORESTAS TROPICAIS,",
+      "inicio": 44.26,
+      "fim": 45.48
     },
     {
-      "texto": "OU CONSCIÊNCIA.",
-      "inicio": 25.86,
-      "fim": 26.54
+      "texto": "PROVA QUE A NATUREZA",
+      "inicio": 46.13,
+      "fim": 46.89
     },
     {
-      "texto": "UM ESTUDO",
-      "inicio": 27.27,
-      "fim": 27.57
+      "texto": "AINDA GUARDA SEGREDOS",
+      "inicio": 47.46,
+      "fim": 48.34
     },
     {
-      "texto": "PUBLICADO",
-      "inicio": 28.02,
-      "fim": 28.53
+      "texto": "FORMIDÁVEIS.",
+      "inicio": 48.79,
+      "fim": 49.34
     },
     {
-      "texto": "EM 2010,",
-      "inicio": 28.87,
-      "fim": 29.4
-    },
-    {
-      "texto": "UTILIZANDO",
-      "inicio": 29.74,
-      "fim": 30.13
-    },
-    {
-      "texto": "TECNOLOGIA",
-      "inicio": 30.56,
-      "fim": 31.06
-    },
-    {
-      "texto": "DE SMARTPHONES,",
-      "inicio": 31.42,
-      "fim": 31.95
-    },
-    {
-      "texto": "REVELOU",
-      "inicio": 32.33,
-      "fim": 32.73
-    },
-    {
-      "texto": "QUE AS PESSOAS",
-      "inicio": 33.02,
-      "fim": 33.36
-    },
-    {
-      "texto": "ESTÃO PENSANDO",
-      "inicio": 33.7,
-      "fim": 34.12
-    },
-    {
-      "texto": "NO QUE NÃO",
-      "inicio": 34.34,
-      "fim": 34.66
-    },
-    {
-      "texto": "ESTÁ ACONTECENDO",
-      "inicio": 35.1,
-      "fim": 35.79
-    },
-    {
-      "texto": "QUASE TÃO",
-      "inicio": 36.14,
-      "fim": 36.43
-    },
-    {
-      "texto": "FREQUENTEMENTE",
-      "inicio": 36.93,
-      "fim": 37.52
-    },
-    {
-      "texto": "QUANTO",
-      "inicio": 37.76,
-      "fim": 37.95
-    },
-    {
-      "texto": "NO QUE ESTÁ,",
-      "inicio": 38.31,
-      "fim": 38.57
-    },
-    {
-      "texto": "E QUE",
-      "inicio": 39.11,
-      "fim": 39.29
-    },
-    {
-      "texto": "FAZER ISSO",
-      "inicio": 39.54,
-      "fim": 39.92
-    },
-    {
-      "texto": "TIPICAMENTE",
-      "inicio": 40.35,
-      "fim": 40.86
-    },
-    {
-      "texto": "AS TORNA",
-      "inicio": 41.13,
-      "fim": 41.42
-    },
-    {
-      "texto": "INFELIZES.",
-      "inicio": 41.87,
-      "fim": 42.36
-    },
-    {
-      "texto": "SUA MENTE",
-      "inicio": 42.9,
-      "fim": 43.18
-    },
-    {
-      "texto": "TE ENGANA",
-      "inicio": 43.59,
-      "fim": 44.0
-    },
-    {
-      "texto": "AO NOS AFASTAR",
-      "inicio": 44.33,
-      "fim": 44.82
-    },
-    {
-      "texto": "DO MOMENTO",
-      "inicio": 45.06,
-      "fim": 45.41
-    },
-    {
-      "texto": "PRESENTE,",
-      "inicio": 45.79,
-      "fim": 46.12
-    },
-    {
-      "texto": "REVELANDO",
-      "inicio": 46.74,
-      "fim": 47.16
-    },
-    {
-      "texto": "COMO NOSSOS",
-      "inicio": 47.53,
-      "fim": 47.88
-    },
-    {
-      "texto": "PRÓPRIOS",
-      "inicio": 48.16,
-      "fim": 48.51
-    },
-    {
-      "texto": "PENSAMENTOS",
-      "inicio": 48.91,
-      "fim": 49.38
-    },
-    {
-      "texto": "IMPACTAM",
-      "inicio": 49.69,
-      "fim": 50.11
-    },
-    {
-      "texto": "NOSSO BEM-ESTAR",
-      "inicio": 50.4,
-      "fim": 50.81
-    },
-    {
-      "texto": "DIÁRIO.",
-      "inicio": 51.13,
-      "fim": 51.49
-    },
-    {
-      "texto": "DEIXE SUA",
-      "inicio": 52.01,
-      "fim": 52.34
-    },
-    {
-      "texto": "IMPRESSÃO",
-      "inicio": 52.61,
-      "fim": 52.95
+      "texto": "DEIXE SUA OPINIÃO",
+      "inicio": 50.16,
+      "fim": 50.28
     },
     {
       "texto": "NOS COMENTÁRIOS",
-      "inicio": 53.37,
-      "fim": 53.49
+      "inicio": 51.11,
+      "fim": 51.63
     },
     {
-      "texto": "E ACOMPANHE",
-      "inicio": 54.34,
-      "fim": 54.67
-    },
-    {
-      "texto": "O CURIOBOT",
-      "inicio": 55.03,
-      "fim": 55.43
-    },
-    {
-      "texto": "PARA EXPLORAR",
-      "inicio": 55.77,
-      "fim": 56.12
-    },
-    {
-      "texto": "O MUNDO",
-      "inicio": 56.36,
-      "fim": 56.65
-    },
-    {
-      "texto": "ALÉM",
-      "inicio": 56.84,
-      "fim": 57.08
-    },
-    {
-      "texto": "DO ÓBVIO.",
-      "inicio": 57.37,
-      "fim": 57.64
-    },
-    {
-      "texto": "INCRÍVEL,",
-      "inicio": 58.26,
-      "fim": 58.65
-    },
-    {
-      "texto": "NÃO É?",
-      "inicio": 58.82,
-      "fim": 59.01
+      "texto": "E SIGA O CURIOBOT.",
+      "inicio": 52.13,
+      "fim": 52.25
     }
   ],
   "cenas": {
@@ -383,22 +193,22 @@
       {
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "Mente",
-        "url": "https://pixabay.com/get/g5b3d2daf130af65031f28071168879a2988d9a3653a8c8c7f59d39c1e8ac15ec9c23e3971ed9c928cb491080f46fc5aa399210bf17ada3fb6b023cbbd87fc719_1280.jpg",
-        "rotulo": "Mente"
+        "termo": "Xixuthrus heros",
+        "url": "https://pixabay.com/get/gc3ef7da62b7da61ed3569a3ee7d320654038ae23ef1d4507871156953327ae2853f8b25255928da9d93a3de136680d183cc34f399ab1c5799ee4dbaaf90a58f6_1280.jpg",
+        "rotulo": "Xixuthrus heros"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "Sua Mente Te Engana",
-        "url": "https://pixabay.com/get/gd6c23137b909902abc9c06359656a32175270b509d3c2c624663a354f71e9a1121cac3c963509df36dae4e1314770a1ec0620341fa4041f44b956b41f0b3ac8f_1280.jpg",
-        "rotulo": "Sua Mente Te Engana"
+        "termo": "O Lado Oculto",
+        "url": "https://pixabay.com/get/g91aba67deb67200b7c7fac80de240d7f39f872512cce6ba358647a9025f2a91b9e982df5d7b1461a5d3401baa39c74e0c021aa5d02c48ab983f9925278952feb_1280.jpg",
+        "rotulo": "O Lado Oculto"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g56119d0ca5381a5b52c5695e7ac75419942d1fe6d847edccd4ba0983bcbd374468ef018c950f13ed03f11869301b59df6c49e5ed09b9f28c05f36a18e0a56b6b_1280.jpg",
+        "url": "https://pixabay.com/get/gca6fb24ca207913b24ac1fd3f6f76550c0a7cc991b6d5e9093f2d3a13c03551a0f4e311860e25597044970c44ef32d00fa28e106788ed5386c67cb94bae30615_1280.jpg",
         "rotulo": "abstract dark background"
       }
     ],
@@ -407,39 +217,49 @@
         "numero": 1,
         "arquivo": "output\\temp_media\\overlay_01_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 0.15,
-        "fim_seg": 3.15,
+        "inicio_seg": 0.38,
+        "fim_seg": 3.38,
         "movimento_camera": "zoom_in",
-        "termo": "Mente",
-        "trecho_narracao": "VOCÊ SABIA",
-        "url": "https://pixabay.com/get/gc630097fa99821cfb4b88beca5fb6b9f4d70eba27a5fb3162620edddc5d175264b43394fafca5abd2318e088668a26720ea96585e4d394005c9e9160fb293eda_1280.png",
-        "rotulo": "Mente"
+        "termo": "giant beetle armor",
+        "trecho_narracao": "QUINZE CENTÍMETROS",
+        "url": "https://pixabay.com/get/g7c1359753d806f804c0ae0fa03ab864abddc1cc771c6988d2ff326d9184f80f00cf4652eb3324095d0ead0b4b28d16d05e4e188419594d9d0725df8782b88662_1280.jpg",
+        "rotulo": "giant beetle armor"
       },
       {
         "numero": 2,
-        "arquivo": "output\\temp_media\\overlay_02_2.jpg",
+        "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 16.68,
-        "fim_seg": 19.68,
+        "inicio_seg": 18.0,
+        "fim_seg": 21.0,
         "movimento_camera": "zoom_in",
-        "termo": "Mente",
-        "trecho_narracao": "CONSCIENTES QUANTO",
-        "url": "https://pixabay.com/get/gcf46d4c5eeff93071883c141ef69d97bf2a50d45a4f11cb3f49bc2f75bd1018ff69db597124205180f6cb43cfb8c2fd52f7ccd42ac739f3e784ceda5d8423a4f_1280.jpg",
-        "rotulo": "Mente"
+        "termo": "vintage naturalist explorer",
+        "trecho_narracao": "EDUARD GRÄFFE",
+        "url": "https://pixabay.com/get/gac7c791ccc7507b7236f03954067498dd3b6ee60b76363ada822b02b3af1dfde19c4ca4869433e965fbef8a51eecc9abfac44b9e278e436122e745ede6a82c9c_1280.jpg",
+        "rotulo": "vintage naturalist explorer"
       },
       {
-        "url": "https://pixabay.com/get/g989d030ec7564715d99ca1d799378f6aec85a8683a38e1a51c1f6b3fed34a29bde92dec13c4d5978ff82d43527742b3be214bef648faabc8dd869e27361ad9ee_1280.jpg",
-        "termo_busca": "microscopic structure science",
-        "rotulo": "microscopic structure science",
-        "inicio_seg": 30.0,
-        "fim_seg": 34.5
+        "numero": 3,
+        "arquivo": "output\\temp_media\\overlay_03_2.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 35.74,
+        "fim_seg": 38.74,
+        "movimento_camera": "pan_esquerda",
+        "termo": "prioninae beetle giant",
+        "trecho_narracao": "DA SUBFAMÍLIA PRIONINAE",
+        "url": "https://pixabay.com/get/g4bfda15035f167184f0c761c0fdd3535967cf14583b26e5918bce6834b8441ad04e689122826d46db4ee8752e59d8aa104de2f2d5872e3be764dc194bf9d3be7_1280.jpg",
+        "rotulo": "prioninae beetle giant"
       },
       {
-        "url": "https://pixabay.com/get/gd9b2648ff9da47f971b9dabf8793756b69c4f8ce1a6bb082b7897d84a07a8ea06b635bf9755552186bf6331cdac59aa4e6d2a0a14035e4bcf317be52c788dfd9_1280.jpg",
-        "termo_busca": "chemistry molecule model",
-        "rotulo": "chemistry molecule model",
-        "inicio_seg": 43.76,
-        "fim_seg": 48.26
+        "numero": 4,
+        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 51.98,
+        "fim_seg": 53.81,
+        "movimento_camera": "pan_esquerda",
+        "termo": "subscribe button youtube",
+        "trecho_narracao": "E SIGA O CURIOBOT.",
+        "url": "https://pixabay.com/get/gf497f63aee39ac39d03072f4d72d0dcd36d3fa70b757eb83c5750e1db7f437f7ea3743cd2780f400b0c53d327b51a33833ad4a38b7eb62497e899942a54dd525_1280.jpg",
+        "rotulo": "subscribe button youtube"
       }
     ]
   }

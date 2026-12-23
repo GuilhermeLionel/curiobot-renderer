@@ -1,241 +1,236 @@
 {
-  "quadroEditorial": "Isso Realmente Aconteceu?",
+  "quadroEditorial": "isso_realmente_aconteceu",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "EM TRÊS",
-      "inicio": 0.0,
-      "fim": 0.25
+      "texto": "VOCÊ SABIA",
+      "inicio": 0.15,
+      "fim": 0.27
     },
     {
-      "texto": "DE NOVEMBRO",
-      "inicio": 0.87,
-      "fim": 1.41
-    },
-    {
-      "texto": "DE MIL",
-      "inicio": 1.64,
+      "texto": "ÖTZI? UM",
+      "inicio": 1.29,
       "fim": 2.06
     },
     {
-      "texto": "NOVECENTOS E",
-      "inicio": 2.06,
-      "fim": 2.66
+      "texto": "DE ALPINISTAS",
+      "inicio": 2.2,
+      "fim": 3.17
     },
     {
-      "texto": "CINQUENTA E SETE,",
-      "inicio": 2.66,
-      "fim": 3.49
+      "texto": "EM UMA",
+      "inicio": 3.68,
+      "fim": 4.36
     },
     {
-      "texto": "UMA PEQUENA",
-      "inicio": 4.15,
-      "fim": 4.27
+      "texto": "CONGELADA NOS",
+      "inicio": 4.36,
+      "fim": 5.84
     },
     {
-      "texto": "PASSAGEIRA",
-      "inicio": 5.16,
-      "fim": 5.77
+      "texto": "EM MIL",
+      "inicio": 5.84,
+      "fim": 6.52
     },
     {
-      "texto": "ORBITAVA",
-      "inicio": 6.28,
-      "fim": 6.79
+      "texto": "E NOVENTA",
+      "inicio": 6.52,
+      "fim": 7.55
     },
     {
-      "texto": "A TERRA",
-      "inicio": 7.03,
-      "fim": 7.51
+      "texto": "UM. O",
+      "inicio": 7.55,
+      "fim": 8.12
     },
     {
-      "texto": "SEM QUALQUER",
-      "inicio": 7.75,
-      "fim": 8.09
+      "texto": "PARECIA SER",
+      "inicio": 8.12,
+      "fim": 9.37
     },
     {
-      "texto": "PLANO DE RETORNO.",
-      "inicio": 8.29,
-      "fim": 9.18
+      "texto": "MAIS UMA",
+      "inicio": 9.37,
+      "fim": 9.61
     },
     {
-      "texto": "RETIRADA",
-      "inicio": 11.24,
-      "fim": 11.84
+      "texto": "RECENTE DO",
+      "inicio": 10.28,
+      "fim": 11.42
     },
     {
-      "texto": "DIRETAMENTE",
-      "inicio": 12.34,
-      "fim": 12.93
+      "texto": "REVELOU SER",
+      "inicio": 11.42,
+      "fim": 12.67
     },
     {
-      "texto": "DAS RUAS DE MOSCOU,",
-      "inicio": 13.02,
-      "fim": 13.83
+      "texto": "DESCOBERTA EXTRAORDINÁRIA",
+      "inicio": 12.67,
+      "fim": 15.52
     },
     {
-      "texto": "AQUELA CADELA",
-      "inicio": 14.4,
-      "fim": 14.89
+      "texto": "CINCO MIL",
+      "inicio": 15.52,
+      "fim": 16.54
     },
     {
-      "texto": "SEM RAÇA DEFINIDA,",
-      "inicio": 15.01,
-      "fim": 16.04
+      "texto": "ATRÁS. BATIZADO",
+      "inicio": 16.54,
+      "fim": 17.73
     },
     {
-      "texto": "FOI ESCOLHIDA",
-      "inicio": 16.32,
-      "fim": 16.74
+      "texto": "ÖTZI, O",
+      "inicio": 18.25,
+      "fim": 19.04
     },
     {
-      "texto": "PARA A MISSÃO HISTÓRICA",
-      "inicio": 17.21,
-      "fim": 17.97
+      "texto": "DOS GELOS",
+      "inicio": 19.04,
+      "fim": 19.35
     },
     {
-      "texto": "DA NAVE SOVIÉTICA",
-      "inicio": 18.53,
-      "fim": 19.12
+      "texto": "ROUPAS COMPLEXAS",
+      "inicio": 20.07,
+      "fim": 21.89
     },
     {
-      "texto": "SPUTNIK DOIS.",
-      "inicio": 19.54,
-      "fim": 20.32
+      "texto": "COM COURO",
+      "inicio": 21.89,
+      "fim": 22.91
     },
     {
-      "texto": "COMO A TECNOLOGIA",
-      "inicio": 22.85,
-      "fim": 23.52
+      "texto": "OVELHA, CABRA,",
+      "inicio": 22.91,
+      "fim": 23.7
     },
     {
-      "texto": "DE REENTRADA",
-      "inicio": 23.96,
-      "fim": 24.5
+      "texto": "E ATÉ",
+      "inicio": 24.51,
+      "fim": 25.08
     },
     {
-      "texto": "ATMOSFÉRICA",
-      "inicio": 25.05,
-      "fim": 25.55
+      "texto": "DE AUROQUE.",
+      "inicio": 25.08,
+      "fim": 26.33
     },
     {
-      "texto": "AINDA NÃO EXISTIA,",
-      "inicio": 26.12,
-      "fim": 26.69
+      "texto": "DETALHES REVELAM",
+      "inicio": 26.33,
+      "fim": 26.91
     },
     {
-      "texto": "A SOBREVIVÊNCIA DELA",
-      "inicio": 27.36,
-      "fim": 28.1
+      "texto": "TECNOLOGIA SOFISTICADA",
+      "inicio": 28.15,
+      "fim": 30.65
     },
     {
-      "texto": "NUNCA ESTEVE",
-      "inicio": 28.45,
-      "fim": 28.81
+      "texto": "IDADE DO",
+      "inicio": 30.65,
+      "fim": 31.56
     },
     {
-      "texto": "NOS PLANOS",
-      "inicio": 29.14,
-      "fim": 29.44
+      "texto": "NA EUROPA",
+      "inicio": 31.56,
+      "fim": 32.44
     },
     {
-      "texto": "DO PROGRAMA ESPACIAL.",
-      "inicio": 29.84,
-      "fim": 30.66
+      "texto": "ESCONDIDA E",
+      "inicio": 32.59,
+      "fim": 33.84
     },
     {
-      "texto": "O CALOR",
-      "inicio": 32.19,
-      "fim": 32.56
+      "texto": "SOB O",
+      "inicio": 33.84,
+      "fim": 34.41
     },
     {
-      "texto": "ACUMULADO",
-      "inicio": 33.01,
-      "fim": 33.46
+      "texto": "POR MILÊNIOS",
+      "inicio": 34.41,
+      "fim": 35.77
     },
     {
-      "texto": "NA CABINE,",
-      "inicio": 33.73,
-      "fim": 34.11
+      "texto": "QUE O",
+      "inicio": 35.77,
+      "fim": 36.0
     },
     {
-      "texto": "ENCERROU",
-      "inicio": 34.59,
-      "fim": 35.04
+      "texto": "PERMITISSE O",
+      "inicio": 36.34,
+      "fim": 37.71
     },
     {
-      "texto": "A JORNADA",
-      "inicio": 35.34,
-      "fim": 35.7
+      "texto": "RESGATE CIENTÍFICO.",
+      "inicio": 37.71,
+      "fim": 39.76
     },
     {
-      "texto": "NA QUARTA VOLTA",
-      "inicio": 36.09,
-      "fim": 36.64
+      "texto": "O PASSADO",
+      "inicio": 39.87,
+      "fim": 40.9
     },
     {
-      "texto": "AO REDOR DO PLANETA.",
-      "inicio": 37.04,
-      "fim": 37.78
+      "texto": "CONTINUA GUARDADO",
+      "inicio": 40.9,
+      "fim": 42.83
     },
     {
-      "texto": "O PROGRESSO",
-      "inicio": 39.74,
-      "fim": 40.24
+      "texto": "O GELO,",
+      "inicio": 42.83,
+      "fim": 43.27
     },
     {
-      "texto": "CIENTÍFICO",
-      "inicio": 40.76,
-      "fim": 41.29
+      "texto": "APENAS O",
+      "inicio": 43.63,
+      "fim": 44.54
     },
     {
-      "texto": "FREQUENTEMENTE",
-      "inicio": 41.75,
-      "fim": 42.23
+      "texto": "CERTO PARA",
+      "inicio": 44.54,
+      "fim": 45.68
     },
     {
-      "texto": "COBRA PREÇOS",
-      "inicio": 42.61,
-      "fim": 43.15
+      "texto": "NOSSA PRÓPRIA",
+      "inicio": 45.68,
+      "fim": 47.16
     },
     {
-      "texto": "IRREVERSÍVEIS",
-      "inicio": 43.44,
-      "fim": 44.16
+      "texto": "CONTE NOS",
+      "inicio": 47.16,
+      "fim": 47.92
     },
     {
-      "texto": "QUE MOLDAM O FUTURO.",
-      "inicio": 44.52,
-      "fim": 45.25
+      "texto": "QUAL DETALHE",
+      "inicio": 48.18,
+      "fim": 49.55
     },
     {
-      "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 46.13,
-      "fim": 46.57
+      "texto": "DESCOBERTA MAIS",
+      "inicio": 49.55,
+      "fim": 51.25
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 47.0,
-      "fim": 47.47
+      "texto": "A SUA",
+      "inicio": 51.25,
+      "fim": 51.82
     },
     {
-      "texto": "E ACOMPANHE O CURIOT,",
-      "inicio": 47.79,
-      "fim": 48.46
+      "texto": "E SIGA",
+      "inicio": 51.82,
+      "fim": 52.51
     },
     {
-      "texto": "BOT",
-      "inicio": 48.46,
-      "fim": 48.66
+      "texto": "CANAL PARA",
+      "inicio": 52.51,
+      "fim": 52.69
     },
     {
-      "texto": "PARA MAIS",
-      "inicio": 48.97,
-      "fim": 49.34
+      "texto": "REVELAÇÕES. INCRÍVEL,",
+      "inicio": 53.64,
+      "fim": 55.3
     },
     {
-      "texto": "HISTÓRIAS REAIS.",
-      "inicio": 49.78,
-      "fim": 50.32
+      "texto": "É?",
+      "inicio": 56.03,
+      "fim": 56.26
     }
   ],
   "cenas": {
@@ -244,21 +239,21 @@
         "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
         "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/g44f5a154364cb8ebfb3b73e2a3acd3a3fdaf61f978be76cea3e8a3ff1bbc9df1b0477dd311e2d1f1e09b1fdd44f7b1eaaed2fbf64f4ac90240d90f6fa4325e4d_1280.jpg",
+        "url": "https://pixabay.com/get/g3d05c94dacff613f6b82647bb291f98dc0ffbf396a837cfdbcc7bb7fdf1992b56430c2504adb3a6407d5659270c424c02ecacf69eb85ffed889c6101351afd26_1280.jpg",
         "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
         "termo": "ancient history",
-        "url": "https://pixabay.com/get/g310c7d3c552bbb8ba64d361a6b37b5a0b4a79fa2d077c77960fc7557bad97c2fad49d1597ce0ad021245f7f82590416be269c2f7e439ccd0e50f2835a9083145_1280.jpg",
+        "url": "https://pixabay.com/get/g2359688b927046748c82b03b9b6086d73972df0d56b9b7fecf582f09d3f03b0d9e6b15055f8155043ae1f6fb5751f9adc50ad5d89b1cd3a2613eeb132a764224_1280.jpg",
         "rotulo": "ancient history"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
         "termo": "earth nature",
-        "url": "https://pixabay.com/get/geb5e276fa9f6dc4355f1acb24fc7440378f2dbe1a65567efa53ade2df1c68c3b4fd2673bc13e9f77a05947d5b4798b48fdb3e2622bf67c2d9acc55f01ffb19ee_1280.jpg",
+        "url": "https://pixabay.com/get/gc29153c5e719a48a1a622d4c946ca84ec952bca5444377c0d98dcbc44ec37fed16a2cd9281c2eb1ab5e2e79f608f9615516ea411183d969247b2fc827ef6d378_1280.jpg",
         "rotulo": "earth nature"
       }
     ],
@@ -270,46 +265,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "november calendar date",
-        "trecho_narracao": "EM TRÊS",
-        "url": "https://pixabay.com/get/g6324926f18255fdd9add513c8b4a40c1c1c98d5a712616d31622929a22b4137dd107a96b7772b90660f9a2a73c3b381c45c304072fbbbac970d20437b6c3d052_1280.jpg",
-        "rotulo": "november calendar date"
+        "termo": "iceman mummy face",
+        "trecho_narracao": "VOCÊ SABIA QUE",
+        "url": "https://pixabay.com/get/gcdedf130420d5a7d40fb627753186ad666db48424c29ade6aafac0de4bbe13b37c2e581da77c4db200cf5e909bafeeb684294c4983367be08ca1b7adf9dfaf56_1280.jpg",
+        "rotulo": "iceman mummy face"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 15.94,
-        "fim_seg": 18.94,
-        "movimento_camera": "zoom_out",
-        "termo": "mixed breed dog",
-        "trecho_narracao": "DEFINIDA,",
-        "url": "https://pixabay.com/get/g458b7622b18f4ed58b83f185b2f3123cba35b8b352ee4da3cf7f03bb0c888a21818dd1b47b8bf1fbf275f9584c20b95012849c2d4653a8845b3dcbaa3afe3b3e_1280.jpg",
-        "rotulo": "mixed breed dog"
+        "inicio_seg": 21.87,
+        "fim_seg": 24.87,
+        "movimento_camera": "pan_esquerda",
+        "termo": "ancient leather clothing",
+        "trecho_narracao": "FEITAS COM COURO",
+        "url": "https://pixabay.com/get/g55932e2b9f45eab89287d7d383d2629d82b2198825856fec24840f83f42ca540dba22af105714a896fb3e7194fa824df45f3bea0c74b4579ef53a04979c7d6a1_1280.jpg",
+        "rotulo": "ancient leather clothing"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 33.11,
-        "fim_seg": 36.11,
+        "inicio_seg": 37.33,
+        "fim_seg": 40.33,
         "movimento_camera": "zoom_in",
-        "termo": "heat fire flames",
-        "trecho_narracao": "ACUMULADO",
-        "url": "https://pixabay.com/get/g98995866581354c39183cbd0f2921dfefda05de3dbfdb98c74c301c381636717a8bfd2b394d9ee058d89d006cebbc3e2862fde7d330d76fec6e2e32e8b98006b_1280.jpg",
-        "rotulo": "heat fire flames"
+        "termo": "melting glacier ice",
+        "trecho_narracao": "PERMITISSE O SEU RESGATE",
+        "url": "https://pixabay.com/get/g7d105c20b4b445d81b9eff4d49bbf1cfad4c131324411fca5b71bb53474702851d2f037d80d761982d65766f2b6035bf1da2adda8878388eff07be7013dd7160_1280.jpg",
+        "rotulo": "melting glacier ice"
       },
       {
         "numero": 4,
         "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 50.0,
-        "fim_seg": 50.73,
+        "inicio_seg": 55.43,
+        "fim_seg": 56.41,
         "movimento_camera": "zoom_in",
-        "termo": "november calendar date",
-        "trecho_narracao": "HISTÓRIAS REAIS.",
-        "url": "https://pixabay.com/get/gbca8d2e3bf64d78c2358438b2d9ff3e078c10170254f03687b782cb28536b172aed90cfde7004045d7c01d9ec9e7dacb9dcb14ce7d4861ab282e0ddc99ee315c_1280.jpg",
-        "rotulo": "november calendar date"
+        "termo": "iceman mummy face",
+        "trecho_narracao": "NÃO É?",
+        "url": "https://pixabay.com/get/ga3f886e38ad503efae5dd02b41015ac5a7781aa1d338ba399f3f8f6497fa9ba27f4c3cfd98951d40088e98d55325f14c0767c01807034ab0feffebbc815cc97a_1280.jpg",
+        "rotulo": "iceman mummy face"
       }
     ]
   }

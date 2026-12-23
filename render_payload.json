@@ -1,400 +1,405 @@
 {
-  "quadroEditorial": "O Lado Oculto",
+  "quadroEditorial": "O Futuro Já Começou",
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "VOCÊ SABIA",
-      "inicio": 0.0,
-      "fim": 0.27
+      "texto": "E SE A",
+      "inicio": 0.1,
+      "fim": 0.26
     },
     {
-      "texto": "QUE",
-      "inicio": 0.38,
-      "fim": 0.68
+      "texto": "FÍSICA FUNDAMENTAL",
+      "inicio": 0.94,
+      "fim": 2.12
     },
     {
-      "texto": "AVENTURESCÊNCIA?",
-      "inicio": 0.68,
-      "fim": 2.28
+      "texto": "ESTIVESSE",
+      "inicio": 2.45,
+      "fim": 2.57
     },
     {
-      "texto": "PEDRAS QUE",
-      "inicio": 4.13,
-      "fim": 4.67
+      "texto": "PRÉSTES A ENTRAR",
+      "inicio": 3.25,
+      "fim": 3.99
     },
     {
-      "texto": "BRILHAM POR DENTRO",
-      "inicio": 4.67,
-      "fim": 5.43
+      "texto": "EM COLAPSO",
+      "inicio": 4.41,
+      "fim": 4.96
     },
     {
-      "texto": "AO RECEBEREM",
-      "inicio": 5.73,
-      "fim": 6.13
+      "texto": "DEFINITIVO",
+      "inicio": 5.48,
+      "fim": 6.08
     },
     {
-      "texto": "LUZ DIRETA,",
-      "inicio": 6.43,
-      "fim": 7.15
+      "texto": "POR CAUSA DE",
+      "inicio": 6.36,
+      "fim": 6.72
     },
     {
-      "texto": "REVELAM UM",
-      "inicio": 7.65,
-      "fim": 7.89
+      "texto": "UMA ÚNICA",
+      "inicio": 7.02,
+      "fim": 7.37
     },
     {
-      "texto": "FENÔMENO",
-      "inicio": 8.35,
-      "fim": 8.79
+      "texto": "INFORMAÇÃO PERDIDA?",
+      "inicio": 7.91,
+      "fim": 8.54
     },
     {
-      "texto": "SINGULAR",
-      "inicio": 9.27,
-      "fim": 9.77
+      "texto": "NA DÉCADA",
+      "inicio": 9.47,
+      "fim": 9.8
     },
     {
-      "texto": "E CATIVANTE.",
-      "inicio": 10.15,
-      "fim": 10.87
+      "texto": "DE SETENTA,",
+      "inicio": 10.14,
+      "fim": 10.6
     },
     {
-      "texto": "O QUARTZO",
-      "inicio": 11.53,
-      "fim": 12.01
+      "texto": "STEPHEN HAWKING",
+      "inicio": 11.02,
+      "fim": 11.49
     },
     {
-      "texto": "AVENTURINA",
-      "inicio": 12.51,
+      "texto": "APLICOU A",
+      "inicio": 11.83,
+      "fim": 12.16
+    },
+    {
+      "texto": "ABORDAGEM",
+      "inicio": 12.49,
       "fim": 12.9
     },
     {
-      "texto": "E A PEDRA",
-      "inicio": 13.31,
-      "fim": 13.73
+      "texto": "SEMICLÁSSICA",
+      "inicio": 13.43,
+      "fim": 14.0
     },
     {
-      "texto": "DO SOL",
-      "inicio": 13.99,
-      "fim": 14.33
+      "texto": "DA TEORIA",
+      "inicio": 14.28,
+      "fim": 14.65
     },
     {
-      "texto": "EXIBEM UM",
-      "inicio": 14.81,
-      "fim": 15.21
+      "texto": "QUÂNTICA DE",
+      "inicio": 15.02,
+      "fim": 15.35
     },
     {
-      "texto": "SINGULAR",
-      "inicio": 15.65,
-      "fim": 16.03
+      "texto": "CAMPOS,",
+      "inicio": 15.75,
+      "fim": 15.87
     },
     {
-      "texto": "FENÔMENO",
-      "inicio": 16.39,
-      "fim": 16.79
+      "texto": "NO ESPAÇO TEMPO",
+      "inicio": 16.48,
+      "fim": 17.03
     },
     {
-      "texto": "ÓTICO DE",
-      "inicio": 17.03,
-      "fim": 17.37
+      "texto": "CURVO A",
+      "inicio": 17.33,
+      "fim": 17.58
     },
     {
-      "texto": "REFLETÂNCIA.",
-      "inicio": 17.97,
-      "fim": 18.67
+      "texto": "ESSE SISTEMAS",
+      "inicio": 18.06,
+      "fim": 18.73
     },
     {
-      "texto": "O EFEITO VISUAL",
-      "inicio": 19.57,
-      "fim": 20.31
+      "texto": "E DESCOBRIU",
+      "inicio": 19.34,
+      "fim": 19.82
     },
     {
-      "texto": "ASSEMELHA-SE A UMA",
+      "texto": "QUE UM",
+      "inicio": 20.03,
+      "fim": 20.21
+    },
+    {
+      "texto": "BURACO NEGRO",
       "inicio": 20.61,
-      "fim": 21.13
+      "fim": 20.95
     },
     {
-      "texto": "MIRÍADE DE",
-      "inicio": 21.61,
-      "fim": 22.09
+      "texto": "ISOLADO",
+      "inicio": 21.36,
+      "fim": 21.68
     },
     {
-      "texto": "PEQUENAS",
-      "inicio": 22.45,
-      "fim": 22.89
+      "texto": "EMITIRIA",
+      "inicio": 22.1,
+      "fim": 22.45
     },
     {
-      "texto": "LANTEJOULAS",
-      "inicio": 23.49,
-      "fim": 23.61
+      "texto": "UMA FORMA",
+      "inicio": 22.75,
+      "fim": 23.01
     },
     {
-      "texto": "OU PARTÍCULAS",
+      "texto": "DE RADIAÇÃO.",
+      "inicio": 23.4,
+      "fim": 23.94
+    },
+    {
+      "texto": "ELE TAMBÉM",
       "inicio": 24.63,
-      "fim": 25.07
+      "fim": 24.96
     },
     {
-      "texto": "DE PURPURINA",
+      "texto": "ARGUMENTOU",
       "inicio": 25.43,
-      "fim": 26.01
+      "fim": 25.85
     },
     {
-      "texto": "A FLUTUAR",
-      "inicio": 26.35,
-      "fim": 26.79
+      "texto": "QUE A FORMA",
+      "inicio": 26.13,
+      "fim": 26.4
     },
     {
-      "texto": "NO CORAÇÃO",
-      "inicio": 27.21,
-      "fim": 27.53
+      "texto": "DETALHADA",
+      "inicio": 26.85,
+      "fim": 27.28
     },
     {
-      "texto": "DA GEMA.",
-      "inicio": 27.87,
-      "fim": 28.29
+      "texto": "DA RADIAÇÃO",
+      "inicio": 27.69,
+      "fim": 28.18
     },
     {
-      "texto": "ESSE BRILHO",
-      "inicio": 29.07,
-      "fim": 29.43
+      "texto": "SERIA INDEPENDENTE",
+      "inicio": 28.69,
+      "fim": 29.35
     },
     {
-      "texto": "METÁLICO",
+      "texto": "DO ESTADO INICIAL",
       "inicio": 29.83,
-      "fim": 30.27
+      "fim": 30.29
     },
     {
-      "texto": "NÃO DECORRE",
-      "inicio": 30.63,
-      "fim": 30.95
+      "texto": "DO BURACO NEGRO,",
+      "inicio": 30.68,
+      "fim": 30.86
     },
     {
-      "texto": "DA DIFRAÇÃO",
-      "inicio": 31.57,
-      "fim": 32.17
+      "texto": "DEPENDENDO APENAS",
+      "inicio": 31.69,
+      "fim": 32.11
     },
     {
-      "texto": "OU DA INTERFERÊNCIA",
+      "texto": "DE SUA MASSA,",
       "inicio": 32.55,
-      "fim": 33.15
+      "fim": 32.92
     },
     {
-      "texto": "DA LUZ EM",
-      "inicio": 33.31,
-      "fim": 33.57
+      "texto": "CARGA ELÉTRICA",
+      "inicio": 33.51,
+      "fim": 34.01
     },
     {
-      "texto": "CAMADAS",
-      "inicio": 33.91,
-      "fim": 34.23
+      "texto": "E MOMENTO ANGULAR.",
+      "inicio": 34.45,
+      "fim": 35.16
     },
     {
-      "texto": "ESTRUTURAIS,",
-      "inicio": 34.73,
-      "fim": 35.31
+      "texto": "ISSO GERA",
+      "inicio": 36.1,
+      "fim": 36.43
     },
     {
-      "texto": "MAS SIM",
-      "inicio": 35.61,
-      "fim": 35.83
+      "texto": "UM CONFLITO DIRETO",
+      "inicio": 36.87,
+      "fim": 37.49
     },
     {
-      "texto": "DE UM PROCESSO",
-      "inicio": 36.19,
-      "fim": 36.65
+      "texto": "ENTRE A RELATIVIDADE",
+      "inicio": 37.9,
+      "fim": 38.45
     },
     {
-      "texto": "PURAMENTE",
-      "inicio": 37.11,
-      "fim": 37.57
-    },
-    {
-      "texto": "MECÂNICO,",
-      "inicio": 37.93,
-      "fim": 38.31
-    },
-    {
-      "texto": "DE REFLEXÃO",
-      "inicio": 38.71,
+      "texto": "GERAL E A",
+      "inicio": 38.79,
       "fim": 39.11
     },
     {
-      "texto": "ESPECULAR",
-      "inicio": 39.51,
-      "fim": 39.93
+      "texto": "MECÂNICA QUÂNTICA,",
+      "inicio": 39.69,
+      "fim": 40.23
     },
     {
-      "texto": "REPETIDA.",
-      "inicio": 40.35,
-      "fim": 40.68
+      "texto": "CRIANDO UM",
+      "inicio": 40.91,
+      "fim": 41.14
     },
     {
-      "texto": "ELE É PROVOCADO",
-      "inicio": 41.51,
-      "fim": 42.09
+      "texto": "PROBLEMA NÃO",
+      "inicio": 41.56,
+      "fim": 41.97
     },
     {
-      "texto": "POR MINÚSCULAS",
-      "inicio": 42.51,
-      "fim": 43.11
+      "texto": "RESOLVIDO NA FÍSICA.",
+      "inicio": 42.44,
+      "fim": 43.12
     },
     {
-      "texto": "INCLUSÕES",
-      "inicio": 43.51,
-      "fim": 43.83
+      "texto": "A RELATIVIDADE",
+      "inicio": 43.99,
+      "fim": 44.41
     },
     {
-      "texto": "MINERAIS",
-      "inicio": 44.25,
-      "fim": 44.63
+      "texto": "GERAL PREVÊ",
+      "inicio": 44.82,
+      "fim": 45.28
     },
     {
-      "texto": "EXSOLVIDAS,",
-      "inicio": 45.13,
-      "fim": 45.69
+      "texto": "A EXISTÊNCIA",
+      "inicio": 45.69,
+      "fim": 46.16
     },
     {
-      "texto": "COM MORFOLOGIA",
-      "inicio": 46.21,
-      "fim": 46.75
+      "texto": "DE BURACOS NEGROS",
+      "inicio": 46.65,
+      "fim": 47.16
     },
     {
-      "texto": "LAMELAR",
-      "inicio": 47.19,
-      "fim": 47.34
+      "texto": "COMO REGIÕES",
+      "inicio": 47.53,
+      "fim": 47.96
     },
     {
-      "texto": "OU EM DISCO,",
-      "inicio": 47.89,
-      "fim": 48.33
+      "texto": "DO ESPAÇO TEMPO,",
+      "inicio": 48.33,
+      "fim": 48.98
     },
     {
-      "texto": "RIGOROSAMENTE",
-      "inicio": 48.87,
-      "fim": 49.49
+      "texto": "DE ONDE NADA,",
+      "inicio": 49.52,
+      "fim": 50.15
     },
     {
-      "texto": "ALINHADAS",
-      "inicio": 49.91,
-      "fim": 50.31
+      "texto": "NEM MESMO A LUZ,",
+      "inicio": 50.64,
+      "fim": 51.27
     },
     {
-      "texto": "DE FORMA",
-      "inicio": 50.53,
-      "fim": 50.77
+      "texto": "PODE ESCAPAR,",
+      "inicio": 51.68,
+      "fim": 52.23
     },
     {
-      "texto": "PARALELA.",
-      "inicio": 51.15,
-      "fim": 51.65
+      "texto": "ENQUANTO AS",
+      "inicio": 52.92,
+      "fim": 53.13
     },
     {
-      "texto": "QUANDO A LUZ",
-      "inicio": 52.19,
-      "fim": 52.35
+      "texto": "LEIS COMBINADAS",
+      "inicio": 53.69,
+      "fim": 54.34
     },
     {
-      "texto": "PENETRA,",
-      "inicio": 52.93,
-      "fim": 53.41
+      "texto": "GERAM ESSE",
+      "inicio": 54.67,
+      "fim": 55.03
     },
     {
-      "texto": "CADA PLAQUETA",
-      "inicio": 53.83,
-      "fim": 54.31
+      "texto": "PROFUNDO PARADOXO.",
+      "inicio": 55.51,
+      "fim": 56.23
     },
     {
-      "texto": "ATUA DE FORMA",
-      "inicio": 54.63,
-      "fim": 54.83
+      "texto": "AINDA NÃO SABEMOS",
+      "inicio": 58.21,
+      "fim": 58.82
     },
     {
-      "texto": "AUTÔNOMA,",
-      "inicio": 55.45,
-      "fim": 55.93
-    },
-    {
-      "texto": "COMO UM",
-      "inicio": 56.17,
-      "fim": 56.35
-    },
-    {
-      "texto": "MINÚSCULO",
-      "inicio": 56.77,
-      "fim": 57.17
-    },
-    {
-      "texto": "ESPELHO,",
-      "inicio": 57.51,
-      "fim": 57.87
-    },
-    {
-      "texto": "GERANDO",
-      "inicio": 58.29,
-      "fim": 58.63
-    },
-    {
-      "texto": "UMA SINTILAÇÃO",
-      "inicio": 59.05,
+      "texto": "COMO RESOLVER",
+      "inicio": 59.21,
       "fim": 59.57
     },
     {
-      "texto": "DIFUSA.",
-      "inicio": 59.95,
-      "fim": 60.39
+      "texto": "ESSA FALHA",
+      "inicio": 59.88,
+      "fim": 60.19
+    },
+    {
+      "texto": "MONUMENTAL ENTRE",
+      "inicio": 60.67,
+      "fim": 61.16
+    },
+    {
+      "texto": "O MUITO GRANDE",
+      "inicio": 61.64,
+      "fim": 62.13
+    },
+    {
+      "texto": "E O MUITO PEQUENO.",
+      "inicio": 62.59,
+      "fim": 63.15
     },
     {
       "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 61.05,
-      "fim": 61.51
+      "inicio": 64.21,
+      "fim": 64.57
     },
     {
       "texto": "NOS COMENTÁRIOS",
-      "inicio": 61.91,
-      "fim": 62.03
+      "inicio": 65.04,
+      "fim": 65.65
     },
     {
-      "texto": "E SIGA",
-      "inicio": 62.77,
-      "fim": 63.09
+      "texto": "E SIGA O",
+      "inicio": 66.01,
+      "fim": 66.27
     },
     {
-      "texto": "O CURIOBOT.",
-      "inicio": 63.53,
-      "fim": 64.03
+      "texto": "CURIOBOT",
+      "inicio": 66.7,
+      "fim": 67.24
     },
     {
-      "texto": "INCRÍVEL,",
-      "inicio": 64.63,
-      "fim": 65.01
+      "texto": "PARA EXPLORAR",
+      "inicio": 67.72,
+      "fim": 68.13
     },
     {
-      "texto": "NÃO É?",
-      "inicio": 65.23,
-      "fim": 65.45
+      "texto": "OS LIMITES",
+      "inicio": 68.49,
+      "fim": 68.83
+    },
+    {
+      "texto": "DA CIÊNCIA",
+      "inicio": 69.17,
+      "fim": 69.51
+    },
+    {
+      "texto": "COM A GENTE.",
+      "inicio": 69.87,
+      "fim": 70.36
     }
   ],
   "cenas": {
     "background_clips": [
       {
-        "arquivo": "output\\temp_media\\background_02.mp4",
+        "arquivo": "output\\temp_media\\background_01.mp4",
         "tipo": "video",
-        "termo": "O Lado Oculto",
-        "url": "https://pixabay.com/get/g24cc32811f4e9f50c7796aad1967e09661272eb301b17204fae79360dd2c2e1bd27cbbeac2e69cdc714403edcc59101b26bd40048a354b7ebf4f48d319798307_1280.jpg",
-        "rotulo": "O Lado Oculto"
+        "termo": "Paradoxo da informação em buracos negros",
+        "url": "https://pixabay.com/get/g587649c5ee3ddd4896afbe99e06e47c2db1985ddb5b41cb593e059a4711bf2cedc98bc250d2705dfa7b464982d4191dc5a8f26be0fd1d0bcdab65503a30da707_1280.jpg",
+        "rotulo": "Paradoxo da informação em buracos negros"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/ga5d862da084afe2e7ac6c2d283f769935463686a02812fb21efc008df12353426dcb157899e0db5d792a88fa6254c8587d8ae18fb30a834ee0bdca877eaf6212_1280.jpg",
-        "rotulo": "abstract dark background"
+        "termo": "O Futuro Já Começou",
+        "url": "https://pixabay.com/get/g42813f64f48c3e2d5487d66535b665b5341bdc95f027557edcdac57a59d8570813b79d3fae3e81fc13b26f481116bf2ed0b745c5d63e629f02bb6b4788191261_1280.jpg",
+        "rotulo": "O Futuro Já Começou"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
-        "termo": "ancient history",
-        "url": "https://pixabay.com/get/g9fabffd10eeef9462cd16cf19a4a43f2180440bb2ce5fd3c4298dfa3d0860e71f612d54511b5083c4fed5c592912de3bf90bf831488a22be7c3e6ea62491c67f_1280.jpg",
-        "rotulo": "ancient history"
+        "termo": "abstract dark background",
+        "url": "https://pixabay.com/get/g2552a2478b0f7225ef7232dd1f5cfbc3386405f868146c62069aac831fb739099c9314941f539bdbbbc59bc3e9ef00a4b6f978017f024f1975a510dad49047c5_1280.jpg",
+        "rotulo": "abstract dark background"
       }
     ],
     "overlays": [
@@ -405,41 +410,46 @@
         "inicio_seg": 0.0,
         "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "glowing crystal stone",
-        "trecho_narracao": "VOCÊ SABIA",
-        "url": "https://pixabay.com/get/g490918ad6617d27838e022c1d21118f8c2cc57412e917e5f245a052525835c50c4f7a67bb119b31615de843bcb9b040d24b8e94d2f3c58b59f5b8800207edb43_1280.jpg",
-        "rotulo": "glowing crystal stone"
+        "termo": "physics formulas chalkboard",
+        "trecho_narracao": "E SE A",
+        "url": "https://pixabay.com/get/g515da938d4a05315e4b489b2ce185278bad5d163c363739cfc1bd7c910cc0042b5f8b1262440a9cbb099776644fe4583dd68bce09389b280b7d0d2bc4b4c74d5_1280.jpg",
+        "rotulo": "physics formulas chalkboard"
       },
       {
         "numero": 2,
-        "arquivo": "output\\temp_media\\overlay_02_2.jpg",
+        "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 21.31,
-        "fim_seg": 24.31,
-        "movimento_camera": "zoom_in",
-        "termo": "glowing crystal stone",
-        "trecho_narracao": "A UMA",
-        "url": "https://pixabay.com/get/g85dbbf27703261b4bfb7aa277cc5ac6a1d5f75b2821fb77163caad99145758a8c9b84815ee20250fc58da378e529445a08174ef021b56c7d33d50f38f4d64a5b_1280.jpg",
-        "rotulo": "glowing crystal stone"
+        "inicio_seg": 24.23,
+        "fim_seg": 27.23,
+        "movimento_camera": "pan_esquerda",
+        "termo": "particle emission space",
+        "trecho_narracao": "ELE TAMBÉM",
+        "url": "https://pixabay.com/get/gaf4a621d3983182310c48436c9136e6439528c8f93af11862d4c30aa3278fb4c0de0b476444cdb52a035eba8a2415eba_1280.jpg",
+        "rotulo": "particle emission space"
       },
       {
         "numero": 3,
         "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 43.04,
-        "fim_seg": 46.04,
+        "inicio_seg": 47.78,
+        "fim_seg": 50.78,
         "movimento_camera": "pan_esquerda",
-        "termo": "mineral inclusions microscopic",
-        "trecho_narracao": "INCLUSÕES",
-        "url": "https://pixabay.com/get/g2cc70413bd1702d1056676ee281625a3af6e8032c2b3908430cffe6edaed999c170c5853272c75cd28d9c65fb9b6ed2a892a874bb04671223e888514aa3604ca_1280.png",
-        "rotulo": "mineral inclusions microscopic"
+        "termo": "light trapped gravity",
+        "trecho_narracao": "COMO REGIÕES",
+        "url": "https://pixabay.com/get/g596d07df38213950eced7adf0c4966c9d08cf7eae9a4400317a7c6895dafddb33e0fbf2d7982dd7bbab9c5e92c24452a_1280.jpg",
+        "rotulo": "light trapped gravity"
       },
       {
-        "url": "https://pixabay.com/get/gd123217150f803ccbde245e971aa734d9cde92d66dd194ea46da9187530a9c4421dbb57fb6161a9b6a40df9e52ee422b91fdfe31dea192194b061bd267a643f4_1280.jpg",
-        "termo_busca": "microscopic structure",
-        "rotulo": "microscopic structure",
-        "inicio_seg": 48.59,
-        "fim_seg": 53.09
+        "numero": 4,
+        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
+        "tipo": "imagem",
+        "inicio_seg": 70.16,
+        "fim_seg": 70.73,
+        "movimento_camera": "zoom_in",
+        "termo": "physics formulas chalkboard",
+        "trecho_narracao": "COM A GENTE.",
+        "url": "https://pixabay.com/get/g7751179a1189f4a9b29ebd9a19ba3ebb4278c33f1d92d6bbab8c61263f58ab05131cf57493b5b15fe613f3de2bf051d0509d9e2848cbad48e60afe23a3569533_1280.jpg",
+        "rotulo": "physics formulas chalkboard"
       }
     ]
   }

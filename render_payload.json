@@ -3,213 +3,338 @@
   "audioFile": "narration.wav",
   "legendas": [
     {
-      "texto": "15 CENTÍMETROS DE",
+      "texto": "VOCÊ SABIA",
       "inicio": 0.0,
-      "fim": 0.26
+      "fim": 0.31
     },
     {
-      "texto": "ARMADURA VIVA E",
-      "inicio": 1.14,
-      "fim": 2.25
+      "texto": "QUE EM",
+      "inicio": 0.81,
+      "fim": 1.25
     },
     {
-      "texto": "MANDÍBULAS PODEROSAS,",
-      "inicio": 2.25,
-      "fim": 3.0
+      "texto": "ENTOMOFAGIA?",
+      "inicio": 1.48,
+      "fim": 3.79
     },
     {
-      "texto": "REVELAM UM BESOURO",
-      "inicio": 4.55,
-      "fim": 5.02
+      "texto": "MILHÕES DE",
+      "inicio": 5.71,
+      "fim": 6.13
     },
     {
-      "texto": "QUE, QUANDO AMEAÇADO,",
-      "inicio": 5.93,
-      "fim": 6.85
+      "texto": "INSETOS",
+      "inicio": 6.45,
+      "fim": 6.88
     },
     {
-      "texto": "PRODUZ UM FORTE",
-      "inicio": 7.83,
-      "fim": 8.21
+      "texto": "CAMINHAM",
+      "inicio": 7.37,
+      "fim": 7.78
     },
     {
-      "texto": "SOM DE SIBILO,",
-      "inicio": 9.18,
-      "fim": 10.38
+      "texto": "AO NOSSO REDOR,",
+      "inicio": 8.16,
+      "fim": 8.78
     },
     {
-      "texto": "ESPREMENDO AR POR",
-      "inicio": 10.88,
-      "fim": 11.67
+      "texto": "ENQUANTO",
+      "inicio": 9.25,
+      "fim": 9.61
     },
     {
-      "texto": "DEBAIXO DOS ÉLITROS.",
-      "inicio": 11.67,
-      "fim": 12.84
+      "texto": "IGNORAMOS",
+      "inicio": 10.13,
+      "fim": 10.66
     },
     {
-      "texto": "DESCRITO EM 1868",
-      "inicio": 14.55,
-      "fim": 17.16
+      "texto": "A ENTOMOFAGIA,",
+      "inicio": 11.23,
+      "fim": 11.83
     },
     {
-      "texto": "PELO PESQUISADOR",
-      "inicio": 17.52,
-      "fim": 18.07
+      "texto": "O CONSUMO",
+      "inicio": 12.39,
+      "fim": 12.79
     },
     {
-      "texto": "EDUARD GRÄFFE",
-      "inicio": 18.4,
-      "fim": 19.13
+      "texto": "DE INSETOS",
+      "inicio": 13.11,
+      "fim": 13.5
     },
     {
-      "texto": "NA ILHA DE VITI",
-      "inicio": 19.13,
-      "fim": 19.83
+      "texto": "COMO FONTE ALIMENTAR,",
+      "inicio": 14.16,
+      "fim": 14.73
     },
     {
-      "texto": "LEVU, EM FIJI,",
-      "inicio": 20.09,
-      "fim": 21.06
+      "texto": "QUE DESAFIA",
+      "inicio": 15.22,
+      "fim": 15.65
     },
     {
-      "texto": "O XIXUTHRUS HEROS",
-      "inicio": 21.64,
-      "fim": 22.85
+      "texto": "OS VELHOS HÁBITOS",
+      "inicio": 16.14,
+      "fim": 16.59
     },
     {
-      "texto": "JÁ FOI CONSIDERADO",
-      "inicio": 23.1,
-      "fim": 23.83
+      "texto": "OCIDENTAIS.",
+      "inicio": 17.06,
+      "fim": 17.65
     },
     {
-      "texto": "EXTINTO NO PASSADO.",
-      "inicio": 24.12,
-      "fim": 25.11
+      "texto": "A ENTOMOFAGIA,",
+      "inicio": 19.9,
+      "fim": 20.84
     },
     {
-      "texto": "O DESMATAMENTO,",
-      "inicio": 26.64,
-      "fim": 27.38
+      "texto": "TAMBÉM CHAMADA",
+      "inicio": 21.28,
+      "fim": 21.4
     },
     {
-      "texto": "PREDADORES INVASORES",
-      "inicio": 27.92,
-      "fim": 28.76
+      "texto": "DE INSETIVORIA,",
+      "inicio": 22.56,
+      "fim": 23.36
     },
     {
-      "texto": "COMO O MANGUSTO",
-      "inicio": 29.14,
-      "fim": 29.84
+      "texto": "É O CONSUMO",
+      "inicio": 23.95,
+      "fim": 24.36
     },
     {
-      "texto": "INDIANO E CICLONES,",
-      "inicio": 30.57,
-      "fim": 30.79
+      "texto": "DE INSETOS",
+      "inicio": 24.71,
+      "fim": 25.04
     },
     {
-      "texto": "REDUZIRAM DRASTICAMENTE",
-      "inicio": 32.45,
-      "fim": 33.38
+      "texto": "COMO FONTE ALIMENTAR.",
+      "inicio": 25.54,
+      "fim": 26.24
     },
     {
-      "texto": "SEU HABITAT,",
-      "inicio": 33.73,
-      "fim": 34.26
+      "texto": "ALÉM DISSO,",
+      "inicio": 27.26,
+      "fim": 27.43
     },
     {
-      "texto": "TORNANDO ESTE GIGANTE",
-      "inicio": 34.83,
-      "fim": 35.54
+      "texto": "EXISTE A",
+      "inicio": 28.32,
+      "fim": 28.47
     },
     {
-      "texto": "DA SUBFAMÍLIA PRINIONÉ,",
-      "inicio": 35.54,
-      "fim": 37.72
+      "texto": "ANTROPOENTOMOFAGIA,",
+      "inicio": 30.56,
+      "fim": 31.06
     },
     {
-      "texto": "UM ANIMAL RARO",
-      "inicio": 38.08,
-      "fim": 38.65
+      "texto": "TAMBÉM CHAMADA",
+      "inicio": 31.75,
+      "fim": 32.17
     },
     {
-      "texto": "DE SE ENCONTRAR.",
-      "inicio": 38.9,
-      "fim": 39.47
+      "texto": "DE ANTROPOINSETIVORIA,",
+      "inicio": 33.72,
+      "fim": 34.62
     },
     {
-      "texto": "O LADO OCULTO",
-      "inicio": 41.06,
-      "fim": 41.57
+      "texto": "QUE É O CONSUMO",
+      "inicio": 35.19,
+      "fim": 35.61
     },
     {
-      "texto": "REVELA QUE A RARIDADE",
-      "inicio": 42.13,
-      "fim": 42.85
+      "texto": "DIRETO DE INSETOS",
+      "inicio": 36.17,
+      "fim": 36.87
     },
     {
-      "texto": "DESTAS ESPÉCIES",
-      "inicio": 43.15,
-      "fim": 43.77
+      "texto": "OU DE SEUS PRODUTOS",
+      "inicio": 37.47,
+      "fim": 38.07
     },
     {
-      "texto": "NAS FLORESTAS TROPICAIS,",
-      "inicio": 44.26,
-      "fim": 45.48
+      "texto": "POR HUMANOS.",
+      "inicio": 38.45,
+      "fim": 38.99
     },
     {
-      "texto": "PROVA QUE A NATUREZA",
-      "inicio": 46.13,
-      "fim": 46.89
+      "texto": "ESSA PRÁTICA",
+      "inicio": 41.52,
+      "fim": 42.13
     },
     {
-      "texto": "AINDA GUARDA SEGREDOS",
-      "inicio": 47.46,
-      "fim": 48.34
+      "texto": "ENVOLVE O CONSUMO",
+      "inicio": 42.66,
+      "fim": 43.15
     },
     {
-      "texto": "FORMIDÁVEIS.",
-      "inicio": 48.79,
-      "fim": 49.34
+      "texto": "DE INSETOS",
+      "inicio": 43.51,
+      "fim": 43.86
+    },
+    {
+      "texto": "COMO FONTE ALIMENTAR",
+      "inicio": 44.38,
+      "fim": 45.05
+    },
+    {
+      "texto": "E ABRANGE A",
+      "inicio": 45.69,
+      "fim": 45.9
+    },
+    {
+      "texto": "ANTROPOENTOMOFAGIA,",
+      "inicio": 48.11,
+      "fim": 48.74
+    },
+    {
+      "texto": "QUE CONSISTE",
+      "inicio": 49.33,
+      "fim": 49.69
+    },
+    {
+      "texto": "NO CONSUMO",
+      "inicio": 50.04,
+      "fim": 50.41
+    },
+    {
+      "texto": "DIRETO DE INSETOS",
+      "inicio": 50.96,
+      "fim": 51.64
+    },
+    {
+      "texto": "OU DE SEUS PRODUTOS",
+      "inicio": 52.19,
+      "fim": 52.83
+    },
+    {
+      "texto": "POR HUMANOS.",
+      "inicio": 53.21,
+      "fim": 53.69
+    },
+    {
+      "texto": "O CONSUMO",
+      "inicio": 56.46,
+      "fim": 56.88
+    },
+    {
+      "texto": "DE INSETOS",
+      "inicio": 57.24,
+      "fim": 57.57
+    },
+    {
+      "texto": "COMO FONTE ALIMENTAR",
+      "inicio": 58.11,
+      "fim": 58.82
+    },
+    {
+      "texto": "E O CONSUMO",
+      "inicio": 59.4,
+      "fim": 59.78
+    },
+    {
+      "texto": "DIRETO DE INSETOS",
+      "inicio": 60.31,
+      "fim": 60.98
+    },
+    {
+      "texto": "OU DE SEUS PRODUTOS",
+      "inicio": 61.43,
+      "fim": 62.05
+    },
+    {
+      "texto": "POR HUMANOS,",
+      "inicio": 62.48,
+      "fim": 62.96
+    },
+    {
+      "texto": "DEFINEM",
+      "inicio": 63.63,
+      "fim": 64.08
+    },
+    {
+      "texto": "A ENTOMOFAGIA",
+      "inicio": 64.55,
+      "fim": 65.03
+    },
+    {
+      "texto": "E A ANTROPO",
+      "inicio": 65.73,
+      "fim": 66.08
+    },
+    {
+      "texto": "ENTOMOFAGIA.",
+      "inicio": 66.7,
+      "fim": 67.24
     },
     {
       "texto": "DEIXE SUA OPINIÃO",
-      "inicio": 50.16,
-      "fim": 50.28
+      "inicio": 67.92,
+      "fim": 68.32
     },
     {
-      "texto": "NOS COMENTÁRIOS",
-      "inicio": 51.11,
-      "fim": 51.63
+      "texto": "NOS COMENTÁRIOS,",
+      "inicio": 68.73,
+      "fim": 69.23
     },
     {
-      "texto": "E SIGA O CURIOBOT.",
-      "inicio": 52.13,
-      "fim": 52.25
+      "texto": "E SIGA O",
+      "inicio": 69.8,
+      "fim": 70.19
+    },
+    {
+      "texto": "CURIOBOT",
+      "inicio": 70.52,
+      "fim": 71.05
+    },
+    {
+      "texto": "PARA EXPLORAR",
+      "inicio": 71.4,
+      "fim": 71.79
+    },
+    {
+      "texto": "O MUNDO ALÉM",
+      "inicio": 72.15,
+      "fim": 72.56
+    },
+    {
+      "texto": "DO ÓBVIO.",
+      "inicio": 72.84,
+      "fim": 73.23
+    },
+    {
+      "texto": "INCRÍVEL,",
+      "inicio": 73.9,
+      "fim": 74.34
+    },
+    {
+      "texto": "NÃO É?",
+      "inicio": 74.55,
+      "fim": 74.88
     }
   ],
   "cenas": {
     "background_clips": [
       {
-        "arquivo": "output\\temp_media\\background_01.mp4",
+        "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "Xixuthrus heros",
-        "url": "https://pixabay.com/get/gc3ef7da62b7da61ed3569a3ee7d320654038ae23ef1d4507871156953327ae2853f8b25255928da9d93a3de136680d183cc34f399ab1c5799ee4dbaaf90a58f6_1280.jpg",
-        "rotulo": "Xixuthrus heros"
+        "termo": "O Lado Oculto",
+        "url": "https://pixabay.com/get/g9e88f1622eba576c13760736ef1998f621e1d9e7e84b4cdd76622e65b10361e82abf293bcb2619bd2345a9cee391027cb75183cd26e93b38405393ff30f115a0_1280.jpg",
+        "rotulo": "O Lado Oculto"
       },
       {
         "arquivo": "output\\temp_media\\background_02.mp4",
         "tipo": "video",
-        "termo": "O Lado Oculto",
-        "url": "https://pixabay.com/get/g91aba67deb67200b7c7fac80de240d7f39f872512cce6ba358647a9025f2a91b9e982df5d7b1461a5d3401baa39c74e0c021aa5d02c48ab983f9925278952feb_1280.jpg",
-        "rotulo": "O Lado Oculto"
+        "termo": "abstract dark background",
+        "url": "https://pixabay.com/get/ge4378627756f844bff1fa0020337e3f8b6212f78e8314f09a069de5297b5d12770f993a4ebb845ca5c8f82b26c91718ee71cd1003530b4194228da2451caeb57_1280.jpg",
+        "rotulo": "abstract dark background"
       },
       {
         "arquivo": "output\\temp_media\\background_03.mp4",
         "tipo": "video",
-        "termo": "abstract dark background",
-        "url": "https://pixabay.com/get/gca6fb24ca207913b24ac1fd3f6f76550c0a7cc991b6d5e9093f2d3a13c03551a0f4e311860e25597044970c44ef32d00fa28e106788ed5386c67cb94bae30615_1280.jpg",
-        "rotulo": "abstract dark background"
+        "termo": "ancient history",
+        "url": "https://pixabay.com/get/g83a17e83e1e1fb68894bb32ddd44a59b45383445a3bb03e2e5290b2f973ff51755ebefded8c73155d016322949a329b7930a6a3afde8a446148eee5830746a26_1280.jpg",
+        "rotulo": "ancient history"
       }
     ],
     "overlays": [
@@ -217,49 +342,49 @@
         "numero": 1,
         "arquivo": "output\\temp_media\\overlay_01_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 0.38,
-        "fim_seg": 3.38,
+        "inicio_seg": 0.0,
+        "fim_seg": 3.0,
         "movimento_camera": "zoom_in",
-        "termo": "giant beetle armor",
-        "trecho_narracao": "QUINZE CENTÍMETROS",
-        "url": "https://pixabay.com/get/g7c1359753d806f804c0ae0fa03ab864abddc1cc771c6988d2ff326d9184f80f00cf4652eb3324095d0ead0b4b28d16d05e4e188419594d9d0725df8782b88662_1280.jpg",
-        "rotulo": "giant beetle armor"
+        "termo": "curious question mark",
+        "trecho_narracao": "VOCÊ SABIA",
+        "url": "https://pixabay.com/get/g0dab10f4a8258561bdbda8e8962a094fbfc2d8880d9be7a4c05f345abb3bb8d68d1170bdd6242bf9172a0d0ff32377adf0e34173a1895c74c94780a37cff309a_1280.jpg",
+        "rotulo": "curious question mark"
       },
       {
         "numero": 2,
         "arquivo": "output\\temp_media\\overlay_02_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 18.0,
-        "fim_seg": 21.0,
-        "movimento_camera": "zoom_in",
-        "termo": "vintage naturalist explorer",
-        "trecho_narracao": "EDUARD GRÄFFE",
-        "url": "https://pixabay.com/get/gac7c791ccc7507b7236f03954067498dd3b6ee60b76363ada822b02b3af1dfde19c4ca4869433e965fbef8a51eecc9abfac44b9e278e436122e745ede6a82c9c_1280.jpg",
-        "rotulo": "vintage naturalist explorer"
+        "inicio_seg": 24.69,
+        "fim_seg": 27.69,
+        "movimento_camera": "pan_direita",
+        "termo": "ants crawling ground",
+        "trecho_narracao": "DE INSETOS",
+        "url": "https://pixabay.com/get/g84ed178f10f616bf185e0b3ac77f03a9139b918e7ec62550cd1f69e6565684dc3ef02bd772d72fc3f14a5750c8e95ed957a8ec1a20cced051f3fe3a870299fbc_1280.jpg",
+        "rotulo": "ants crawling ground"
       },
       {
         "numero": 3,
-        "arquivo": "output\\temp_media\\overlay_03_2.jpg",
+        "arquivo": "output\\temp_media\\overlay_03_1.jpg",
         "tipo": "imagem",
-        "inicio_seg": 35.74,
-        "fim_seg": 38.74,
-        "movimento_camera": "pan_esquerda",
-        "termo": "prioninae beetle giant",
-        "trecho_narracao": "DA SUBFAMÍLIA PRIONINAE",
-        "url": "https://pixabay.com/get/g4bfda15035f167184f0c761c0fdd3535967cf14583b26e5918bce6834b8441ad04e689122826d46db4ee8752e59d8aa104de2f2d5872e3be764dc194bf9d3be7_1280.jpg",
-        "rotulo": "prioninae beetle giant"
+        "inicio_seg": 51.05,
+        "fim_seg": 54.05,
+        "movimento_camera": "pan_direita",
+        "termo": "honey and larvae",
+        "trecho_narracao": "DIRETO DE INSETOS",
+        "url": "https://pixabay.com/get/g9c0be72c1402da800fa75812eba4d6224b00a0edef331e79e6060cc5306d7bca4312dcc9c1c1d37108bd87a80d28f3b53fd3b3b13a522ff73ebc6a6ef90a794b_1280.jpg",
+        "rotulo": "honey and larvae"
       },
       {
         "numero": 4,
-        "arquivo": "output\\temp_media\\overlay_04_1.jpg",
+        "arquivo": "output\\temp_media\\overlay_04_2.jpg",
         "tipo": "imagem",
-        "inicio_seg": 51.98,
-        "fim_seg": 53.81,
-        "movimento_camera": "pan_esquerda",
-        "termo": "subscribe button youtube",
-        "trecho_narracao": "E SIGA O CURIOBOT.",
-        "url": "https://pixabay.com/get/gf497f63aee39ac39d03072f4d72d0dcd36d3fa70b757eb83c5750e1db7f437f7ea3743cd2780f400b0c53d327b51a33833ad4a38b7eb62497e899942a54dd525_1280.jpg",
-        "rotulo": "subscribe button youtube"
+        "inicio_seg": 74.52,
+        "fim_seg": 75.01,
+        "movimento_camera": "zoom_in",
+        "termo": "curious question mark",
+        "trecho_narracao": "NÃO É?",
+        "url": "https://pixabay.com/get/g7899fb2cb0da1b973d0a1b620296c4d42180c355ce1862867cadad1e472678da129543fd8326d8cb39ac5d3247f637cd62dc735800f65aa8ca3db5abb26a5960_1280.jpg",
+        "rotulo": "curious question mark"
       }
     ]
   }
